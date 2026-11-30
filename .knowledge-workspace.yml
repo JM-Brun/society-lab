@@ -1,0 +1,11 @@
+manifest_version: 1
+project_id: society-lab
+capabilities:
+  - id: registries.validate
+    description: Validate canonical registries, JSON schemas, controlled vocabularies, references and graph edges.
+    operation: read_only
+    command: [python, scripts/validate/validate_registry.py]
+  - id: syntheses.validate
+    description: Validate dossier-to-synthesis mappings, front matter and required editorial sections.
+    operation: read_only
+    command: [python, scripts/validate/validate_syntheses.py]
