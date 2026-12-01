@@ -6,7 +6,7 @@
   "additionalProperties": false,
   "required": ["id", "label", "definition", "domain_ids"],
   "properties": {
-    "id": {"type": "string", "pattern": "^CONCEPT-[A-Z0-9][A-Z0-9-]*$"},
+    "id": {"type": "string", "pattern": "^CONCEPT-(?![0-9]+$)[A-Z0-9][A-Z0-9-]*$"},
     "label": {"type": "string", "minLength": 1},
     "definition": {"type": "string", "minLength": 10},
     "domain_ids": {"type": "array", "items": {"type": "string", "pattern": "^DOMAIN-[A-Z0-9-]+$"}, "minItems": 1, "uniqueItems": true},
