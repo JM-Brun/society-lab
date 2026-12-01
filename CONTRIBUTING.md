@@ -7,6 +7,10 @@ Les contributions doivent améliorer la qualité, la traçabilité ou l'accessib
 - Vérifier qu'un objet similaire n'existe pas déjà.
 - Préférer une amélioration ciblée à la création de doublons.
 
+## Identifiants canoniques
+
+Pour tout nouvel objet, choisir un identifiant stable et sémantique conforme à `docs/metadata-and-naming.md`. Pour les concepts, utiliser `CONCEPT-` suivi d'un nom distinctif en majuscules ASCII et tirets (par exemple `CONCEPT-CAUSAL-ALTERNATIVE-EXPLANATION`). Les identifiants purement séquentiels (`CONCEPT-001`, `CONCEPT-123`, etc.) sont interdits. Ne pas réutiliser un identifiant supprimé ; conserver les anciens identifiants uniquement comme alias ou références historiques explicitement qualifiées.
+
 ## Proposer une source
 Fournir autant que possible titre, auteur ou organisme, date, URL originale ou DOI, type de document, périmètre géographique et temporel, méthode, limites et licence. Une source proposée n'est pas automatiquement validée.
 
