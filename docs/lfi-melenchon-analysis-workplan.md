@@ -88,7 +88,7 @@ L'état ci-dessous décrit l'avancement de la discussion de recherche au 8 déce
 | 3. Conflictualité politique | Rapport aux partenaires et aux autres gauches | Première analyse contradictoire engagée ; harmonisation et consolidation à effectuer |
 | 4. Démocratie interne | Participation, pluralisme et concentration du pouvoir | Première analyse contradictoire engagée ; harmonisation et consolidation à effectuer |
 | 5. Responsabilité des dirigeants | Cohérence entre principes affichés et comportements | Première analyse contradictoire engagée ; harmonisation et consolidation à effectuer |
-| 6. Antisémitisme et stéréotypes | Universalité des principes et rigueur des formulations | Bilan provisoire établi ; vérifications résiduelles et comparaison à terminer |
+| 6. Antisémitisme et stéréotypes | Universalité des principes et rigueur des formulations | Dossier de consolidation intermédiaire créé le 9 décembre 2026 ; sources primaires et comparaisons résiduelles à terminer |
 | 7. Hamas, Gaza et Hezbollah | Condamnation des crimes, qualification des acteurs, droit international et conduite de la guerre | Première chronologie et bilan provisoire établis ; vérifier les positions ultérieures, notamment sur le Hezbollah |
 | 8. Front républicain | Rapport à l'extrême droite et consignes de vote | À approfondir |
 | 9. Russie et Ukraine | Analyse géopolitique, responsabilité et choix stratégiques | À approfondir |
@@ -159,6 +159,8 @@ Travail restant :
 **Livrable :** bilan de la responsabilité politique et de la cohérence des mécanismes de correction et de sanction.
 
 ### Axe 6 — Antisémitisme et stéréotypes
+
+Dossier de travail : [consolidation documentaire du 9 décembre 2026](../analysis/lfi-antisemitism-stereotypes-2026-12-09.md). Le dossier et les claims restent en revue ; ils ne valent pas clôture de l’axe.
 
 **Question :** les principes universalistes revendiqués sont-ils appliqués avec la même rigueur dans les prises de parole relatives aux Juifs, à Israël et à la Palestine ?
 
