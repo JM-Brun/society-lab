@@ -29,119 +29,49 @@ Produire pour Society Lab une synthèse générale, aussi impartiale et objectiv
 
 L'objet n'est ni un réquisitoire ni une défense de LFI. Il s'agit d'identifier les critiques justifiées, les erreurs factuelles, les incohérences documentées, les désaccords politiques légitimes et les critiques insuffisamment étayées.
 
-## 2. État d'avancement réel
+## 2. État d'avancement réel — vérifié le 9 décembre 2026
 
-L'état ci-dessous distingue la rédaction exploratoire de la validation documentaire.
+L'inventaire a été exécuté dans le dépôt documentaire privé. Les évaluations contradictoires des axes 1 à 5 sont désormais présentes dans le corpus ; elles ne doivent pas être reconstruites depuis les conversations. Le statut « intégré » signifie que le document de recherche est fusionné, pas que toutes les citations et pièces primaires sont définitivement contrôlées.
 
-| Axe | Travail déjà amorcé dans la conversation | Travail restant avant validation |
+| Axe | État documentaire réel | Travail restant avant la synthèse |
 |---|---|---|
-| 1. Populisme de gauche | Analyse initiale évoquée, contenu détaillé non repris dans ce plan | Récupérer le texte de travail exact ; reconstruire les claims, exemples, contre-arguments et sources primaires |
-| 2. Médias et contre-pouvoirs | Analyse initiale évoquée | Même audit ; distinguer critique des médias, contestation d'une ligne éditoriale, attaques contre des journalistes et délégitimation institutionnelle |
-| 3. Conflictualité politique | Analyse initiale évoquée | Même audit ; documenter les relations avec partenaires, dissidences et autres partis de gauche |
-| 4. Démocratie interne | Analyse initiale évoquée | Même audit ; examiner statuts, procédures, investitures, décisions, participation et cas concrets |
-| 5. Responsabilité des dirigeants | Analyse initiale évoquée | Même audit ; établir les responsabilités personnelles, collectives et institutionnelles |
-| 6. Antisémitisme et stéréotypes | Trame et plusieurs épisodes rédigés | Vérifier les citations, dates, contextes, réactions, sanctions et attributions ; intégrer les contre-exemples sans généralisation |
-| 7. Hamas et Gaza | Trame et premières réactions du 7 octobre, prises de position ultérieures, CIJ et CPI évoquées | Reprendre chaque document primaire ; distinguer déclarations, qualification politique, décisions judiciaires et droit applicable |
-| 8. Front républicain | Analyse exploratoire de 2022 et 2024 | Recalculer les décomptes depuis les données électorales et déclarations originales ; distinguer LFI, NUPES et NFP |
-| 9. Russie et Ukraine | Analyse exploratoire de 2014 à 2026 et votes cités | Vérifier chaque scrutin et le texte intégral des résolutions ; contrôler l'évolution chronologique et les positions individuelles |
-| 10. Programme économique | Question centrale et protocole esquissés | Recherche à conduire : programmes, chiffrages, évaluations indépendantes, hypothèses macroéconomiques et arbitrages |
+| 1. Populisme de gauche | Évaluation contradictoire intégrée ; conclusion provisoire : critique partiellement fondée. | Réutiliser l'évaluation ; contrôler uniquement les citations retenues dans le manuscrit. |
+| 2. Médias et contre-pouvoirs | Évaluation contradictoire intégrée ; restriction d'accès documentée dans un épisode, sans preuve d'une politique générale. | Réutiliser l'évaluation ; garder la défense de LFI et les limites de généralisation. |
+| 3. Conflictualité politique | Évaluation contradictoire intégrée ; attaques établies, causalité des ruptures non démontrée. | Intégrer le résultat du vote écologiste annoncé pour le 13 décembre 2026 ; pas de nouvelle recherche générale. |
+| 4. Démocratie interne | Évaluations et compléments judiciaires intégrés ; critique partiellement fondée. | Dernier contrôle ciblé sur statuts actuels, statut de l'appel nantais et exécution ; signaler comme non vérifié ce qui reste inaccessible. |
+| 5. Responsabilité des dirigeants | Évaluation Quatennens intégrée et enrichissements du 9 décembre dans le plan documentaire. | Contrôler à l'écoute les enregistrements primaires retenus (notamment BFMTV, 9 février 2023) ; clore les autres pistes sans élargissement. |
+| 6. Antisémitisme et stéréotypes | Dossier principal et synthèse mis à jour, avec rapport CNCDH 2025 et limites statistiques. | Vérifier les vidéos originales des seules citations retenues ; séparer propos individuels, attitudes de sympathisants et ligne officielle. |
+| 7. Hamas, 7 octobre et Gaza | Évaluation contradictoire intégrée ; compléments collectifs et personnels disponibles. PR #530 encore ouverte. | Écouter les vidéos originales du 8 mai et du 25 juin 2026 ; réconcilier PR #530 avec `main` avant fusion ou clôture. |
+| 8. Front républicain | Synthèse provisoire existante. | Vérifier les consignes officielles de 2017 et 2022 ; distinguer abstention, vote blanc et appel à voter ; intégrer 2024 comme contre-élément. |
+| 9. Russie et Ukraine | Déclarations et votes déjà recensés dans le dossier. | Stabiliser un tableau court des votes déterminants et de leurs textes, sans catalogue exhaustif. |
+| 10. Programme économique | Contre-budget annuel 2027 et estimations externes déjà documentés ; chiffrage consolidé pluriannuel annoncé pour début 2027. | Conclure provisoirement sur la transparence à date ; programmer une seule mise à jour après publication du chiffrage. |
 
-**Important :** les marqueurs de citation apparus dans les réponses de conversation (par exemple les identifiants commençant par « turn ») ne sont pas des identifiants pérennes. Ils ne doivent pas être repris tels quels dans les fichiers de Society Lab. Toute référence non reconstruite à partir d'une URL, d'un document ou d'une donnée consultable est à traiter comme non vérifiée.
+Le référentiel compte bien dix axes. La synthèse Wiki Knowledge les traite dans ses sections thématiques 2 à 11 ; les sections de méthode, de bilan et de références ne sont pas des axes supplémentaires.
 
-## 3. Travaux prioritaires
+Référence de pilotage détaillée : inventaire du corpus, statuts des dossiers et règles d'arrêt dans le dépôt Wiki Knowledge. Le dépôt public ne doit pas recopier le corpus privé ni exposer ses pièces de travail.
 
-### P0 — Audit documentaire des axes déjà rédigés (axes 6 à 9)
+## 3. Travaux prioritaires — chemin de clôture
 
-Pour chaque épisode cité :
+### P0 — terminer les contrôles de preuve qui peuvent modifier une qualification
 
-- retrouver la déclaration, le communiqué, le discours, le vote ou la décision dans sa version originale ;
-- enregistrer auteur/instance, date, lieu, support, URL stable et contexte ;
-- conserver le passage exact utile, sans extraire une phrase de son contexte ;
-- vérifier les corrections, retraits, clarifications et déclarations ultérieures ;
-- distinguer la date de l'événement, celle de la déclaration et celle de sa publication ;
-- identifier précisément le locuteur et l'instance engagée : Mélenchon, député, groupe parlementaire, direction, compte officiel, coalition ou eurodéputé ;
-- confronter le fait à au moins une source indépendante de qualité lorsque l'interprétation ou le contexte sont contestés ;
-- documenter les éléments contraires et les limites de l'inférence.
+1. **Axe 7 :** écouter les enregistrements originaux des 8 mai et 25 juin 2026 ; noter les timecodes, formulations et contexte. Réconcilier la PR #530 avec les mises à jour déjà fusionnées, puis la fusionner si elle apporte encore des éléments utiles ou la fermer avec justification.
+2. **Axe 4 :** dernière recherche ciblée sur les statuts associatifs à jour, la situation postérieure de l'appel nantais et l'exécution des décisions. Si une pièce demeure inaccessible, le dire explicitement ; ne pas inférer son inexistence.
+3. **Axes 5 et 6 :** écouter les sources audiovisuelles originales des citations effectivement retenues. Toute citation non contrôlée doit être reformulée comme propos rapporté ou retirée.
 
-Points de contrôle spécifiques :
+### P1 — fermer les analyses encore incomplètes
 
-**Axe 6 — Antisémitisme et stéréotypes**
-- Reconstituer les épisodes de novembre 2023, avril 2024 et mars 2025 à partir des déclarations et publications originales.
-- Vérifier précisément le contenu et le statut des sanctions évoquées en 2024 et 2026.
-- Pour chaque image ou formulation contestée, distinguer description observable, référence historique alléguée, réception publique, intention déclarée et conclusion éventuellement établie.
-- Ne pas inférer une intention antisémite à partir de la seule controverse ; ne pas écarter un effet stéréotypant au seul motif qu'une intention n'est pas démontrée.
-- Établir des critères comparables de traitement des responsables, candidats et militants, sans supposer que les situations sont identiques.
+4. **Axe 8 :** vérifier les consignes officielles de 2017 et 2022 sur pièces ; figer ensuite une comparaison courte.
+5. **Axe 9 :** vérifier les scrutins institutionnels déterminants, les textes soumis et les explications de vote ; limiter le tableau aux décisions qui changent l'interprétation.
+6. **Axe 3 :** intégrer le résultat du vote écologiste après le 13 décembre 2026, en une seule mise à jour.
+7. **Axe 10 :** conserver la conclusion provisoire sur la transparence du calendrier ; rouvrir l'analyse quantitative une fois, après publication du chiffrage consolidé annoncé pour début 2027.
 
-**Axe 7 — Hamas et Gaza**
-- Archiver le communiqué du groupe parlementaire LFI du 7 octobre 2023, les déclarations personnelles de Mélenchon, les prises de parole de Mathilde Panot et les communiqués ultérieurs.
-- Comparer les formulations successives sur le Hamas, les attaques contre les civils, les otages, le terrorisme et les crimes de guerre.
-- Vérifier les positions sur les civils palestiniens, les opérations israéliennes, le cessez-le-feu, le blocus, l'aide humanitaire et la solution politique.
-- Reprendre les décisions de la CIJ et de la CPI dans leur texte intégral ; ne jamais présenter une mesure conservatoire, un mandat d'arrêt ou une accusation comme un jugement définitif.
-- Séparer droit international humanitaire, Convention sur le génocide, compétence des juridictions et appréciations politiques.
+### Passage final — arbitrage et publication
 
-**Axe 8 — Front républicain**
-- Vérifier les consignes nationales et locales lors des présidentielles de 2022 et des législatives de 2022 et 2024.
-- Recalculer les désistements et consignes à partir des résultats officiels, des candidatures et des déclarations archivées.
-- Établir le dénominateur de chaque statistique : candidats concernés, circonscriptions, duels ou triangulaires, candidats qualifiés et candidats effectivement retirés.
-- Ne pas attribuer à LFI les décisions de l'ensemble de la NUPES ou du NFP.
-- Examiner aussi les décisions des autres partis : réciprocité, désistements et refus de soutenir certains candidats LFI.
-- Distinguer barrage électoral ponctuel, alliance programmatique et coalition gouvernementale.
+8. Construire une matrice pour les seules critiques retenues : fait, auteur/instance, source primaire, meilleure défense, contre-éléments, qualification, confiance et formulation publique.
+9. Choisir quatre à six questions transversales pour le manuscrit. Les dix axes sont le registre d'instruction, pas le plan obligatoire de l'article.
+10. Rédiger la synthèse Society Lab, effectuer une seule relecture contradictoire, vérifier les références et publier.
 
-**Axe 9 — Russie et Ukraine**
-- Reconstituer les positions de Mélenchon depuis 2014 sans projeter rétrospectivement l'organisation actuelle de LFI sur les déclarations antérieures.
-- Vérifier les communiqués de février 2022 et les anticipations antérieures à l'invasion.
-- Pour chaque vote parlementaire cité, récupérer le scrutin officiel, le texte soumis, les amendements, les explications de vote et les votes individuels.
-- Contrôler les votes européens directement dans les données du Parlement européen ; ne pas reprendre un tableau de presse sans vérifier les scrutins et les élus concernés.
-- Distinguer condamnation de l'agression, sanctions, aide humanitaire, aide militaire, restrictions d'emploi des armes, garanties de sécurité, OTAN, UE et négociation.
-- Évaluer les conséquences possibles des propositions pour la capacité de défense et la souveraineté ukrainiennes, sans assimiler toute réserve sur l'OTAN ou l'escalade à un soutien à la Russie.
-
-### P1 — Reconstituer les axes 1 à 5
-
-Le contenu détaillé de ces axes n'est pas présent dans le présent plan. Le récupérer depuis les échanges antérieurs avant de rédiger ou de compléter les analyses. Pour chaque axe :
-
-- établir une chronologie des épisodes pertinents ;
-- sélectionner des cas représentatifs et non uniquement les cas les plus polémiques ;
-- privilégier déclarations, décisions, textes, votes, statuts et documents originaux ;
-- distinguer la critique d'une idée, d'une stratégie, d'un comportement et d'une institution ;
-- rechercher les contre-exemples et les évolutions de position ;
-- identifier les éventuelles répétitions entre axes afin de ne pas compter plusieurs fois le même épisode comme preuve indépendante.
-
-Questions de contrôle :
-- Axe 1 : que signifie précisément le « populisme de gauche » dans le cadre étudié ? Examiner la représentation du peuple, la construction du peuple comme sujet politique, le pluralisme et les simplifications éventuelles. Distinguer concept théorique et étiquette polémique.
-- Axe 2 : documenter les critiques des médias, les relations avec journalistes et médias, les demandes de pluralisme et les cas de délégitimation. Distinguer critique argumentée, généralisation, intimidation et attaque personnelle.
-- Axe 3 : analyser les relations avec les autres gauches, les accords, ruptures, désaccords programmatiques et conflits publics. Replacer chaque épisode dans sa chronologie et son contexte électoral.
-- Axe 4 : examiner les règles formelles et leur application effective : adhésion, congrès, consultations, investitures, désignation des dirigeants, dissidences et voies de recours.
-- Axe 5 : construire une matrice engagements publics / décisions / réactions / corrections, en séparant Mélenchon, direction, groupe parlementaire, élus et organisation.
-
-### P1 — Traiter l'axe 10 : programme économique
-
-Comparer au minimum les programmes nationaux de 2022 et 2024, en identifiant précisément les versions et les périmètres. Ajouter les propositions ultérieures uniquement si elles sont formalisées et attribuables.
-
-Pour chaque mesure significative, construire une fiche comprenant :
-
-| Champ | Contenu attendu |
-|---|---|
-| Mesure | Formulation exacte et version du programme |
-| Population / assiette | Bénéficiaires, contribuables ou agents concernés |
-| Horizon | Annuel, pluriannuel, régime permanent ou transition |
-| Coût brut | Montant, année de prix et méthode |
-| Recettes / économies | Assiette, taux, comportement et rendement attendu |
-| Effets macroéconomiques | Croissance, emploi, inflation, importations, investissement |
-| Financement | Ressource explicitement associée ou financement non précisé |
-| Incertitude | Sensibilité aux hypothèses et scénarios |
-| Évaluation externe | Résultats convergents et divergents, méthode et limites |
-
-Travaux à conduire :
-- retrouver les chiffrages publiés par LFI et les documents méthodologiques qui les accompagnent ;
-- distinguer le chiffrage du parti, les évaluations indépendantes et les simulations conditionnelles ;
-- confronter plusieurs évaluations indépendantes sans considérer qu'une institution dispose automatiquement de la vérité ;
-- contrôler les doubles comptes, les interactions entre mesures, les effets de comportement et les délais de montée en charge ;
-- examiner recettes fiscales, dépenses, cotisations, dette, investissements et transferts ;
-- analyser les effets distributifs par niveau de revenu, patrimoine, âge, statut d'emploi, taille d'entreprise et territoire lorsque les données le permettent ;
-- documenter les arbitrages et les mesures non chiffrées ;
-- produire plusieurs scénarios si les hypothèses macroéconomiques déterminent fortement le résultat.
-
-Ne pas réduire l'évaluation à un chiffre de « coût total ». Le livrable doit montrer ce qui est calculable, ce qui dépend d'hypothèses et ce qui demeure insuffisamment documenté.
+Ne pas recommencer les axes 1 à 5, ne pas ajouter de nouvel axe, ne pas relire toutes les ressources et ne pas attendre le chiffrage 2027 pour publier une première synthèse clairement datée et limitée.
 
 ## 4. Synthèse transversale après les dix axes
 
@@ -179,7 +109,7 @@ La méthodologie de référence est METHODOLOGY.md, la charte CHARTER.md et le g
 La synthèse LFI ne pourra passer au statut validated que si :
 
 - [ ] les dix axes sont couverts et leurs périmètres sont explicites ;
-- [ ] les axes 1 à 5 ont été récupérés et réexaminés, pas simplement supposés terminés ;
+- [x] les axes 1 à 5 ont fait l'objet d'évaluations contradictoires intégrées ; seules les citations retenues dans le manuscrit restent à contrôler ;
 - [ ] les affirmations centrales reposent sur des sources identifiables et accessibles ;
 - [ ] les citations directes ont été contrôlées dans leur contexte ;
 - [ ] les votes et chiffres ont été recalculés ou vérifiés sur les sources institutionnelles ;
@@ -209,3 +139,4 @@ La synthèse LFI ne pourra passer au statut validated que si :
 | Date | Modification |
 |---|---|
 | 2026-12-08 | Création du plan de travail à partir de la grille des dix axes et des analyses exploratoires menées en conversation. |
+| 2026-12-09 | Mise à jour de l'état réel : évaluations des axes 1 à 5 intégrées dans le corpus documentaire ; chemin de clôture recentré sur les preuves résiduelles, les axes 8–9, la matrice et la synthèse. |
