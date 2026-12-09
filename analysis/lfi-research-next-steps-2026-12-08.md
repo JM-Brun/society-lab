@@ -26,7 +26,7 @@ Pour chaque session :
 | 3. Conflictualité avec les autres gauches | Analyse exploratoire antérieure | Non validé | Chronologie des alliances, ruptures, compromis et responsabilités réciproques |
 | 4. Démocratie interne | Cas et mécanismes déjà identifiés | Partiellement documenté, non validé | Vérifier statuts, instances, procédures, investitures, exclusions et recours |
 | 5. Responsabilité des dirigeants | Cadre d'imputation établi | Partiellement documenté, non validé | Matrice engagements / actes / réactions / corrections, par niveau de responsabilité |
-| 6. Antisémitisme et stéréotypes | Analyse et bilan provisoire rédigés | Exploratoire ; vérifications primaires restantes | Contrôler citations, contextes, chronologie Hanouna, sanctions et données CNCDH |
+| 6. Antisémitisme et stéréotypes | Dossier de consolidation créé le 9 décembre ; six sources et trois claims ajoutées aux registres | Consolidation intermédiaire ; non validé | Terminer les sources primaires manquantes, contrôler les incertitudes CNCDH et conduire la comparaison contradictoire |
 | 7. Hamas, Gaza et Hezbollah | Chronologie initiale et bilan provisoire rédigés | Exploratoire ; vérifications primaires et juridiques restantes | Vérifier prises de position ultérieures, Hezbollah, otages, droit humanitaire et propositions |
 | 8. Front républicain | Analyse exploratoire 2022–2024 | Non validé | Reconstituer les consignes originales et recalculer les décomptes officiels |
 | 9. Russie et Ukraine | Analyse exploratoire évoquée | Non validé | Chronologie depuis 2014, déclarations et scrutins officiels, souveraineté ukrainienne |
