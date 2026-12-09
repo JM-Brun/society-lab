@@ -86,8 +86,8 @@ Pour les sondages et données statistiques, préciser population, échantillon, 
 | 5. Responsabilité des dirigeants | Cohérence entre principes affichés et comportements | Évaluation Quatennens intégrée ; compléments du 9 décembre dans le plan documentaire. Restent les contrôles audiovisuels ciblés. |
 | 6. Antisémitisme et stéréotypes | Universalité des principes et rigueur des formulations | Dossier principal et synthèse mis à jour, rapport CNCDH 2025 intégré ; vérification des citations audiovisuelles retenues à terminer. |
 | 7. Hamas et Gaza | Condamnation des crimes, cadrage du 7 octobre et conduite de la guerre | Évaluation contradictoire intégrée ; PR #530 fermée comme dépassée après comparaison avec les documents plus récents de `main`. Écoute des vidéos originales du 8 mai et du 25 juin 2026 requise. |
-| 8. Front républicain | Rapport à l'extrême droite et consignes de vote | Synthèse provisoire ; vérifier les consignes officielles de 2017 et 2022 et intégrer 2024 comme contre-élément. |
-| 9. Russie et Ukraine | Analyse géopolitique, responsabilité et choix stratégiques | Déclarations et votes recensés ; finaliser un tableau court des scrutins déterminants et de leurs textes. |
+| 8. Front républicain | Rapport à l'extrême droite et consignes de vote | Revue documentaire terminée dans Wiki Knowledge : rejet explicite du vote Le Pen mais absence d'appel positif à voter Macron en 2017/2022 ; désistements NFP contre le RN en 2024. Ne pas relancer la recherche générale. |
+| 9. Russie et Ukraine | Analyse géopolitique, responsabilité et choix stratégiques | Revue des scrutins officiels 2022/2024/2025 et des justifications en séance terminée dans Wiki Knowledge. Distinguer condamnation de l'invasion et opposition à l'architecture stratégique des textes. |
 | 10. Programme économique | Transparence du chiffrage et explicitation des arbitrages | Contre-budget 2027 documenté ; chiffrage consolidé pluriannuel annoncé pour début 2027. Conserver une conclusion provisoire datée et programmer une seule mise à jour. |
 
 **Règle d'exécution :** les axes 1 à 5 sont en phase d'arbitrage éditorial, pas de recherche générale. Les nouvelles recherches sont limitées aux pièces qui peuvent modifier une qualification ou une formulation publique.
@@ -273,3 +273,27 @@ La synthèse finale doit permettre au lecteur de répondre à quatre questions :
 4. Quelles accusations dépassent les faits disponibles ou reposent sur des interprétations insuffisamment démontrées ?
 
 **Principe directeur :** attribuer chaque fait à son auteur réel, établir séparément s'il engage l'organisation, et proportionner toute conclusion aux preuves disponibles.
+
+
+## 8. Passage à la synthèse transversale — 9 décembre 2026
+
+Le travail documentaire a franchi une étape : les dix axes ont été regroupés dans une matrice privée de six questions transversales. Cette matrice fixe, pour chaque question, les faits retenus, la meilleure défense, la critique soutenable, les limites de conclusion et le niveau de confiance. Elle évite de transformer les dix axes en dix controverses juxtaposées ou de compter plusieurs fois le même événement.
+
+Le premier manuscrit est rédigé dans `analysis/lfi-melenchon-synthesis-draft-2026-12-09.md`. Il constitue une base de relecture, pas une publication finale. Il reprend six ensembles :
+1. mobilisation populaire et pluralisme ;
+2. participation militante et contrôle de la direction ;
+3. responsabilité des dirigeants ;
+4. universalisme, antisémitisme et réaction au 7 octobre ;
+5. front républicain et politique ukrainienne ;
+6. transparence économique.
+
+### Conditions de passage en publication
+
+- Contrôler à la source les seules citations directes qui seront conservées. Pour les enregistrements des axes 5 à 7 qui n'ont pas été écoutés, conserver le discours indirect ou supprimer le verbatim.
+- Mettre à jour la partie sur la conflictualité intragauche après le vote écologiste du 13 décembre 2026, en une seule passe.
+- Conserver les limites juridiques de l'axe 4 : les ordonnances de référé et de radiation ne sont pas des jugements définitifs au fond ; les statuts actuels ne sont pas certifiés publiquement.
+- Faire une seule relecture contradictoire du manuscrit : attribution des responsabilités, meilleure défense, contre-exemples, absence de double comptage, niveau de confiance.
+- Consolider la bibliographie et les liens vers les sources primaires ; dater explicitement les conclusions provisoires.
+- Publier une première synthèse sans attendre le chiffrage quinquennal, puis prévoir une seule mise à jour après sa publication annoncée pour début 2027.
+
+La recherche générale est close. Une nouvelle source n'est admise que si elle peut modifier un fait décisif, une attribution, une qualification, une défense majeure ou le niveau de confiance d'une proposition de la matrice.
