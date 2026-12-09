@@ -1,8 +1,8 @@
 # LFI et Jean-Luc Mélenchon — plan de recherche et de consolidation
 
 - **Projet :** Society Lab
-- **État documentaire :** 8 décembre 2026
-- **Statut :** plan de travail évolutif ; ce document n'est pas la synthèse finale
+- **État documentaire :** 9 décembre 2026
+- **Statut :** plan de clôture ; ce document n'est pas la synthèse finale
 - **Périmètre :** analyse politique contradictoire de LFI, de Jean-Luc Mélenchon et de leur environnement politique
 
 ## 1. Finalité
@@ -75,85 +75,34 @@ Pour les sondages et données statistiques, préciser population, échantillon, 
 
 ## 5. Les dix axes d'analyse
 
-L'état ci-dessous décrit l'avancement de la discussion de recherche au 8 décembre 2026 ; il ne constitue pas une validation indépendante de toutes les sources ni de toutes les conclusions déjà formulées.
+**État documentaire vérifié le 9 décembre 2026.** Les évaluations contradictoires des axes 1 à 5 sont désormais intégrées dans le corpus Wiki Knowledge. Le tableau distingue intégration des dossiers et clôture des preuves : une PR fusionnée ne signifie pas que chaque source primaire est définitivement contrôlée.
 
-| Axe | Question directrice | État de travail |
+| Axe | Question directrice | État de travail au 9 décembre 2026 |
 |---|---|---|
-| 1. Populisme de gauche | Représentation du peuple, simplification et pluralisme | Première analyse contradictoire engagée ; harmonisation et consolidation à effectuer |
-| 2. Médias et contre-pouvoirs | Critique légitime des médias ou délégitimation du contradicteur ? | Première analyse contradictoire engagée ; harmonisation et consolidation à effectuer |
-| 3. Conflictualité politique | Rapport aux partenaires et aux autres gauches | Première analyse contradictoire engagée ; harmonisation et consolidation à effectuer |
-| 4. Démocratie interne | Participation, pluralisme et concentration du pouvoir | Première analyse contradictoire engagée ; harmonisation et consolidation à effectuer |
-| 5. Responsabilité des dirigeants | Cohérence entre principes affichés et comportements | Première analyse contradictoire engagée ; harmonisation et consolidation à effectuer |
-| 6. Antisémitisme et stéréotypes | Universalité des principes et rigueur des formulations | Bilan provisoire établi ; vérifications résiduelles et comparaison à terminer |
-| 7. Hamas et Gaza | Condamnation des crimes, cadrage du 7 octobre et conduite de la guerre | Première chronologie et bilan provisoire établis ; approfondir les prises de position ultérieures et les propositions sur la guerre |
-| 8. Front républicain | Rapport à l'extrême droite et consignes de vote | À approfondir |
-| 9. Russie et Ukraine | Analyse géopolitique, responsabilité et choix stratégiques | À approfondir |
-| 10. Programme économique | Transparence du chiffrage et explicitation des arbitrages | À approfondir |
+| 1. Populisme de gauche | Représentation du peuple, simplification et pluralisme | Évaluation contradictoire intégrée ; critique partiellement fondée. Ne pas recommencer. |
+| 2. Médias et contre-pouvoirs | Critique légitime des médias ou délégitimation du contradicteur ? | Évaluation contradictoire intégrée ; critique partiellement fondée. Ne pas généraliser l'épisode documenté. |
+| 3. Conflictualité politique | Rapport aux partenaires et aux autres gauches | Évaluation contradictoire intégrée ; causalité des ruptures non démontrée. Attendre le vote écologiste du 13 décembre pour une mise à jour bornée. |
+| 4. Démocratie interne | Participation, pluralisme et concentration du pouvoir | Évaluations et compléments judiciaires intégrés ; critique partiellement fondée. Restent les statuts à jour et le suivi judiciaire postérieur. |
+| 5. Responsabilité des dirigeants | Cohérence entre principes affichés et comportements | Évaluation Quatennens intégrée ; compléments du 9 décembre dans le plan documentaire. Restent les contrôles audiovisuels ciblés. |
+| 6. Antisémitisme et stéréotypes | Universalité des principes et rigueur des formulations | Dossier principal et synthèse mis à jour, rapport CNCDH 2025 intégré ; vérification des citations audiovisuelles retenues à terminer. |
+| 7. Hamas et Gaza | Condamnation des crimes, cadrage du 7 octobre et conduite de la guerre | Évaluation contradictoire intégrée ; PR #530 encore ouverte. Écoute des vidéos originales du 8 mai et du 25 juin 2026 requise. |
+| 8. Front républicain | Rapport à l'extrême droite et consignes de vote | Synthèse provisoire ; vérifier les consignes officielles de 2017 et 2022 et intégrer 2024 comme contre-élément. |
+| 9. Russie et Ukraine | Analyse géopolitique, responsabilité et choix stratégiques | Déclarations et votes recensés ; finaliser un tableau court des scrutins déterminants et de leurs textes. |
+| 10. Programme économique | Transparence du chiffrage et explicitation des arbitrages | Contre-budget 2027 documenté ; chiffrage consolidé pluriannuel annoncé pour début 2027. Conserver une conclusion provisoire datée et programmer une seule mise à jour. |
 
-### Axe 1 — Populisme de gauche
+**Règle d'exécution :** les axes 1 à 5 sont en phase d'arbitrage éditorial, pas de recherche générale. Les nouvelles recherches sont limitées aux pièces qui peuvent modifier une qualification ou une formulation publique.
+### Axes 1 à 5 — évaluations contradictoires intégrées
 
-**Question :** la représentation du peuple et de l'oligarchie simplifie-t-elle le débat au point de fragiliser le pluralisme démocratique ?
+Les évaluations dédiées des axes 1 à 5 ont été réalisées et fusionnées dans le corpus documentaire :
 
-Travail restant :
-- vérifier les principales formulations de Mélenchon sur le peuple, les élites et la représentation ;
-- distinguer discours personnel et formulations programmatiques de LFI ;
-- examiner les garanties institutionnelles, les contre-pouvoirs et le pluralisme proposés ;
-- confronter les principes affichés aux pratiques et aux propositions concrètes.
+- Axe 1 : PR #520 — populisme et contre-arguments pluralistes.
+- Axe 2 : PR #521 — médias, accès à la presse et limites de généralisation.
+- Axe 3 : PR #522 — conflictualité intragauche, réponses et absence de causalité électorale démontrée.
+- Axe 4 : PR #523, complétée par #531, #533, #534 et #547 — participation, gouvernance, procédures et garanties.
+- Axe 5 : PR #524 — responsabilité des dirigeants et affaire Quatennens.
 
-**Livrable :** bilan séparant stratégie populiste, simplification rhétorique et éventuelle remise en cause du pluralisme.
+Ces travaux ne sont pas à recommencer. Les tâches restantes sont des contrôles ponctuels des sources primaires effectivement retenues dans le manuscrit, puis l'arbitrage transversal des conclusions. Les anciennes questions détaillées ci-dessous restent des repères analytiques, non une liste de recherches à rouvrir.
 
-### Axe 2 — Médias et contre-pouvoirs
-
-**Question :** la critique des médias relève-t-elle d'une critique démocratique légitime ou d'une délégitimation excessive des contradicteurs ?
-
-Travail restant :
-- constituer un corpus représentatif de déclarations de Mélenchon ;
-- distinguer critiques des propriétaires, lignes éditoriales, journalistes et institutions de régulation ;
-- examiner les campagnes et communications officielles de LFI ;
-- comparer les exigences de pluralisme revendiquées aux pratiques observables ;
-- distinguer désaccord éditorial, critique journalistique et atteinte à l'indépendance de la presse.
-
-**Livrable :** bilan de la cohérence entre critique des médias et respect du pluralisme médiatique.
-
-### Axe 3 — Conflictualité politique
-
-**Question :** la conflictualité renforce-t-elle le débat démocratique ou détériore-t-elle durablement les relations avec les autres forces politiques ?
-
-Travail restant :
-- reconstituer les principales séquences de conflit avec les partenaires de gauche ;
-- distinguer désaccords programmatiques, conflits stratégiques et attaques personnelles ;
-- examiner les initiatives de rapprochement, compromis et accords électoraux ;
-- documenter les responsabilités respectives dans les ruptures, sans présupposer qu'elles sont unilatérales ;
-- séparer déclarations de Mélenchon, décisions de LFI et positions des partenaires.
-
-**Livrable :** bilan des responsabilités respectives dans la conflictualité à gauche.
-
-### Axe 4 — Démocratie interne
-
-**Question :** les pratiques de LFI assurent-elles participation réelle, pluralisme interne et garanties contre la concentration du pouvoir ?
-
-Travail restant :
-- examiner les règles officielles et leur évolution ;
-- comparer procédures écrites et pratiques documentées ;
-- identifier mécanismes de désignation, décision, contestation et recours ;
-- documenter les désaccords internes et les réponses institutionnelles ;
-- distinguer rôle de Mélenchon, direction et instances collectives ;
-- ne pas généraliser à partir de témoignages isolés.
-
-**Livrable :** évaluation de la participation, du pluralisme, de la concentration du pouvoir et des garanties procédurales.
-
-### Axe 5 — Responsabilité des dirigeants
-
-**Question :** existe-t-il une cohérence entre les principes affichés par LFI et les comportements de ses dirigeants ?
-
-Travail restant :
-- vérifier les épisodes déjà recensés et leurs suites ;
-- distinguer responsabilité directe, responsabilité politique et responsabilité organisationnelle ;
-- comparer corrections, justifications et sanctions selon le statut des personnes ;
-- examiner les divergences éventuelles entre Mélenchon et la direction ;
-- vérifier l'homogénéité des exigences appliquées aux dirigeants, candidats et militants.
-
-**Livrable :** bilan de la responsabilité politique et de la cohérence des mécanismes de correction et de sanction.
 
 ### Axe 6 — Antisémitisme et stéréotypes
 
@@ -285,18 +234,20 @@ Après les dix axes, produire une matrice commune :
 
 La comparaison avec d'autres formations sert à contrôler l'application homogène des critères, pas à produire un classement partisan. Ne comparer que des cas suffisamment comparables en nature, gravité, statut de l'auteur et réaction institutionnelle.
 
-## 7. Ordre de travail
+## 7. Ordre de travail — chemin de clôture
 
-1. Terminer les vérifications résiduelles de l'axe 6.
-2. Compléter l'axe 7 en examinant les positions ultérieures de Mélenchon sur le Hamas, le Hezbollah, les otages et la guerre à Gaza, ainsi que la cohérence des propositions diplomatiques et juridiques.
-3. Traiter l'axe 8 à partir des consignes de vote et décisions électorales vérifiables.
-4. Traiter l'axe 9 à partir d'une chronologie avant et après février 2022.
-5. Traiter l'axe 10 par une analyse quantitative transparente des hypothèses et arbitrages.
-6. Reprendre les axes 1 à 5 pour harmoniser les imputations et vérifier les conclusions.
-7. Réaliser la comparaison transversale entre Mélenchon, LFI et les autres membres.
-8. Vérifier les sources, citations, dates et conclusions.
-9. Rédiger la synthèse générale pour Society Lab.
+1. **Axe 7 (P0) :** écouter les vidéos originales des 8 mai et 25 juin 2026, vérifier les citations et réconcilier la PR #530 avec `main` avant fusion ou clôture.
+2. **Axe 4 (P0) :** dernière recherche ciblée sur les statuts actuels, l'appel nantais et l'exécution des décisions ; classer explicitement comme non vérifiée toute pièce inaccessible.
+3. **Axes 5 et 6 (P0) :** contrôler à l'écoute les seuls enregistrements primaires qui seront cités dans le texte ; retirer ou reformuler les verbatims non vérifiés.
+4. **Axe 8 (P1) :** vérifier les consignes officielles de 2017 et 2022 sur pièces ; figer ensuite la comparaison.
+5. **Axe 9 (P1) :** contrôler les scrutins déterminants et les textes soumis ; ne pas constituer de catalogue exhaustif.
+6. **Axe 3 (jalon daté) :** intégrer une seule fois le résultat du vote écologiste annoncé pour le 13 décembre 2026.
+7. **Axe 10 (veille datée) :** ne pas retarder la synthèse ; réouvrir l'analyse quantitative après la publication du chiffrage consolidé annoncé pour début 2027.
+8. **Matrice transversale :** pour chaque critique retenue, consigner fait, auteur/instance, source primaire, meilleure défense, contre-éléments, qualification, confiance et formulation publique.
+9. **Rédaction :** sélectionner quatre à six questions transversales ; les dix axes restent le registre d'instruction, pas le plan obligatoire de l'article.
+10. **Publication :** une relecture contradictoire complète, contrôle des liens et références, puis publication.
 
+Ne pas reprendre les axes 1 à 5 depuis le début, ne pas ajouter d'axe, ne pas attendre le chiffrage 2027 pour publier une synthèse provisoire clairement datée.
 ## 8. Critères de validation avant publication
 
 La synthèse finale ne sera prête que si :
