@@ -82,7 +82,7 @@ Pour les sondages et données statistiques, préciser population, échantillon, 
 | 1. Populisme de gauche | Représentation du peuple, simplification et pluralisme | Évaluation contradictoire intégrée ; critique partiellement fondée. Ne pas recommencer. |
 | 2. Médias et contre-pouvoirs | Critique légitime des médias ou délégitimation du contradicteur ? | Évaluation contradictoire intégrée ; critique partiellement fondée. Ne pas généraliser l'épisode documenté. |
 | 3. Conflictualité politique | Rapport aux partenaires et aux autres gauches | Évaluation contradictoire intégrée ; causalité des ruptures non démontrée. Attendre le vote écologiste du 13 décembre pour une mise à jour bornée. |
-| 4. Démocratie interne | Participation, pluralisme et concentration du pouvoir | Évaluations et compléments judiciaires intégrés ; critique partiellement fondée. Restent les statuts à jour et le suivi judiciaire postérieur. |
+| 4. Démocratie interne | Participation, pluralisme et concentration du pouvoir | Évaluations et compléments judiciaires intégrés ; critique partiellement fondée. Le jugement du juge de l'exécution du 8 juin 2026 a liquidé à 40 000 € l'astreinte pour inexécution de la réintégration provisoire dans le dossier nantais. Restent les statuts à jour et le statut procédural ultérieur de l'appel. |
 | 5. Responsabilité des dirigeants | Cohérence entre principes affichés et comportements | Évaluation Quatennens intégrée ; compléments du 9 décembre dans le plan documentaire. Restent les contrôles audiovisuels ciblés. |
 | 6. Antisémitisme et stéréotypes | Universalité des principes et rigueur des formulations | Dossier principal et synthèse mis à jour, rapport CNCDH 2025 intégré ; vérification des citations audiovisuelles retenues à terminer. |
 | 7. Hamas et Gaza | Condamnation des crimes, cadrage du 7 octobre et conduite de la guerre | Évaluation contradictoire intégrée ; PR #530 fermée comme dépassée après comparaison avec les documents plus récents de `main`. Écoute des vidéos originales du 8 mai et du 25 juin 2026 requise. |
@@ -241,7 +241,7 @@ Les dix axes ont été instruits et regroupés dans la matrice transversale priv
 | Étape | État | Action résiduelle |
 |---|---|---|
 | Axes 1–3 | Évaluations intégrées | Vérifier seulement les affirmations effectivement reprises dans le manuscrit ; aucune collecte générale. |
-| Axe 4 — démocratie interne | Évaluation et audit procédural intégrés | Conserver les limites : statuts actuels non certifiés ; décisions de référé/radiation non assimilables à un jugement définitif au fond. |
+| Axe 4 — démocratie interne | Évaluation et audit procédural intégrés | Intégrer le jugement JEX du 8 juin 2026 (liquidation de 40 000 € d'astreinte pour inexécution) ; conserver les limites : statuts actuels non certifiés ; référé, liquidation d'astreinte et radiation ne tranchent pas définitivement le fond de l'exclusion. |
 | Axe 5 — responsabilité des dirigeants | Évaluation intégrée ; séquence Quatennens rédigée | Écoute humaine uniquement si un verbatim audiovisuel est conservé ; le manuscrit actuel privilégie les sources écrites et les comptes rendus. |
 | Axe 6 — antisémitisme et stéréotypes | Dossier principal et données CNCDH intégrés | Relecture des exemples, attribution des propos et limites statistiques ; ne pas déduire une causalité entre discours et attitudes mesurées. |
 | Axe 7 — Hamas/Hezbollah/Gaza | Évaluation contradictoire et complément collectif intégrés | Écouter les enregistrements du 8 mai et du 25 juin si des verbatims sont envisagés ; sinon conserver le discours indirect attribué aux sources secondaires. |
@@ -305,7 +305,7 @@ Le premier manuscrit est rédigé dans `analysis/lfi-melenchon-synthesis-draft-2
 
 - Contrôler à la source les seules citations directes qui seront conservées. Pour les enregistrements des axes 5 à 7 qui n'ont pas été écoutés, conserver le discours indirect ou supprimer le verbatim.
 - Mettre à jour la partie sur la conflictualité intragauche après le vote écologiste du 13 décembre 2026, en une seule passe.
-- Conserver les limites juridiques de l'axe 4 : les ordonnances de référé et de radiation ne sont pas des jugements définitifs au fond ; les statuts actuels ne sont pas certifiés publiquement.
+- Conserver les limites juridiques de l'axe 4 : l'ordonnance de référé, le jugement de liquidation d'astreinte et l'ordonnance de radiation ont des objets procéduraux distincts ; aucun ne constitue un jugement définitif au fond sur la légitimité de l'exclusion. Le jugement JEX établit en revanche l'inexécution de l'obligation provisoire de réintégration pour la période liquidée. Les statuts actuels ne sont pas certifiés publiquement.
 - Faire une seule relecture contradictoire du manuscrit : attribution des responsabilités, meilleure défense, contre-exemples, absence de double comptage, niveau de confiance.
 - Consolider la bibliographie et les liens vers les sources primaires ; dater explicitement les conclusions provisoires.
 - Publier une première synthèse sans attendre le chiffrage quinquennal, puis prévoir une seule mise à jour après sa publication annoncée pour début 2027.
