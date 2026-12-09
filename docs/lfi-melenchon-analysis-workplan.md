@@ -73,7 +73,11 @@ Pour chaque épisode ou critique :
 
 Pour les sondages et données statistiques, préciser population, échantillon, période, indicateur, dénominateur, incertitude et limites d'interprétation. Les attitudes de sympathisants ne sont pas des positions institutionnelles du parti et ne prouvent pas à elles seules une causalité imputable à un dirigeant.
 
-## 5. Les dix axes d'analyse
+## 5. Les neuf axes d'analyse
+
+**Périmètre ferme :** cette track porte sur les pratiques, déclarations, décisions, stratégies et comportements politiques de Mélenchon et de LFI. L'évaluation du programme économique, de son chiffrage et de son financement est explicitement exclue ; elle relève d'une track distincte et ne conditionne pas la clôture de celle-ci.
+
+**Grille normative transversale :** humanisme et dignité ; égalité et antiracisme ; solidarité ; horizontalité et démocratie interne ; émancipation et autonomie citoyenne ; refus du culte du chef ; antiautoritarisme, pluralisme et contradiction ; internationalisme et universalité des droits humains. Ces principes sont des critères de lecture des neuf axes, pas de nouveaux axes.
 
 L'état ci-dessous décrit l'avancement de la discussion de recherche au 8 décembre 2026 ; il ne constitue pas une validation indépendante de toutes les sources ni de toutes les conclusions déjà formulées.
 
@@ -85,11 +89,10 @@ L'état ci-dessous décrit l'avancement de la discussion de recherche au 8 déce
 | 4. Démocratie interne | Participation, pluralisme et concentration du pouvoir | Première analyse contradictoire engagée ; harmonisation et consolidation à effectuer |
 | 5. Responsabilité des dirigeants | Cohérence entre principes affichés et comportements | Première analyse contradictoire engagée ; harmonisation et consolidation à effectuer |
 | 6. Antisémitisme et stéréotypes | Universalité des principes et rigueur des formulations | Bilan provisoire établi ; vérifications résiduelles et comparaison à terminer |
-| 7. Hamas et Gaza | Condamnation des crimes, cadrage du 7 octobre et conduite de la guerre | Première chronologie et bilan provisoire établis ; approfondir les prises de position ultérieures et les propositions sur la guerre |
+| 7. Hamas, Gaza et Hezbollah | Condamnation des crimes, qualification des acteurs, droit international et conduite de la guerre | Première chronologie et bilan provisoire établis ; vérifier les positions ultérieures, notamment sur le Hezbollah |
 | 8. Front républicain | Rapport à l'extrême droite et consignes de vote | À approfondir |
 | 9. Russie et Ukraine | Analyse géopolitique, responsabilité et choix stratégiques | À approfondir |
-| 10. Programme économique | Transparence du chiffrage et explicitation des arbitrages | À approfondir |
-
+| 
 ### Axe 1 — Populisme de gauche
 
 **Question :** la représentation du peuple et de l'oligarchie simplifie-t-elle le débat au point de fragiliser le pluralisme démocratique ?
@@ -252,25 +255,10 @@ Travail à réaliser :
 
 **Livrable :** évaluation de la cohérence stratégique, de la prise en compte de la souveraineté ukrainienne et de la responsabilité russe.
 
-### Axe 10 — Programme économique
-
-**Question :** le programme économique est-il suffisamment chiffré, transparent et cohérent quant à ses hypothèses et arbitrages ?
-
-Travail à réaliser :
-- identifier les versions successives du programme et documents de chiffrage ;
-- vérifier hypothèses macroéconomiques, horizons temporels et périmètres ;
-- distinguer dépenses brutes, dépenses nettes et effets macroéconomiques attendus ;
-- contrôler recettes, rendements, doubles comptes et hypothèses de financement ;
-- examiner croissance, emploi, inflation, recettes fiscales et sensibilités à des scénarios moins favorables ;
-- analyser contraintes européennes, budgétaires, monétaires et institutionnelles ;
-- identifier gagnants, perdants, coûts, bénéfices et effets distributifs ;
-- distinguer propositions programmatiques, déclarations de Mélenchon et travaux d'experts associés.
-
-**Livrable :** évaluation de la transparence, de la cohérence interne et de la robustesse économique, sans assimiler désaccord idéologique et erreur de calcul.
 
 ## 6. Comparaison transversale et contrôle de cohérence
 
-Après les dix axes, produire une matrice commune :
+Après les neuf axes, produire une matrice commune :
 
 | Type de constat | Mélenchon | LFI | Autres membres |
 |---|---|---|---|
@@ -300,7 +288,7 @@ La comparaison avec d'autres formations sert à contrôler l'application homogè
 ## 8. Critères de validation avant publication
 
 La synthèse finale ne sera prête que si :
-- les dix axes sont couverts ;
+- les neuf axes sont couverts ;
 - chaque critique importante repose sur des faits identifiables ;
 - les sources primaires sont privilégiées et les citations contextualisées ;
 - les arguments contradictoires sont présentés loyalement ;
