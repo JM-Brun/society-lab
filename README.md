@@ -82,7 +82,7 @@ Chaque sujet de recherche doit disposer d'une synthèse autonome, datée et rév
 ## Documents fondateurs
 
 - [Charte éditoriale et méthode de synthèse](docs/editorial-charter.md)
-- [Plan de recherche et de consolidation — LFI et Jean-Luc Mélenchon](docs/lfi-melenchon-analysis-workplan.md) — dix axes, niveaux de responsabilité, protocole documentaire et travaux restants.
+- [Plan de recherche et de consolidation — LFI et Jean-Luc Mélenchon](docs/lfi-melenchon-analysis-workplan.md) — neuf axes, niveaux de responsabilité, protocole documentaire et travaux restants. Voir aussi la [feuille de route de clôture et de synthèse](docs/lfi-melenchon-synthesis-roadmap.md).
 - [Audit transversal de l'état des connaissances et des synthèses](docs/audit-transversal-etat-des-connaissances.md) — bilan comparatif des dossiers, preuves, synthèses, graphes et priorités de consolidation.
 - [Charte fondatrice](CHARTER.md)
 - [Méthodologie](METHODOLOGY.md)
