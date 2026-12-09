@@ -234,20 +234,34 @@ Après les dix axes, produire une matrice commune :
 
 La comparaison avec d'autres formations sert à contrôler l'application homogène des critères, pas à produire un classement partisan. Ne comparer que des cas suffisamment comparables en nature, gravité, statut de l'auteur et réaction institutionnelle.
 
-## 7. Ordre de travail — chemin de clôture
+## 7. Ordre de travail — chemin de clôture actualisé au 9 décembre 2026
 
-1. **Axe 7 (P0) :** écouter les vidéos originales des 8 mai et 25 juin 2026, vérifier les citations et réconcilier la PR #530 avec `main` avant fusion ou clôture.
-2. **Axe 4 (P0) :** dernière recherche ciblée sur les statuts actuels, l'appel nantais et l'exécution des décisions ; classer explicitement comme non vérifiée toute pièce inaccessible.
-3. **Axes 5 et 6 (P0) :** contrôler à l'écoute les seuls enregistrements primaires qui seront cités dans le texte ; retirer ou reformuler les verbatims non vérifiés.
-4. **Axe 8 (P1) :** vérifier les consignes officielles de 2017 et 2022 sur pièces ; figer ensuite la comparaison.
-5. **Axe 9 (P1) :** contrôler les scrutins déterminants et les textes soumis ; ne pas constituer de catalogue exhaustif.
-6. **Axe 3 (jalon daté) :** intégrer une seule fois le résultat du vote écologiste annoncé pour le 13 décembre 2026.
-7. **Axe 10 (veille datée) :** ne pas retarder la synthèse ; réouvrir l'analyse quantitative après la publication du chiffrage consolidé annoncé pour début 2027.
-8. **Matrice transversale :** pour chaque critique retenue, consigner fait, auteur/instance, source primaire, meilleure défense, contre-éléments, qualification, confiance et formulation publique.
-9. **Rédaction :** sélectionner quatre à six questions transversales ; les dix axes restent le registre d'instruction, pas le plan obligatoire de l'article.
-10. **Publication :** une relecture contradictoire complète, contrôle des liens et références, puis publication.
+Les dix axes ont été instruits et regroupés dans la matrice transversale privée Wiki Knowledge. Les recherches générales des axes 8 et 9 sont closes ; les axes 1 à 5 ne doivent pas être reconstruits. Le travail est maintenant une relecture ciblée et une préparation de publication.
 
-Ne pas reprendre les axes 1 à 5 depuis le début, ne pas ajouter d'axe, ne pas attendre le chiffrage 2027 pour publier une synthèse provisoire clairement datée.
+| Étape | État | Action résiduelle |
+|---|---|---|
+| Axes 1–3 | Évaluations intégrées | Vérifier seulement les affirmations effectivement reprises dans le manuscrit ; aucune collecte générale. |
+| Axe 4 — démocratie interne | Évaluation et audit procédural intégrés | Conserver les limites : statuts actuels non certifiés ; décisions de référé/radiation non assimilables à un jugement définitif au fond. |
+| Axe 5 — responsabilité des dirigeants | Évaluation intégrée ; séquence Quatennens rédigée | Écoute humaine uniquement si un verbatim audiovisuel est conservé ; le manuscrit actuel privilégie les sources écrites et les comptes rendus. |
+| Axe 6 — antisémitisme et stéréotypes | Dossier principal et données CNCDH intégrés | Relecture des exemples, attribution des propos et limites statistiques ; ne pas déduire une causalité entre discours et attitudes mesurées. |
+| Axe 7 — Hamas/Hezbollah/Gaza | Évaluation contradictoire et complément collectif intégrés | Écouter les enregistrements du 8 mai et du 25 juin si des verbatims sont envisagés ; sinon conserver le discours indirect attribué aux sources secondaires. |
+| Axe 8 — front républicain | Revue 2017/2022/2024 terminée | Pas de nouvelle recherche générale ; vérifier uniquement les liens cités dans le manuscrit. |
+| Axe 9 — Russie/Ukraine | Revue des scrutins et débats 2022/2024/2025 terminée | Pas de catalogue supplémentaire ; vérifier les textes et votes effectivement cités. |
+| Axe 10 — programme économique | Contre-budget annuel documenté ; chiffrage quinquennal attendu début 2027 | Publier une conclusion datée ; mise à jour unique après la publication annoncée. |
+| Matrice transversale | Créée dans Wiki Knowledge, PR #575 ouverte | Vérifier la cohérence entre matrice et manuscrit ; fusionner après contrôles de dépôt. |
+| Manuscrit | Premier jet dans Society Lab, PR #227 ouverte | Relecture contradictoire, contrôle des liens et références, puis décision de publication. |
+
+### Ordre d'exécution résiduel
+
+1. Terminer la relecture critique du manuscrit : démocratie interne, responsabilité des dirigeants, antisémitisme/7 octobre, puis pluralisme et choix stratégiques.
+2. Contrôler que chaque affirmation décisive dispose d'un lien directement adjacent vers une source primaire ou une source secondaire clairement identifiée.
+3. Vérifier les liens et la cohérence des attributions, notamment les distinctions Mélenchon / groupe parlementaire / instances / autres responsables.
+4. Effectuer une seule relecture contradictoire finale : meilleure défense, contre-exemples, absence de double comptage, niveau de confiance et formulation proportionnée.
+5. Intégrer le résultat du vote écologiste du 13 décembre 2026 en une seule mise à jour de l'axe 3.
+6. Publier une première synthèse datée sans attendre le chiffrage quinquennal ; prévoir une seule mise à jour après sa publication annoncée pour début 2027.
+
+La recherche générale est close. Une nouvelle source n'est admise que si elle peut modifier un fait décisif, une attribution, une qualification, une défense majeure ou le niveau de confiance d'une proposition de la matrice.
+
 ## 8. Critères de validation avant publication
 
 La synthèse finale ne sera prête que si :
