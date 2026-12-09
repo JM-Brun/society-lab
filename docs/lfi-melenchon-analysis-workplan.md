@@ -82,12 +82,12 @@ Pour les sondages et données statistiques, préciser population, échantillon, 
 | 1. Populisme de gauche | Représentation du peuple, simplification et pluralisme | Évaluation contradictoire intégrée ; critique partiellement fondée. Ne pas recommencer. |
 | 2. Médias et contre-pouvoirs | Critique légitime des médias ou délégitimation du contradicteur ? | Évaluation contradictoire intégrée ; critique partiellement fondée. Ne pas généraliser l'épisode documenté. |
 | 3. Conflictualité politique | Rapport aux partenaires et aux autres gauches | Évaluation contradictoire intégrée ; causalité des ruptures non démontrée. Attendre le vote écologiste du 13 décembre pour une mise à jour bornée. |
-| 4. Démocratie interne | Participation, pluralisme et concentration du pouvoir | Évaluations et compléments judiciaires intégrés ; critique partiellement fondée. Restent les statuts à jour et le suivi judiciaire postérieur. |
+| 4. Démocratie interne | Participation, pluralisme et concentration du pouvoir | Évaluations et compléments judiciaires intégrés ; critique partiellement fondée. Le jugement du juge de l'exécution du 8 juin 2026 a liquidé à 40 000 € l'astreinte pour inexécution de la réintégration provisoire dans le dossier nantais ([texte intégral Judilibre](https://www.courdecassation.fr/decision/6a286260cdc6046d47c00b6b)). Restent les statuts à jour et le statut procédural ultérieur de l'appel. |
 | 5. Responsabilité des dirigeants | Cohérence entre principes affichés et comportements | Évaluation Quatennens intégrée ; compléments du 9 décembre dans le plan documentaire. Restent les contrôles audiovisuels ciblés. |
 | 6. Antisémitisme et stéréotypes | Universalité des principes et rigueur des formulations | Dossier principal et synthèse mis à jour, rapport CNCDH 2025 intégré ; vérification des citations audiovisuelles retenues à terminer. |
 | 7. Hamas et Gaza | Condamnation des crimes, cadrage du 7 octobre et conduite de la guerre | Évaluation contradictoire intégrée ; PR #530 fermée comme dépassée après comparaison avec les documents plus récents de `main`. Écoute des vidéos originales du 8 mai et du 25 juin 2026 requise. |
-| 8. Front républicain | Rapport à l'extrême droite et consignes de vote | Synthèse provisoire ; vérifier les consignes officielles de 2017 et 2022 et intégrer 2024 comme contre-élément. |
-| 9. Russie et Ukraine | Analyse géopolitique, responsabilité et choix stratégiques | Déclarations et votes recensés ; finaliser un tableau court des scrutins déterminants et de leurs textes. |
+| 8. Front républicain | Rapport à l'extrême droite et consignes de vote | Revue documentaire terminée dans Wiki Knowledge : rejet explicite du vote Le Pen mais absence d'appel positif à voter Macron en 2017/2022 ; désistements NFP contre le RN en 2024. Ne pas relancer la recherche générale. |
+| 9. Russie et Ukraine | Analyse géopolitique, responsabilité et choix stratégiques | Revue des scrutins officiels 2022/2024/2025 et des justifications en séance terminée dans Wiki Knowledge. Distinguer condamnation de l'invasion et opposition à l'architecture stratégique des textes. |
 | 10. Programme économique | Transparence du chiffrage et explicitation des arbitrages | Contre-budget 2027 documenté ; chiffrage consolidé pluriannuel annoncé pour début 2027. Conserver une conclusion provisoire datée et programmer une seule mise à jour. |
 
 **Règle d'exécution :** les axes 1 à 5 sont en phase d'arbitrage éditorial, pas de recherche générale. Les nouvelles recherches sont limitées aux pièces qui peuvent modifier une qualification ou une formulation publique.
@@ -234,20 +234,34 @@ Après les dix axes, produire une matrice commune :
 
 La comparaison avec d'autres formations sert à contrôler l'application homogène des critères, pas à produire un classement partisan. Ne comparer que des cas suffisamment comparables en nature, gravité, statut de l'auteur et réaction institutionnelle.
 
-## 7. Ordre de travail — chemin de clôture
+## 7. Ordre de travail — chemin de clôture actualisé au 9 décembre 2026
 
-1. **Axe 7 (P0) :** écouter les vidéos originales des 8 mai et 25 juin 2026, vérifier les citations et réconcilier la PR #530 avec `main` avant fusion ou clôture.
-2. **Axe 4 (P0) :** dernière recherche ciblée sur les statuts actuels, l'appel nantais et l'exécution des décisions ; classer explicitement comme non vérifiée toute pièce inaccessible.
-3. **Axes 5 et 6 (P0) :** contrôler à l'écoute les seuls enregistrements primaires qui seront cités dans le texte ; retirer ou reformuler les verbatims non vérifiés.
-4. **Axe 8 (P1) :** vérifier les consignes officielles de 2017 et 2022 sur pièces ; figer ensuite la comparaison.
-5. **Axe 9 (P1) :** contrôler les scrutins déterminants et les textes soumis ; ne pas constituer de catalogue exhaustif.
-6. **Axe 3 (jalon daté) :** intégrer une seule fois le résultat du vote écologiste annoncé pour le 13 décembre 2026.
-7. **Axe 10 (veille datée) :** ne pas retarder la synthèse ; réouvrir l'analyse quantitative après la publication du chiffrage consolidé annoncé pour début 2027.
-8. **Matrice transversale :** pour chaque critique retenue, consigner fait, auteur/instance, source primaire, meilleure défense, contre-éléments, qualification, confiance et formulation publique.
-9. **Rédaction :** sélectionner quatre à six questions transversales ; les dix axes restent le registre d'instruction, pas le plan obligatoire de l'article.
-10. **Publication :** une relecture contradictoire complète, contrôle des liens et références, puis publication.
+Les dix axes ont été instruits et regroupés dans la matrice transversale privée Wiki Knowledge. Les recherches générales des axes 8 et 9 sont closes ; les axes 1 à 5 ne doivent pas être reconstruits. Le travail est maintenant une relecture ciblée et une préparation de publication.
 
-Ne pas reprendre les axes 1 à 5 depuis le début, ne pas ajouter d'axe, ne pas attendre le chiffrage 2027 pour publier une synthèse provisoire clairement datée.
+| Étape | État | Action résiduelle |
+|---|---|---|
+| Axes 1–3 | Évaluations intégrées | Vérifier seulement les affirmations effectivement reprises dans le manuscrit ; aucune collecte générale. |
+| Axe 4 — démocratie interne | Évaluation et audit procédural intégrés | Intégrer le jugement JEX du 8 juin 2026 (liquidation de 40 000 € d'astreinte pour inexécution ; [texte intégral Judilibre](https://www.courdecassation.fr/decision/6a286260cdc6046d47c00b6b)) ; conserver les limites : statuts actuels non certifiés ; référé, liquidation d'astreinte et radiation ne tranchent pas définitivement le fond de l'exclusion. |
+| Axe 5 — responsabilité des dirigeants | Évaluation intégrée ; séquence Quatennens rédigée | Écoute humaine uniquement si un verbatim audiovisuel est conservé ; le manuscrit actuel privilégie les sources écrites et les comptes rendus. |
+| Axe 6 — antisémitisme et stéréotypes | Dossier principal et données CNCDH intégrés | Relecture des exemples, attribution des propos et limites statistiques ; ne pas déduire une causalité entre discours et attitudes mesurées. |
+| Axe 7 — Hamas/Hezbollah/Gaza | Évaluation contradictoire et complément collectif intégrés | Écouter les enregistrements du 8 mai et du 25 juin si des verbatims sont envisagés ; sinon conserver le discours indirect attribué aux sources secondaires. |
+| Axe 8 — front républicain | Revue 2017/2022/2024 terminée | Pas de nouvelle recherche générale ; vérifier uniquement les liens cités dans le manuscrit. |
+| Axe 9 — Russie/Ukraine | Revue des scrutins et débats 2022/2024/2025 terminée | Pas de catalogue supplémentaire ; vérifier les textes et votes effectivement cités. |
+| Axe 10 — programme économique | Contre-budget annuel documenté ; chiffrage quinquennal attendu début 2027 | Publier une conclusion datée ; mise à jour unique après la publication annoncée. |
+| Matrice transversale | Créée dans Wiki Knowledge, PR #575 ouverte | Vérifier la cohérence entre matrice et manuscrit ; fusionner après contrôles de dépôt. |
+| Manuscrit | Premier jet dans Society Lab, PR #227 ouverte | Relecture contradictoire, contrôle des liens et références, puis décision de publication. |
+
+### Ordre d'exécution résiduel
+
+1. Terminer la relecture critique du manuscrit : démocratie interne, responsabilité des dirigeants, antisémitisme/7 octobre, puis pluralisme et choix stratégiques.
+2. Contrôler que chaque affirmation décisive dispose d'un lien directement adjacent vers une source primaire ou une source secondaire clairement identifiée.
+3. Vérifier les liens et la cohérence des attributions, notamment les distinctions Mélenchon / groupe parlementaire / instances / autres responsables.
+4. Effectuer une seule relecture contradictoire finale : meilleure défense, contre-exemples, absence de double comptage, niveau de confiance et formulation proportionnée.
+5. Intégrer le résultat du vote écologiste du 13 décembre 2026 en une seule mise à jour de l'axe 3.
+6. Publier une première synthèse datée sans attendre le chiffrage quinquennal ; prévoir une seule mise à jour après sa publication annoncée pour début 2027.
+
+La recherche générale est close. Une nouvelle source n'est admise que si elle peut modifier un fait décisif, une attribution, une qualification, une défense majeure ou le niveau de confiance d'une proposition de la matrice.
+
 ## 8. Critères de validation avant publication
 
 La synthèse finale ne sera prête que si :
@@ -273,3 +287,27 @@ La synthèse finale doit permettre au lecteur de répondre à quatre questions :
 4. Quelles accusations dépassent les faits disponibles ou reposent sur des interprétations insuffisamment démontrées ?
 
 **Principe directeur :** attribuer chaque fait à son auteur réel, établir séparément s'il engage l'organisation, et proportionner toute conclusion aux preuves disponibles.
+
+
+## 8. Passage à la synthèse transversale — 9 décembre 2026
+
+Le travail documentaire a franchi une étape : les dix axes ont été regroupés dans une matrice privée de six questions transversales. Cette matrice fixe, pour chaque question, les faits retenus, la meilleure défense, la critique soutenable, les limites de conclusion et le niveau de confiance. Elle évite de transformer les dix axes en dix controverses juxtaposées ou de compter plusieurs fois le même événement.
+
+Le premier manuscrit est rédigé dans `analysis/lfi-melenchon-synthesis-draft-2026-12-09.md`. Il constitue une base de relecture, pas une publication finale. Il reprend six ensembles :
+1. mobilisation populaire et pluralisme ;
+2. participation militante et contrôle de la direction ;
+3. responsabilité des dirigeants ;
+4. universalisme, antisémitisme et réaction au 7 octobre ;
+5. front républicain et politique ukrainienne ;
+6. transparence économique.
+
+### Conditions de passage en publication
+
+- Contrôler à la source les seules citations directes qui seront conservées. Pour les enregistrements des axes 5 à 7 qui n'ont pas été écoutés, conserver le discours indirect ou supprimer le verbatim.
+- Mettre à jour la partie sur la conflictualité intragauche après le vote écologiste du 13 décembre 2026, en une seule passe.
+- Conserver les limites juridiques de l'axe 4 : l'ordonnance de référé, le jugement de liquidation d'astreinte et l'ordonnance de radiation ont des objets procéduraux distincts ; aucun ne constitue un jugement définitif au fond sur la légitimité de l'exclusion. Le jugement JEX établit en revanche l'inexécution de l'obligation provisoire de réintégration pour la période liquidée. Les statuts actuels ne sont pas certifiés publiquement.
+- Faire une seule relecture contradictoire du manuscrit : attribution des responsabilités, meilleure défense, contre-exemples, absence de double comptage, niveau de confiance.
+- Consolider la bibliographie et les liens vers les sources primaires ; dater explicitement les conclusions provisoires.
+- Publier une première synthèse sans attendre le chiffrage quinquennal, puis prévoir une seule mise à jour après sa publication annoncée pour début 2027.
+
+La recherche générale est close. Une nouvelle source n'est admise que si elle peut modifier un fait décisif, une attribution, une qualification, une défense majeure ou le niveau de confiance d'une proposition de la matrice.
