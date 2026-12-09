@@ -187,7 +187,7 @@ Travail résiduel :
 
 **Livrable :** bilan définitif séparant Mélenchon, LFI, la direction et les autres membres.
 
-### Axe 7 — Hamas et Gaza
+### Axe 7 — Hamas, Gaza et Hezbollah
 
 **Question :** LFI condamne-t-elle clairement les crimes du Hamas tout en proposant une analyse rigoureuse de la conduite de la guerre par Israël et de ses conséquences pour les civils palestiniens ?
 
@@ -276,11 +276,11 @@ La comparaison avec d'autres formations sert à contrôler l'application homogè
 ## 7. Ordre de travail
 
 1. Terminer les vérifications résiduelles de l'axe 6.
-2. Compléter l'axe 7 en examinant les positions ultérieures de Mélenchon sur le Hamas, le Hezbollah, les otages et la guerre à Gaza, ainsi que la cohérence des propositions diplomatiques et juridiques.
-3. Traiter l'axe 8 à partir des consignes de vote et décisions électorales vérifiables.
-4. Traiter l'axe 9 à partir d'une chronologie avant et après février 2022.
-5. Traiter l'axe 10 par une analyse quantitative transparente des hypothèses et arbitrages.
-6. Reprendre les axes 1 à 5 pour harmoniser les imputations et vérifier les conclusions.
+2. Compléter l'axe 7 en examinant les positions ultérieures sur le Hamas, le Hezbollah, les otages, Gaza et le droit international.
+3. Consolider l'axe 4 (démocratie interne), puis l'axe 5 (responsabilité des dirigeants).
+4. Traiter l'axe 8 à partir des consignes de vote et décisions électorales vérifiables.
+5. Traiter l'axe 9 à partir d'une chronologie avant et après février 2022.
+6. Harmoniser les axes 1 à 3 et vérifier les imputations et conclusions.
 7. Réaliser la comparaison transversale entre Mélenchon, LFI et les autres membres.
 8. Vérifier les sources, citations, dates et conclusions.
 9. Rédiger la synthèse générale pour Society Lab.
