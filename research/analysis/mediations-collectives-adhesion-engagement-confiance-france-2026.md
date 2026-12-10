@@ -30,7 +30,7 @@ L'adhésion, la participation interne, la confiance et l'influence institutionne
 
 ## 2. Syndicats : faible adhésion, participation interne inégale
 
-La DARES, à partir des enquêtes Conditions de travail 2013 et 2019, estime qu'en 2019 10,3 % des salariés déclarent adhérer à un syndicat, soit 0,9 point de moins qu'en 2013. Le taux atteint 18,4 % dans la fonction publique et 7,8 % dans le privé. Le recul est plus marqué dans certains métiers et secteurs, notamment dans la fonction publique territoriale et dans plusieurs activités du privé.
+[La DARES, à partir des enquêtes Conditions de travail 2013 et 2019](https://dares.travail-emploi.gouv.fr/sites/default/files/73d70d2f04ce15c6ee16dbd65c81601e/2023-06.pdf), estime qu'en 2019 10,3 % des salariés déclarent adhérer à un syndicat, soit 0,9 point de moins qu'en 2013. Le taux atteint 18,4 % dans la fonction publique et 7,8 % dans le privé. Le recul est plus marqué dans certains métiers et secteurs, notamment dans la fonction publique territoriale et dans plusieurs activités du privé.
 
 Le taux d'adhésion ne suffit toutefois pas à décrire l'activité réelle des organisations. Parmi les salariés syndiqués, 59 % se déclarent simples adhérents et disent n'avoir jamais ou rarement participé aux activités de leur syndicat au cours des douze derniers mois ; cette part a augmenté de huit points depuis 2013. À l'inverse, 22 % déclarent une participation régulière, en recul de neuf points. La publication relève également une baisse de la participation aux élections professionnelles et aux activités syndicales.
 
@@ -40,7 +40,7 @@ Le taux d'adhésion ne suffit toutefois pas à décrire l'activité réelle des 
 
 ## 3. Associations : un engagement qui ne se réduit pas au militantisme politique
 
-Le baromètre DJEPVA 2025, réalisé par le CRÉDOC pour l'INJEP, indique que 43 % des 15-30 ans ont donné bénévolement du temps à une association au cours des douze mois précédant l'enquête : 28 % de façon régulière (au moins une fois par mois) et 15 % de façon ponctuelle.
+[Le baromètre DJEPVA 2025, réalisé par le CRÉDOC pour l'INJEP](https://injep.fr/wp-content/uploads/2025/09/Rapport-2025-15-Baro-jeunesse-2025_Cahier1.pdf), indique que 43 % des 15-30 ans ont donné bénévolement du temps à une association au cours des douze mois précédant l'enquête : 28 % de façon régulière (au moins une fois par mois) et 15 % de façon ponctuelle.
 
 Ce résultat interdit une lecture générale selon laquelle les jeunes se seraient retirés de toute forme d'action collective. Il faut cependant distinguer les domaines d'engagement : le sport constitue le premier domaine cité, devant notamment la jeunesse et l'éducation, la culture et les loisirs, l'environnement et la solidarité. Les pratiques bénévoles ne sont donc pas nécessairement orientées vers la contestation sociale ou la représentation politique.
 
@@ -50,7 +50,7 @@ Le même baromètre montre que 51 % des jeunes seulement estiment que leur avis 
 
 ## 4. Confiance politique : défiance différenciée plutôt que rejet uniforme
 
-La vague 17 du baromètre du CEVIPOF (janvier 2026) fait apparaître un contraste marqué entre organisations :
+[La vague 17 du baromètre du CEVIPOF (janvier 2026)](https://www.sciencespo.fr/cevipof/fr/actualites/barometre-de-la-confiance-politique-cevipof-2026-la-confiance-s-effondre-en-politique-la-proximite-fait-figure-de-refuge/) fait apparaître un contraste marqué entre organisations :
 - 15 % des répondants déclarent faire confiance aux partis politiques ;
 - 37 % aux syndicats ;
 - 60 % aux maires ;
