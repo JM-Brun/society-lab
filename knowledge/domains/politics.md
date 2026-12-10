@@ -25,3 +25,7 @@ Ne pas assimiler vote, opinion, visibilité médiatique, légitimité et accès 
 ## Analyses complémentaires
 
 - [Électorat de gauche : pluralité des profils, objectifs partagés et stratégies concurrentes](../../research/analysis/electorat-gauche-coalitions-objectifs-communs-2026.md) — lecture critique de la typologie 2026 de la Fondation Jean-Jaurès, distinguant priorités communes, préférences partisanes et limites de l'inférence.
+
+## Médiations et participation
+
+- [Médiations collectives en France : adhésion, engagement, confiance et capacité de représentation](../../research/analysis/mediations-collectives-adhesion-engagement-confiance-france-2026.md) — données sur syndicats, associations et confiance politique ; ne confond pas engagement, représentation et influence.
