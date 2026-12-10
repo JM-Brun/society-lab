@@ -30,3 +30,7 @@ Ne pas opposer mécaniquement classes et identités, reconnaissance et redistrib
 ## Analyses complémentaires
 
 - [Électorat de gauche : pluralité des profils, objectifs partagés et stratégies concurrentes](../../research/analysis/electorat-gauche-coalitions-objectifs-communs-2026.md) — contrepoint empirique sur la coexistence de priorités sociales partagées et de préférences politiques divergentes ; ne mesure pas directement les solidarités ni les médiations collectives.
+
+## Médiations collectives
+
+- [Médiations collectives en France : adhésion, engagement, confiance et capacité de représentation](../../research/analysis/mediations-collectives-adhesion-engagement-confiance-france-2026.md) — rapprochement critique des données DARES, INJEP et CEVIPOF ; distingue syndicalisation, bénévolat, confiance et représentation.
