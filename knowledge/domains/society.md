@@ -26,3 +26,7 @@ Ce domaine étudie les structures sociales, les expériences vécues, les normes
 ## Précautions analytiques
 
 Ne pas opposer mécaniquement classes et identités, reconnaissance et redistribution, expériences subjectives et mesures objectives. Une demande de reconnaissance n'est pas nécessairement une revendication séparatiste ; une politique redistributive ne neutralise pas automatiquement les discriminations. Distinguer les mécanismes théoriques des relations causales établies empiriquement.
+
+## Analyses complémentaires
+
+- [Électorat de gauche : pluralité des profils, objectifs partagés et stratégies concurrentes](../../research/analysis/electorat-gauche-coalitions-objectifs-communs-2026.md) — contrepoint empirique sur la coexistence de priorités sociales partagées et de préférences politiques divergentes ; ne mesure pas directement les solidarités ni les médiations collectives.
