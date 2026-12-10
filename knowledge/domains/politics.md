@@ -21,3 +21,7 @@ Ce domaine étudie les systèmes politiques, la représentation, les élections,
 Ne pas assimiler vote, opinion, visibilité médiatique, légitimité et accès au pouvoir. Une corrélation entre stratégie politique et résultat électoral ne démontre pas un effet causal. Distinguer les effets de court terme des transformations idéologiques de long terme, ainsi que les faits empiriques des arbitrages normatifs.
 
 - [Un commun accord : initiative citoyenne et assemblée délibérative](../../dossiers/un-commun-accord-assemblee-citoyenne.md) — étude du panel tiré au sort, de l'information, de la délibération, des garanties annoncées et des effets à évaluer ; voir la [synthèse provisoire](../../syntheses/un-commun-accord-assemblee-citoyenne.md).
+
+## Médiations et participation
+
+- [Médiations collectives en France : adhésion, engagement, confiance et capacité de représentation](../../research/analysis/mediations-collectives-adhesion-engagement-confiance-france-2026.md) — données sur syndicats, associations et confiance politique ; ne confond pas engagement, représentation et influence.
