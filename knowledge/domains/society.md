@@ -26,3 +26,5 @@ Ce domaine étudie les structures sociales, les expériences vécues, les normes
 ## Précautions analytiques
 
 Ne pas opposer mécaniquement classes et identités, reconnaissance et redistribution, expériences subjectives et mesures objectives. Une demande de reconnaissance n'est pas nécessairement une revendication séparatiste ; une politique redistributive ne neutralise pas automatiquement les discriminations. Distinguer les mécanismes théoriques des relations causales établies empiriquement.
+
+- [Médiations collectives en France : adhésion, engagement, confiance et capacité de représentation](../../research/analysis/mediations-collectives-adhesion-engagement-confiance-france-2026.md) — rapprochement critique des données DARES, INJEP et CEVIPOF ; distingue syndicalisation, bénévolat, confiance et représentation.
