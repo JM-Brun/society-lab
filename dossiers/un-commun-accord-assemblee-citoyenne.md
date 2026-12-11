@@ -1,5 +1,5 @@
 ---
-id: "DOSSIER-UN-COMMUN-ACCORD-DELIBERATIVE-ASSEMBLY"
+id: "aOSSIER-UN-COMMUN-ACCORD-DE'IBERATIVE-ASSEMBLY"
 title: "Un commun accord : initiative citoyenne, assemblée délibérative et six dilemmes de société"
 summary: "Documente l'initiative Un commun accord, son assemblée de 150 citoyens tirés au sort, son dispositif d'information et de délibération, ses garanties annoncées et les six dilemmes retenus. Distingue les déclarations de l'organisateur des vérifications indépendantes et évalue le processus à partir de la littérature sur les assemblées citoyennes."
 status: "researching"
@@ -11,7 +11,7 @@ claim_ids: []
 study_ids: ["STUDY-VAN-DER-DOES-JACQUET-2023-SPILLOVER", "STUDY-DEMOCRATIC-INNOVATIONS-META-ANALYSIS-2024", "STUDY-GERMANN-2025-REPRESENTATIVENESS-LEGITIMACY"]
 hypothesis_ids: []
 concept_ids: ["CONCEPT-DELIBERATIVE-DEMOCRACY", "CONCEPT-MINI-PUBLIC", "CONCEPT-CITIZEN-SORTITION", "CONCEPT-DELIBERATIVE-QUALITY", "CONCEPT-POLITICAL-LEGITIMACY"]
-last_reviewed: "2026-11-17"
+last_reviewed: "2026-12-11"
 tags: ["TAG-LEVEL-NATIONAL", "TAG-METHOD-COMPARATIVE"]
 ---
 
@@ -287,3 +287,191 @@ Cette session semble marquer le passage d'une phase d'acculturation générale v
 ### Source
 
 - Compte rendu attribué à Un commun accord, republié par Savoir Animal, 10 novembre 2026 : https://savoir-animal.fr/3e-session-un-commun-accord-150-citoyens-confrontent-points-de-vue-sur-grands-dilemmes/
+
+## 17. Publication de la liste finale des six dilemmes (mise à jour du 11 décembre 2026)
+
+La page d'actualité officielle « Voici la liste finale des 6 dilemmes » (URL canonique : https://www.uncommunaccord.fr/actualites/voici-la-liste-finale-des-6-dilemmes-un-commun-accord) confirme les six formulations retenues. La FAQ officielle et la page d'accueil reprennent également cette liste. La publication précise le fil rouge revendiqué par l'initiative : « Au 21e siècle, pouvons-nous encore espérer tout avoir ? ». Elle indique que la consultation publique a recueilli 92 000 contributions et 48 000 propositions de nouvelles thématiques, puis que le comité d'organisation a finalisé les six dilemmes en concertation avec des représentants des 150 citoyens. Ces volumes et cette procédure restent des déclarations de l'organisateur, non des résultats audités indépendamment.
+
+### Formulations exactes retenues
+
+1. **Alimentation** — « Peut-on manger une nourriture saine et produite en France à un prix abordable ? »
+2. **Intelligence artificielle** — « Doit-on limiter le développement de l’intelligence artificielle ? »
+3. **Mobilités et énergie** — « Peut-on s’affranchir rapidement des carburants fossiles sans contraindre la liberté de déplacement ? »
+4. **Aménagement et biodiversité** — « Peut-on aménager et développer les territoires tout en préservant les espaces naturels ? »
+5. **Eau** — « Peut-on continuer à consommer de l’eau comme avant, alors que les sécheresses se multiplient ? »
+6. **Réindustrialisation** — « Doit-on réindustrialiser le pays quitte à en assumer les coûts économiques et environnementaux ? »
+
+### Lecture transversale du cadrage
+
+Les six questions ne sont pas six objets homogènes. Elles combinent des formulations descriptives, des arbitrages normatifs et des présupposés différents. Elles doivent être analysées comme des cadrages de délibération, et non comme des propositions scientifiques déjà validées.
+
+| Dilemme | Tension rendue visible | Variables et ambiguïtés à expliciter |
+|---|---|---|
+| Alimentation | Qualité nutritionnelle, origine nationale et accessibilité économique | Définition de « sain » ; production française des matières premières ou transformation ; contenu importé des intrants ; prix payé, revenu disponible et coût complet environnemental ; répartition de la valeur dans la chaîne. |
+| IA | Bénéfices attendus du développement et maîtrise de ses risques | Développement de la recherche, capacité des modèles, déploiement, usages et infrastructures ne sont pas équivalents ; distinguer interdiction, moratoire, plafonnement, régulation par les usages et conditions d'autorisation. |
+| Mobilités | Réduction rapide de la dépendance fossile et liberté effective de déplacement | Distinguer besoin de mobilité, accessibilité des services et usage de la voiture ; différencier territoires, motifs, personnes, voyageurs et fret ; préciser ce que signifie « rapidement » et quelles alternatives sont disponibles. |
+| Territoires | Développement, logement et infrastructures face à la préservation des milieux | Distinguer artificialisation, densification, rénovation, renaturation, fragmentation écologique et consommation d'espaces ; préciser les échelles territoriales et les fonctions écologiques concernées. |
+| Eau | Maintien des usages et adaptation à une disponibilité hydrique plus variable | Distinguer prélèvement, consommation nette, restitution, stockage et qualité ; usages domestiques, agricoles, industriels et énergétiques ; saisonnalité et bassin versant ; sécheresse météorologique, agricole et hydrologique. |
+| Réindustrialisation | Capacités productives et souveraineté face aux coûts économiques et écologiques | Distinguer relocalisation, création nette de capacités et montée en gamme ; dépendances amont ; emplois et valeur ajoutée ; subventions et coûts d'opportunité ; impacts locaux et cycle de vie des produits. |
+
+### Ce que la sélection permet — et ne permet pas — de dire
+
+- Les six thèmes couvrent plusieurs systèmes interdépendants : alimentation, numérique, énergie et mobilité, foncier et biodiversité, eau, industrie. Ils permettent donc d'étudier des arbitrages qui traversent plusieurs politiques publiques plutôt que six secteurs étanches.
+- Le fil rouge « peut-on encore tout avoir ? » met l'accent sur les limites, les contraintes et les arbitrages. C'est un cadrage intelligible pour ouvrir une délibération, mais il peut aussi orienter l'attention vers la rareté et le renoncement. Il faudra examiner si les travaux font également place aux complémentarités, innovations, changements d'organisation et co-bénéfices.
+- Les formulations sont asymétriques : certaines demandent « peut-on », d'autres « doit-on » ; la question sur l'eau évoque explicitement une situation de sécheresses croissantes ; celle sur la réindustrialisation introduit d'emblée l'acceptation de coûts. Ces différences méritent une analyse de cadrage, sans suffire à établir une intention d'orienter les réponses.
+- Le choix des six sujets est attribué au comité d'organisation, en concertation avec des représentants du panel, après une consultation publique. Il ne faut donc pas présenter la liste comme un vote direct des 92 000 personnes, ni comme une sélection statistique représentative de leurs préférences.
+- La consultation en ligne, la consultation des membres du panel et la décision finale du comité sont trois composantes distinctes. Les données disponibles ne détaillent pas encore la pondération respective de ces apports, les critères de sélection, les propositions écartées, les éventuelles reformulations ni les désaccords lors de la finalisation.
+
+Une publication secondaire datée du 13 octobre 2026 confirme que la liste a été présentée aux citoyens lors de la deuxième session des 10 et 11 octobre, après une double consultation du grand public et des membres de l'assemblée. Elle rapporte également que le fil rouge commun était celui de la possibilité de « tout avoir ». Cette corroboration confirme le calendrier général, mais ne constitue pas un audit des contributions ni des critères de sélection.
+
+### Conséquences pour la suite de la recherche
+
+1. Obtenir la liste initiale des dilemmes proposés, les résultats détaillés de la consultation et les 48 000 propositions (ou une documentation méthodologique permettant d'en comprendre le traitement).
+2. Documenter la consultation distincte des 150 citoyens : question posée, modalités, nombre de répondants et rôle des représentants consultés.
+3. Reconstituer les critères du comité d'organisation : complémentarité des sujets, faisabilité délibérative, équilibre entre domaines, fréquence des contributions ou autres critères.
+4. Comparer les formulations initiales et finales pour repérer les déplacements de cadrage, sans inférer une intention à partir du seul texte final.
+5. Suivre la manière dont les citoyens décomposent les dilemmes, reformulent les questions et font émerger des complémentarités ou des désaccords au fil des sessions.
+
+### Source ajoutée
+
+- Un commun accord, « Voici la liste finale des 6 dilemmes », actualité officielle : https://www.uncommunaccord.fr/actualites/voici-la-liste-finale-des-6-dilemmes-un-commun-accord (consultée le 11 décembre 2026).
+- Corroboration secondaire : Mémento Paris, « Société / “Un commun accord” retient six grands dilemmes pour les travaux de ses 150 citoyens », 13 octobre 2026 : https://www.lememento.paris/article_13-10-2026-societe-un-commun-accord-retient-six-grands-dilemmes-pour-les-travaux-de-ses-150-citoyens.
+
+
+## 12. Contrepoints indépendants et enjeux de redevabilité — 11 décembre 2026
+
+Deux sources récentes permettent de replacer le dispositif dans un contexte plus large, sans prétendre l'évaluer directement.
+
+### Un reportage à mi-parcours : l'enjeu de la prise en compte
+
+Le reportage du *Monde* du 6 décembre 2026 décrit l'assemblée à mi-parcours et rapporte notamment l'interrogation d'une participante sur la manière dont les propositions pourront peser dans le débat présidentiel et être reprises par les candidats. L'article précise que les 150 citoyens doivent sélectionner les propositions qu'ils souhaitent mettre en avant en février 2027 et qu'un week-end supplémentaire a été annoncé pour leur présentation.
+
+Ce reportage apporte un matériau qualitatif utile : la question de la réception des propositions est déjà présente dans les préoccupations rapportées. Il ne permet toutefois pas de conclure que cette inquiétude est majoritaire, ni de mesurer la qualité des échanges ou la représentativité des témoignages cités. Il faut distinguer l'existence d'une interrogation, attestée par le reportage, de sa fréquence dans le panel.
+
+### Le cadre institutionnel : participation, décision et redevabilité
+
+Dans son rapport du 17 septembre 2026 sur les dispositifs de participation citoyenne à la décision publique, la Cour des comptes relève l'hétérogénéité des dispositifs de l'État, l'absence de cadre méthodologique partagé et les difficultés d'évaluation de leur impact sur la décision publique. Elle insiste sur la redevabilité : les responsables compétents doivent expliciter les suites données aux contributions et motiver les décisions de prise en compte, de modification ou de rejet.
+
+Ce rapport ne porte pas sur Un commun accord et ses conclusions ne peuvent pas lui être imputées. Il fournit néanmoins une grille d'analyse pertinente pour la phase post-assemblée : publication des propositions, identification de leurs destinataires, réponse explicite des responsables sollicités, justification des suites et suivi dans le temps.
+
+### Questions à documenter pour la suite
+
+- Les participants décideront-ils eux-mêmes du format de présentation et des destinataires de leurs propositions ? Le site officiel indique qu'ils choisiront la manière de s'adresser aux Français et pourront, s'ils le souhaitent, rencontrer les candidats.
+- Les responsables politiques sollicités s'engageront-ils à répondre proposition par proposition, y compris en cas de rejet ou de modification ?
+- Un mécanisme de suivi permettra-t-il de distinguer visibilité médiatique, reprise dans les programmes, décision formelle et mise en œuvre effective ?
+- Les désaccords internes, les propositions minoritaires et les arbitrages seront-ils publiés avec les propositions retenues ?
+
+**Conclusion intermédiaire :** la publication des recommandations ne suffira pas à établir leur influence. La qualité démocratique de la démarche dépendra aussi de la traçabilité de leur réception et de la capacité des destinataires à rendre compte de leurs décisions. Cette exigence vaut pour une initiative indépendante comme pour les dispositifs publics, même si leurs mandats et leurs obligations ne sont pas identiques.
+
+Sources :
+- [Le Monde, reportage du 6 décembre 2026](https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html).
+- [Cour des comptes, rapport du 17 septembre 2026](https://www.ccomptes.fr/fr/publications/les-dispositifs-de-participation-citoyenne-la-decision-publique).
+
+
+## 13. Les auditions publiées : cartographie du matériau d'information — 11 décembre 2026
+
+La vidéothèque officielle met à disposition des enregistrements d'auditions d'experts devant les 150 citoyens. La page d'accueil officielle présente notamment trois auditions de la troisième session, datées du 24 novembre 2026 :
+
+| Dilemme | Intervenants annoncés | Enregistrement |
+|---|---|---:|
+| Alimentation | Aurélie Catallo, Nicolas Bricas, Quentin Mathieu | 1 h 16 min 18 s |
+| Eau | Yves Tramblay, Hélène Arambourou, Sébastien Chazot | 1 h 04 min 18 s |
+| Réindustrialisation | Xavier Timbeau, Olivier Lluansi, Anthony Morlet-Lavidalie | 1 h 17 min 56 s |
+| Intelligence artificielle | Laurence Devillers, Arthur Grimonpont, Sylvia Serfaty | vidéo répertoriée ; durée à vérifier |
+| Carburants et déplacements | Aurélien Bigo, Diane Strauss, Christian Gollier | vidéo répertoriée ; durée à vérifier |
+| Aménagement et nature | Virginie Dumoulin, Fabrice Bonnifet, Leila Thominiaux | vidéo répertoriée ; durée à vérifier |
+
+Les noms et les six thèmes des auditions de la troisième session sont rapportés par la vidéothèque et sa description relayée par une source secondaire. Les trois premières lignes et leurs durées sont également visibles sur la page d'accueil officielle. Les pages individuelles et les enregistrements doivent être consultés avant de considérer cette cartographie comme définitivement vérifiée.
+
+### Ce que cette documentation permet déjà d'établir
+
+- Les six dilemmes ont donné lieu à des auditions thématiques distinctes, avec plusieurs intervenants annoncés par sujet.
+- Le dispositif ne se limite pas à une consultation d'opinion : il comporte une phase d'information par auditions avant la délibération.
+- Les auditions sont un matériau empirique central pour étudier le cadrage de l'information : disciplines mobilisées, pluralité des diagnostics, scénarios, incertitudes, intérêts et désaccords présentés.
+- La seule diversité apparente des profils ou le nombre d'intervenants ne suffit pas à démontrer le pluralisme. Il faut examiner les contenus, les sources, les hypothèses, les controverses et les questions des citoyens.
+
+### Protocole d'analyse à appliquer aux vidéos
+
+Pour chaque intervention, la fiche d'analyse devra relever :
+1. **Position et expertise** : fonction, discipline, institutions et éventuels intérêts pertinents, sans réduire l'argument à l'identité de son auteur.
+2. **Propositions factuelles** : chiffres, ordres de grandeur, périodes, populations et périmètres géographiques.
+3. **Chaîne de preuve** : sources citées, données primaires, modèles, hypothèses et incertitudes.
+4. **Diagnostic causal** : mécanismes invoqués et distinction entre corrélation, causalité et scénario.
+5. **Options et arbitrages** : solutions présentées, coûts, bénéfices, gagnants, perdants et conditions de faisabilité.
+6. **Contradictions et angles morts** : résultats concurrents, arguments non traités et points de consensus réellement établis.
+7. **Interaction avec les citoyens** : questions, objections et réponses, en distinguant les échanges enregistrés des discussions non publiées.
+
+Aucune conclusion sur la qualité scientifique ou l'équilibre des auditions ne doit être tirée de la seule liste des intervenants. Les enregistrements n'ont pas encore été transcrits ni évalués argument par argument dans ce travail.
+
+### Suite de l'ingestion
+
+L'analyse doit commencer par les trois vidéos mises en avant sur le site officiel (alimentation, eau, réindustrialisation), puis couvrir les trois autres domaines de la troisième session. Pour chacune, il faudra rechercher les présentations originales des intervenants et les sources scientifiques citées, puis confronter les affirmations importantes à des travaux indépendants. La synthèse publique ne reprendra que les constats vérifiés et les désaccords documentés.
+
+Sources :
+- [Vidéothèque officielle d'Un commun accord](https://www.uncommunaccord.fr/videotheque).
+- [Page d'accueil officielle — dernières auditions](https://www.uncommunaccord.fr/), qui présente les trois auditions et leurs durées.
+- [Description secondaire recensant les six auditions du 24 novembre et les intervenants](https://podtail.com/podcast/les-actus-locales-de-rlp/jancovici-un-commun-accord-les-citoyens-se-par).
+
+
+## 14. Quatrième session : premières propositions et retour des acteurs de terrain — 6 décembre 2026
+
+Un reportage attribué à *Reporterre*, republié sur OnePlanete, documente la quatrième session des 5 et 6 décembre. Il décrit le travail en petits groupes sur les deux dilemmes attribués à chaque citoyen et la consolidation de premières propositions. Plus de trente représentants de collectivités, d'entreprises, de syndicats et d'associations auraient été sollicités ; parmi les personnes citées figurent des responsables d'Air France, de SNCF Voyageurs et de Biocoop.
+
+Pour le dilemme des déplacements, le reportage rapporte des arguments distincts : renchérir les transports thermiques par une taxe carbone avec redistribution vers les ménages modestes ; développer des alternatives ; et envisager des restrictions sur les vols en l'absence d'alternative décarbonée viable. Ils illustrent un arbitrage entre signal-prix, compensation sociale, disponibilité des alternatives et limites physiques de la décarbonation. Ce ne sont pas des conclusions de l'assemblée, mais des positions rapportées dans un reportage ponctuel.
+
+Le reportage mentionne aussi un participant décrivant l'intérêt de l'apprentissage lors des premières sessions. Il ne mesure pas la progression des connaissances de l'ensemble du panel et ne donne ni les productions écrites des groupes, ni le degré d'accord, ni la distribution des positions.
+
+**Conséquence analytique :** le processus passe de l'information générale à la confrontation avec des acteurs de terrain et à l'élaboration de premières propositions. Il devient important de documenter qui est entendu, sur quel périmètre, avec quel temps de parole, quelles données et quelles possibilités de contradiction. La diversité sectorielle des intervenants ne garantit pas, à elle seule, une représentation équilibrée des intérêts.
+
+Source : [reportage attribué à Reporterre, republié sur OnePlanete, 6 décembre 2026](https://oneplanete.com/actualite-en-continu/un-commun-accord-de-jean-marc-jancovici-des-citoyens-motives-qui-craignent-detre-ignores/).
+
+
+## 15. Dilemme alimentaire : élargir le cadrage au système alimentaire — 11 décembre 2026
+
+### 15.1. Une présentation annoncée, mais pas encore vérifiable
+
+Aurélie Catallo, directrice du programme Agriculture et Alimentation France de l'IDDRI, indique publiquement avoir introduit l'audition consacrée à l'alimentation et partagé la présentation préparée pour les 150 citoyens. Elle précise avoir repris des graphiques ou données de Lucile Rogissart, Anne Laurent, Pierre-Marie Aubert et Xavier Poux. Le fichier joint n'a pas pu être récupéré dans cette ingestion : il n'est donc pas possible d'en décrire le contenu, d'en contrôler les graphiques ou d'en vérifier les références.
+
+Les commentaires publics sous cette publication constituent un matériau de réception, non une consultation représentative. Ils font émerger plusieurs questions qui méritent d'être intégrées à la grille d'analyse : la rémunération et les conditions de travail agricoles ; les pesticides et l'ultra-transformation ; le rôle des industries agroalimentaires ; les soutiens publics au modèle existant ; la cohérence agronomique à l'échelle des systèmes de production. Xavier Poux propose notamment d'élargir l'analyse au-delà des équilibres macro- et micronutritionnels pour examiner pesticides, transformation et cohérence agronomique (dont le scénario TYFA). Ces commentaires ne doivent pas être attribués à l'ensemble des experts ni aux citoyens.
+
+Source : [publication d'Aurélie Catallo sur LinkedIn](https://fr.linkedin.com/posts/aur%C3%A9lie-catallo-32376623b_dilemme-alimentation-un-commun-accord-activity-7525834002142773248-Czpr).
+
+### 15.2. Le prix payé n'est pas le coût total du système
+
+L'étude du BASIC sur la création de valeur et les coûts sociétaux du système alimentaire français propose de regarder ensemble la chaîne de valeur, les soutiens publics et certaines dépenses publiques de réparation ou de compensation. Pour 2021, sa synthèse estime à au moins 19,1 milliards d'euros les dépenses publiques associées à des impacts négatifs du système alimentaire et à 48,4 milliards les soutiens publics identifiés aux acteurs du système. Elle estime également à 30,1 milliards les bénéfices nets cumulés des acteurs privés du système.
+
+Ces trois montants ne sont pas interchangeables : les 19,1 milliards correspondent aux dépenses publiques comptabilisées pour des impacts attribués au système, non à la totalité des dommages sanitaires, sociaux et écologiques ; les 48,4 milliards désignent des soutiens publics, pas des coûts à ajouter mécaniquement aux premiers ; les bénéfices privés relèvent d'un autre agrégat comptable. Les données concernent 2021. L'étude, commandée par un consortium associatif et réalisée par le BASIC, est un travail de recherche documenté, mais son périmètre, ses règles d'attribution et ses conventions comptables doivent être examinés dans le rapport intégral et ses annexes avant de reprendre ses chiffres comme des faits stabilisés.
+
+L'apport principal pour le dilemme est conceptuel : le prix en caisse ne mesure ni la rémunération de chaque maillon, ni les soutiens publics, ni les dépenses collectives de santé et de réparation écologique. La question du « prix abordable » pour les ménages ne peut donc être séparée de celle du partage de la valeur, du financement public et des coûts déplacés vers les travailleurs, les contribuables ou les générations futures.
+
+Source : [BASIC, Étude sur la création de valeur et les coûts sociétaux du système alimentaire français — synthèse](https://basic.coop/v2/content/uploads/2024/11/BASIC_Couts-societaux-systeme-alimentaire_Synthese_octobre2025_vfinale2.pdf).
+
+### 15.3. La production française : capacité, spécialisation et dépendances
+
+L'Insee rappelle que l'agriculture et les industries agroalimentaires représentent ensemble environ 3,5 % du PIB et près de 5 % de l'emploi total, soit 1,4 million d'emplois en équivalent temps plein. La France est le premier producteur européen de produits agricoles bruts en valeur en 2023, mais le nombre d'exploitations continue de diminuer, tandis que leur taille moyenne et leur spécialisation augmentent. L'Insee recense près de 350 000 exploitations en 2023 et une surface moyenne de 76 hectares. Ces données décrivent une puissance productive agrégée, pas l'autonomie du système alimentaire pour chaque produit, ni l'accès effectif à une alimentation de qualité.
+
+L'entretien d'Aurélie Catallo publié par l'IDDRI souligne que la France dispose de 29 millions d'hectares de surface agricole utile (54 % du territoire), ce qui rend théoriquement possible de nourrir la population par la production domestique, mais au prix de transformations majeures de la production et de la consommation. Le même entretien rappelle que l'Union européenne est importatrice nette de calories, notamment sous forme de protéines. Le policy brief de l'IDDRI sur les risques agricoles met en avant les dépendances aux engrais azotés et aux protéines végétales importées, et propose diversification territoriale et circularité comme leviers de résilience.
+
+Il faut donc distinguer quatre notions souvent confondues : production agricole située en France ; origine française des ingrédients ; autonomie en intrants et aliments pour animaux ; capacité à satisfaire une demande alimentaire définie en quantité, qualité nutritionnelle et prix. « Produit en France » ne signifie pas nécessairement « système autonome ».
+
+Sources :
+- [Insee, Tissu productif et approches sectorielles — agriculture et revenus agricoles (6 novembre 2026)](https://www.insee.fr/fr/statistiques/9080401).
+- [IDDRI, PAC, climat, souveraineté alimentaire : enjeux d'une agriculture française (mars 2026)](https://www.iddri.org/fr/publications-et-evenements/autre-publication/pac-climat-souverainete-alimentaire-enjeux-dune).
+- [IDDRI, Améliorer la gestion des risques agricoles : propositions pour la PAC et le CFP 2028-2034 (mai 2026)](https://www.iddri.org/sites/default/files/PDF/Publications/Catalogue%20Iddri/Propositions/202605-PB0326-gestion%20risques%20agricoles.pdf).
+
+### 15.4. Un cadrage plus complet pour comparer les propositions
+
+La formulation initiale juxtapose trois critères — santé, prix abordable, production française — mais ne précise pas leurs définitions ni leur hiérarchie. Pour instruire le dilemme sans le réduire à un slogan, les propositions devront être évaluées au regard d'au moins six dimensions :
+
+1. **Accès et abordabilité** : prix rapporté au revenu disponible, qualité et diversité accessibles, précarité alimentaire, écarts territoriaux et temps disponible pour cuisiner.
+2. **Qualité alimentaire** : équilibre nutritionnel, sécurité sanitaire, degré de transformation, contaminants et pesticides ; ces critères ne sont pas réductibles à un seul indicateur.
+3. **Rémunération et travail** : revenu agricole par filière, rémunération du travail familial et salarié, endettement, conditions de travail et capacité de renouvellement des générations.
+4. **Valeur et pouvoir dans la chaîne** : partage de la valeur entre producteurs, fournisseurs d'intrants, transformateurs, distributeurs et restauration ; concentration et pouvoir de négociation.
+5. **Empreinte écologique et résilience** : climat, eau, sols, biodiversité, intrants, dépendances aux importations et résistance aux chocs climatiques ou géopolitiques.
+6. **Action publique** : répartition des soutiens, commande publique, règles commerciales, protection sociale, politiques de santé et coût des impacts supportés collectivement.
+
+Cette grille ne présuppose pas que les objectifs sont toujours incompatibles. Elle oblige à préciser les mécanismes par lesquels une mesure améliore une dimension, en dégrade éventuellement une autre, et répartit ses effets entre ménages, agriculteurs, salariés, entreprises, contribuables et territoires.
+
+**Point de vigilance sur les revenus agricoles :** les chiffres de pauvreté doivent être comparés avec leurs définitions exactes. L'Insee indique pour 2021 un taux de pauvreté de 15,1 % parmi les ménages agricoles, contre 13,1 % parmi l'ensemble des ménages ayant des revenus d'activité, tout en montrant une forte dispersion des niveaux de vie et le rôle des revenus non agricoles et patrimoniaux. Ce résultat n'est pas directement interchangeable avec les 18 % avancés par le BASIC : le champ et les conventions doivent être rapprochés avant de conclure à une contradiction.
+
+La suite de l'analyse doit récupérer la présentation originale, examiner ses références, puis confronter les affirmations importantes aux sources primaires. En l'état, le matériau permet déjà d'améliorer la grille de lecture, pas de juger la qualité de l'audition elle-même.
