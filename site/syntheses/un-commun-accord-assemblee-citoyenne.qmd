@@ -76,7 +76,7 @@ Une lecture systémique doit distinguer les conflits réels de ressources, les c
 
 ## Ce que la sélection des six sujets établit
 
-L'organisateur indique que la consultation publique a recueilli 92 000 contributions et 48 000 propositions de nouvelles thématiques. La liste finale aurait été arrêtée par le comité d'organisation en concertation avec des représentants des 150 citoyens.
+L'organisateur indique que la consultation publique a recueilli 92 000 contributions et 48 000 propositions de nouvelles thématiques. Selon l'organisateur, le comité a arrêté la liste finale en concertation avec des représentants des 150 citoyens.
 
 Ces chiffres et cette procédure sont des déclarations de l'organisateur. Ils ne signifient pas que les 92 000 contributeurs ont voté directement sur les six formulations, ni que la liste constitue un échantillon statistiquement représentatif des préférences. Les critères de sélection, les propositions écartées, les règles de regroupement et les éventuelles reformulations restent à documenter.
 
@@ -109,4 +109,4 @@ Les six dilemmes sont donc une porte d'entrée vers les arbitrages collectifs, p
 - [Méta-analyse des effets des innovations démocratiques sur les participants (2024)](https://doi.org/10.1111/1475-6765.12722).
 - Germann (2025), [représentativité et légitimité perçue](https://doi.org/10.1017/S0007123424000322).
 
-[Consulter le dossier documentaire et la synthèse de référence dans le dépôt GitHub](https://github.com/JM-Brun/society-lab/tree/main/syntheses).
+[Consulter le dossier documentaire et la synthèse de référence dans le dépôt GitHub](https://github.com/JM-Brun/society-lab/blob/main/syntheses/un-commun-accord-assemblee-citoyenne.md).
