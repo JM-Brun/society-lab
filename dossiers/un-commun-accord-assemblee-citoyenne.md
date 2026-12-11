@@ -366,3 +366,48 @@ Ce rapport ne porte pas sur Un commun accord et ses conclusions ne peuvent pas l
 Sources :
 - [Le Monde, reportage du 6 décembre 2026](https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html).
 - [Cour des comptes, rapport du 17 septembre 2026](https://www.ccomptes.fr/fr/publications/les-dispositifs-de-participation-citoyenne-la-decision-publique).
+
+
+## 13. Les auditions publiées : cartographie du matériau d'information — 11 décembre 2026
+
+La vidéothèque officielle met à disposition des enregistrements d'auditions d'experts devant les 150 citoyens. La page d'accueil officielle présente notamment trois auditions de la troisième session, datées du 24 novembre 2026 :
+
+| Dilemme | Intervenants annoncés | Enregistrement |
+|---|---|---:|
+| Alimentation | Aurélie Catallo, Nicolas Bricas, Quentin Mathieu | 1 h 16 min 18 s |
+| Eau | Yves Tramblay, Hélène Arambourou, Sébastien Chazot | 1 h 04 min 18 s |
+| Réindustrialisation | Xavier Timbeau, Olivier Lluansi, Anthony Morlet-Lavidalie | 1 h 17 min 56 s |
+| Intelligence artificielle | Laurence Devillers, Arthur Grimonpont, Sylvia Serfaty | vidéo répertoriée ; durée à vérifier |
+| Carburants et déplacements | Aurélien Bigo, Diane Strauss, Christian Gollier | vidéo répertoriée ; durée à vérifier |
+| Aménagement et nature | Virginie Dumoulin, Fabrice Bonnifet, Leila Thominiaux | vidéo répertoriée ; durée à vérifier |
+
+Les noms et les six thèmes des auditions de la troisième session sont rapportés par la vidéothèque et sa description relayée par une source secondaire. Les trois premières lignes et leurs durées sont également visibles sur la page d'accueil officielle. Les pages individuelles et les enregistrements doivent être consultés avant de considérer cette cartographie comme définitivement vérifiée.
+
+### Ce que cette documentation permet déjà d'établir
+
+- Les six dilemmes ont donné lieu à des auditions thématiques distinctes, avec plusieurs intervenants annoncés par sujet.
+- Le dispositif ne se limite pas à une consultation d'opinion : il comporte une phase d'information par auditions avant la délibération.
+- Les auditions sont un matériau empirique central pour étudier le cadrage de l'information : disciplines mobilisées, pluralité des diagnostics, scénarios, incertitudes, intérêts et désaccords présentés.
+- La seule diversité apparente des profils ou le nombre d'intervenants ne suffit pas à démontrer le pluralisme. Il faut examiner les contenus, les sources, les hypothèses, les controverses et les questions des citoyens.
+
+### Protocole d'analyse à appliquer aux vidéos
+
+Pour chaque intervention, la fiche d'analyse devra relever :
+1. **Position et expertise** : fonction, discipline, institutions et éventuels intérêts pertinents, sans réduire l'argument à l'identité de son auteur.
+2. **Propositions factuelles** : chiffres, ordres de grandeur, périodes, populations et périmètres géographiques.
+3. **Chaîne de preuve** : sources citées, données primaires, modèles, hypothèses et incertitudes.
+4. **Diagnostic causal** : mécanismes invoqués et distinction entre corrélation, causalité et scénario.
+5. **Options et arbitrages** : solutions présentées, coûts, bénéfices, gagnants, perdants et conditions de faisabilité.
+6. **Contradictions et angles morts** : résultats concurrents, arguments non traités et points de consensus réellement établis.
+7. **Interaction avec les citoyens** : questions, objections et réponses, en distinguant les échanges enregistrés des discussions non publiées.
+
+Aucune conclusion sur la qualité scientifique ou l'équilibre des auditions ne doit être tirée de la seule liste des intervenants. Les enregistrements n'ont pas encore été transcrits ni évalués argument par argument dans ce travail.
+
+### Suite de l'ingestion
+
+L'analyse doit commencer par les trois vidéos mises en avant sur le site officiel (alimentation, eau, réindustrialisation), puis couvrir les trois autres domaines de la troisième session. Pour chacune, il faudra rechercher les présentations originales des intervenants et les sources scientifiques citées, puis confronter les affirmations importantes à des travaux indépendants. La synthèse publique ne reprendra que les constats vérifiés et les désaccords documentés.
+
+Sources :
+- [Vidéothèque officielle d'Un commun accord](https://www.uncommunaccord.fr/videotheque).
+- [Page d'accueil officielle — dernières auditions](https://www.uncommunaccord.fr/), qui présente les trois auditions et leurs durées.
+- [Description secondaire recensant les six auditions du 24 novembre et les intervenants](https://podtail.com/podcast/les-actus-locales-de-rlp/jancovici-un-commun-accord-les-citoyens-se-par).
