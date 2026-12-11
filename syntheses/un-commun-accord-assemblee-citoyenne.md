@@ -20,7 +20,7 @@ confidence: "low"
 
 ## 1. Synthèse exécutive
 
-L'initiative annonce six week-ends de travail à Paris entre septembre 2026 et février 2027, avec un panel de 150 personnes recrutées par Toluna Harris Interactive / Le Terrain. Le dispositif associe auditions d'experts, délibération, plateforme de participation publique et formulation de propositions. L'organisateur annonce quatre garants, un hébergement administratif par The Shift Project et un budget prévisionnel de 3 M€. Six dilemmes ont été retenus dans les domaines de l'alimentation, de l'IA, de l'énergie et des mobilités, de l'aménagement, de l'eau et de l'industrie. Ces éléments décrivent le projet tel qu'il est présenté par son organisateur ; ils ne suffisent pas à vérifier l'indépendance réelle, les biais de recrutement, le pluralisme des informations ou les effets du processus. Au 17 novembre 2026, l'assemblée est en cours : aucune conclusion sur la qualité finale des recommandations ou leur influence ne peut être tirée.
+L'initiative annonce six week-ends de travail à Paris entre septembre 2026 et février 2027, avec un panel de 150 personnes recrutées par Toluna Harris Interactive / Le Terrain. Le dispositif associe auditions d'experts, délibération, plateforme de participation publique et formulation de propositions. L'organisateur annonce quatre garants, un hébergement administratif par The Shift Project et un budget prévisionnel de 3 M€. Six dilemmes ont été retenus dans les domaines de l'alimentation, de l'IA, de l'énergie et des mobilités, de l'aménagement, de l'eau et de l'industrie. Ces éléments décrivent le projet tel qu'il est présenté par son organisateur ; ils ne suffisent pas à vérifier l'indépendance réelle, les biais de recrutement, le pluralisme des informations ou les effets du processus. Au 11 décembre 2026, la liste finale des six dilemmes est publiée et l'assemblée poursuit ses travaux jusqu'en février 2027. La FAQ précise qu'environ 200 000 numéros de téléphone ont été composés pour constituer le panel, mais les taux de contact, d'acceptation, de refus et d'attrition ne sont pas fournis. Aucune conclusion sur la qualité finale des recommandations ou leur influence ne peut donc être tirée.
 
 ## 2. Question et périmètre
 
@@ -110,7 +110,7 @@ Le panel vise la diversité de la population française. Les six dilemmes peuven
 
 ## 11. Sources essentielles et traçabilité
 
-- Un commun accord, site officiel et FAQ, consultés le 17 novembre 2026 : https://www.uncommunaccord.fr/
+- Un commun accord, site officiel et FAQ, consultés le 11 décembre 2026 : https://www.uncommunaccord.fr/ et https://www.uncommunaccord.fr/foire-aux-questions
 - Un commun accord, « Qui sommes-nous ? » : https://www.uncommunaccord.fr/qui-sommes-nous
 - Un commun accord, « Les soutiens » : https://www.uncommunaccord.fr/soutiens
 - Un commun accord, « Charte des financeurs » : https://www.uncommunaccord.fr/charte_financeurs.pdf
