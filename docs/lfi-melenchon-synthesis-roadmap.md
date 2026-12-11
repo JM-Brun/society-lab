@@ -119,15 +119,28 @@ Chaque conclusion importante est qualifiée : établie, partiellement fondée, d
 
 **Sortie attendue :** synthèse publique publiable, traçable et révisable.
 
-## 7. Architecture documentaire attendue
+## 7. Architecture documentaire et frontière entre dépôts
 
-- **Dossiers par axe :** analyse détaillée, chronologie, preuves, contre-preuves, responsabilités et conclusion.
-- **Registre des sources :** sources primaires et secondaires, métadonnées, URL, date, localisation des passages et statut de vérification.
-- **Registre des claims :** affirmations substantielles, qualification, liens vers les sources favorables et défavorables, limites et révisions.
-- **Matrice transversale :** épisodes, axes concernés, valeurs mises à l'épreuve, imputations, éléments favorables/contraires, conclusion.
-- **Synthèse publique :** raisonnement général et hiérarchisé, renvoyant aux dossiers et sources.
+### Wiki Knowledge — corpus canonique d'investigation
 
-Ne pas créer une fiche claim pour chaque phrase. Réutiliser les identifiants existants ; créer des identifiants sémantiques stables uniquement lorsque nécessaire. Ne pas recopier des identifiants de citation temporaires issus des conversations.
+Le dépôt privé `JM-Brun/wiki-knowledge` reste l'espace de travail documentaire et la source de vérité pour :
+- les sources primaires et secondaires, leur ingestion, leurs métadonnées et leur provenance ;
+- les extractions, citations localisées, vérifications et limites méthodologiques ;
+- les claims, leurs qualifications, leurs liens vers les preuves et leur historique de révision ;
+- les dossiers détaillés par axe, chronologies, contre-preuves, matrices et audits ;
+- les files de recherche, les contrôles résiduels et les documents de travail.
+
+Les investigations déjà présentes dans Wiki Knowledge doivent être réutilisées, pas recommencées ni déplacées. Toute nouvelle source ou ingestion relative à cette track doit être intégrée d'abord dans ce dépôt, selon son protocole documentaire.
+
+### Society Lab — cadrage et restitution publique
+
+Le dépôt public `JM-Brun/society-lab` conserve :
+- le périmètre éditorial, les questions directrices et les critères de clôture ;
+- la feuille de route et les priorités de synthèse ;
+- la synthèse publique, ses arguments hiérarchisés et ses références vérifiables ;
+- des liens vers les ressources publiques et, lorsque pertinent, les identifiants canoniques du corpus privé sans en recopier le contenu.
+
+Ne pas y créer un second registre d'ingestion, un duplicata des dossiers détaillés ou une copie des claims déjà suivis dans Wiki Knowledge. Une affirmation reprise dans la synthèse doit rester traçable jusqu'à sa source et à son dossier canonique. Les références temporaires issues des conversations ne sont jamais des identifiants documentaires.
 
 ## 8. Conditions de clôture d'un axe
 
@@ -142,7 +155,7 @@ Un axe est clos lorsque :
 - [ ] les responsabilités sont imputées au bon niveau ;
 - [ ] chaque conclusion est qualifiée et proportionnée ;
 - [ ] les incertitudes et lacunes sont explicites ;
-- [ ] les sources et claims sont persistés et reliés dans le dépôt.
+- [ ] les sources, ingestions, claims et vérifications sont persistés dans Wiki Knowledge ; Society Lab ne reprend que les références nécessaires à la synthèse.
 
 ## 9. Conditions de clôture de la track
 
