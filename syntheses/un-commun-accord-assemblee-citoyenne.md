@@ -161,7 +161,7 @@ Source : [compte rendu du troisième week-end, 10 novembre 2026](https://savoir-
 
 ## 15. Cadrage final des six dilemmes et portée de la sélection — 11 décembre 2026
 
-La publication officielle fixe les six formulations retenues et les rattache au fil rouge : « Au 21e siècle, pouvons-nous encore espérer tout avoir ? ». Elle indique que le comité d'organisation a finalisé les dilemmes en concertation avec des représentants des 150 citoyens, après une consultation publique annoncée à 92 000 contributions et 48 000 propositions de nouvelles thématiques. Ces nombres et cette procédure sont rapportés par l'organisateur ; les données détaillées et les règles de sélection ne sont pas publiées dans cette ressource.
+La publication officielle fixe les six formulations retenues et les rattache au fil rouge : « Au 21e siècle, pouvons-nous encore espérer tout avoir ? ». Elle indique que le comité d'organisation a finalisé les dilemmes en concertation avec des représentants des 150 citoyens, après une consultation publique au cours de laquelle, selon la FAQ, 92 000 personnes ont donné leur avis sur une liste de propositions et 48 000 propositions de nouvelles thématiques ont été recueillies. Ces nombres et cette procédure sont rapportés par l'organisateur ; les données détaillées et les règles de sélection ne sont pas publiées dans ces pages. La FAQ précise par ailleurs qu'environ 200 000 numéros de téléphone auraient été composés en juillet et août pour constituer le panel, avec un objectif de diversité selon le genre, l'âge, le diplôme, la catégorie socioprofessionnelle, la région et le type de territoire. Les taux de contact, d'acceptation, de refus et d'attrition, ainsi que la composition effective du panel, restent à documenter.
 
 ### Les six questions
 
@@ -211,4 +211,5 @@ La synthèse Society Lab doit rester centrée sur la portée démocratique du di
 ### Sources de cette actualisation
 
 - [Publication officielle : les six dilemmes retenus](https://www.uncommunaccord.fr/actualites/voici-la-liste-finale-des-6-dilemmes-un-commun-accord) — source primaire pour les formulations et la procédure déclarée de sélection.
+- [Foire aux questions officielle](https://www.uncommunaccord.fr/foire-aux-questions) — précisions sur le recrutement, les sessions et la consultation publique.
 - [Mémento Paris, 13 octobre 2026](https://www.lememento.paris/article_13-10-2026-societe-un-commun-accord-retient-six-grands-dilemmes-pour-les-travaux-de-ses-150-citoyens) — corroboration secondaire du calendrier de sélection et de la présentation des thèmes à la deuxième session.
