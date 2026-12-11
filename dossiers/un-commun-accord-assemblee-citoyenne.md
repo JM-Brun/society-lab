@@ -424,3 +424,54 @@ Le reportage mentionne aussi un participant décrivant l'intérêt de l'apprenti
 **Conséquence analytique :** le processus passe de l'information générale à la confrontation avec des acteurs de terrain et à l'élaboration de premières propositions. Il devient important de documenter qui est entendu, sur quel périmètre, avec quel temps de parole, quelles données et quelles possibilités de contradiction. La diversité sectorielle des intervenants ne garantit pas, à elle seule, une représentation équilibrée des intérêts.
 
 Source : [reportage attribué à Reporterre, republié sur OnePlanete, 6 décembre 2026](https://oneplanete.com/actualite-en-continu/un-commun-accord-de-jean-marc-jancovici-des-citoyens-motives-qui-craignent-detre-ignores/).
+
+
+## 15. Dilemme alimentaire : élargir le cadrage au système alimentaire — 11 décembre 2026
+
+### 15.1. Une présentation annoncée, mais pas encore vérifiable
+
+Aurélie Catallo, directrice du programme Agriculture et Alimentation France de l'IDDRI, indique publiquement avoir introduit l'audition consacrée à l'alimentation et partagé la présentation préparée pour les 150 citoyens. Elle précise avoir repris des graphiques ou données de Lucile Rogissart, Anne Laurent, Pierre-Marie Aubert et Xavier Poux. Le fichier joint n'a pas pu être récupéré dans cette ingestion : il n'est donc pas possible d'en décrire le contenu, d'en contrôler les graphiques ou d'en vérifier les références.
+
+Les commentaires publics sous cette publication constituent un matériau de réception, non une consultation représentative. Ils font émerger plusieurs questions qui méritent d'être intégrées à la grille d'analyse : la rémunération et les conditions de travail agricoles ; les pesticides et l'ultra-transformation ; le rôle des industries agroalimentaires ; les soutiens publics au modèle existant ; la cohérence agronomique à l'échelle des systèmes de production. Xavier Poux propose notamment d'élargir l'analyse au-delà des équilibres macro- et micronutritionnels pour examiner pesticides, transformation et cohérence agronomique (dont le scénario TYFA). Ces commentaires ne doivent pas être attribués à l'ensemble des experts ni aux citoyens.
+
+Source : [publication d'Aurélie Catallo sur LinkedIn](https://fr.linkedin.com/posts/aur%C3%A9lie-catallo-32376623b_dilemme-alimentation-un-commun-accord-activity-7525834002142773248-Czpr).
+
+### 15.2. Le prix payé n'est pas le coût total du système
+
+L'étude du BASIC sur la création de valeur et les coûts sociétaux du système alimentaire français propose de regarder ensemble la chaîne de valeur, les soutiens publics et certaines dépenses publiques de réparation ou de compensation. Pour 2021, sa synthèse estime à au moins 19,1 milliards d'euros les dépenses publiques associées à des impacts négatifs du système alimentaire et à 48,4 milliards les soutiens publics identifiés aux acteurs du système. Elle estime également à 30,1 milliards les bénéfices nets cumulés des acteurs privés du système.
+
+Ces trois montants ne sont pas interchangeables : les 19,1 milliards correspondent aux dépenses publiques comptabilisées pour des impacts attribués au système, non à la totalité des dommages sanitaires, sociaux et écologiques ; les 48,4 milliards désignent des soutiens publics, pas des coûts à ajouter mécaniquement aux premiers ; les bénéfices privés relèvent d'un autre agrégat comptable. Les données concernent 2021. L'étude, commandée par un consortium associatif et réalisée par le BASIC, est un travail de recherche documenté, mais son périmètre, ses règles d'attribution et ses conventions comptables doivent être examinés dans le rapport intégral et ses annexes avant de reprendre ses chiffres comme des faits stabilisés.
+
+L'apport principal pour le dilemme est conceptuel : le prix en caisse ne mesure ni la rémunération de chaque maillon, ni les soutiens publics, ni les dépenses collectives de santé et de réparation écologique. La question du « prix abordable » pour les ménages ne peut donc être séparée de celle du partage de la valeur, du financement public et des coûts déplacés vers les travailleurs, les contribuables ou les générations futures.
+
+Source : [BASIC, Étude sur la création de valeur et les coûts sociétaux du système alimentaire français — synthèse](https://basic.coop/v2/content/uploads/2024/11/BASIC_Couts-societaux-systeme-alimentaire_Synthese_octobre2025_vfinale2.pdf).
+
+### 15.3. La production française : capacité, spécialisation et dépendances
+
+L'Insee rappelle que l'agriculture et les industries agroalimentaires représentent ensemble environ 3,5 % du PIB et près de 5 % de l'emploi total, soit 1,4 million d'emplois en équivalent temps plein. La France est le premier producteur européen de produits agricoles bruts en valeur en 2023, mais le nombre d'exploitations continue de diminuer, tandis que leur taille moyenne et leur spécialisation augmentent. L'Insee recense près de 350 000 exploitations en 2023 et une surface moyenne de 76 hectares. Ces données décrivent une puissance productive agrégée, pas l'autonomie du système alimentaire pour chaque produit, ni l'accès effectif à une alimentation de qualité.
+
+L'entretien d'Aurélie Catallo publié par l'IDDRI souligne que la France dispose de 29 millions d'hectares de surface agricole utile (54 % du territoire), ce qui rend théoriquement possible de nourrir la population par la production domestique, mais au prix de transformations majeures de la production et de la consommation. Le même entretien rappelle que l'Union européenne est importatrice nette de calories, notamment sous forme de protéines. Le policy brief de l'IDDRI sur les risques agricoles met en avant les dépendances aux engrais azotés et aux protéines végétales importées, et propose diversification territoriale et circularité comme leviers de résilience.
+
+Il faut donc distinguer quatre notions souvent confondues : production agricole située en France ; origine française des ingrédients ; autonomie en intrants et aliments pour animaux ; capacité à satisfaire une demande alimentaire définie en quantité, qualité nutritionnelle et prix. « Produit en France » ne signifie pas nécessairement « système autonome ».
+
+Sources :
+- [Insee, Tissu productif et approches sectorielles — agriculture et revenus agricoles (6 novembre 2026)](https://www.insee.fr/fr/statistiques/9080401).
+- [IDDRI, PAC, climat, souveraineté alimentaire : enjeux d'une agriculture française (mars 2026)](https://www.iddri.org/fr/publications-et-evenements/autre-publication/pac-climat-souverainete-alimentaire-enjeux-dune).
+- [IDDRI, Améliorer la gestion des risques agricoles : propositions pour la PAC et le CFP 2028-2034 (mai 2026)](https://www.iddri.org/sites/default/files/PDF/Publications/Catalogue%20Iddri/Propositions/202605-PB0326-gestion%20risques%20agricoles.pdf).
+
+### 15.4. Un cadrage plus complet pour comparer les propositions
+
+La formulation initiale juxtapose trois critères — santé, prix abordable, production française — mais ne précise pas leurs définitions ni leur hiérarchie. Pour instruire le dilemme sans le réduire à un slogan, les propositions devront être évaluées au regard d'au moins six dimensions :
+
+1. **Accès et abordabilité** : prix rapporté au revenu disponible, qualité et diversité accessibles, précarité alimentaire, écarts territoriaux et temps disponible pour cuisiner.
+2. **Qualité alimentaire** : équilibre nutritionnel, sécurité sanitaire, degré de transformation, contaminants et pesticides ; ces critères ne sont pas réductibles à un seul indicateur.
+3. **Rémunération et travail** : revenu agricole par filière, rémunération du travail familial et salarié, endettement, conditions de travail et capacité de renouvellement des générations.
+4. **Valeur et pouvoir dans la chaîne** : partage de la valeur entre producteurs, fournisseurs d'intrants, transformateurs, distributeurs et restauration ; concentration et pouvoir de négociation.
+5. **Empreinte écologique et résilience** : climat, eau, sols, biodiversité, intrants, dépendances aux importations et résistance aux chocs climatiques ou géopolitiques.
+6. **Action publique** : répartition des soutiens, commande publique, règles commerciales, protection sociale, politiques de santé et coût des impacts supportés collectivement.
+
+Cette grille ne présuppose pas que les objectifs sont toujours incompatibles. Elle oblige à préciser les mécanismes par lesquels une mesure améliore une dimension, en dégrade éventuellement une autre, et répartit ses effets entre ménages, agriculteurs, salariés, entreprises, contribuables et territoires.
+
+**Point de vigilance sur les revenus agricoles :** les chiffres de pauvreté doivent être comparés avec leurs définitions exactes. L'Insee indique pour 2021 un taux de pauvreté de 15,1 % parmi les ménages agricoles, contre 13,1 % parmi l'ensemble des ménages ayant des revenus d'activité, tout en montrant une forte dispersion des niveaux de vie et le rôle des revenus non agricoles et patrimoniaux. Ce résultat n'est pas directement interchangeable avec les 18 % avancés par le BASIC : le champ et les conventions doivent être rapprochés avant de conclure à une contradiction.
+
+La suite de l'analyse doit récupérer la présentation originale, examiner ses références, puis confronter les affirmations importantes aux sources primaires. En l'état, le matériau permet déjà d'améliorer la grille de lecture, pas de juger la qualité de l'audition elle-même.
