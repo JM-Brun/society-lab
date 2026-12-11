@@ -213,3 +213,22 @@ La synthèse Society Lab doit rester centrée sur la portée démocratique du di
 - [Publication officielle : les six dilemmes retenus](https://www.uncommunaccord.fr/actualites/voici-la-liste-finale-des-6-dilemmes-un-commun-accord) — source primaire pour les formulations et la procédure déclarée de sélection.
 - [Foire aux questions officielle](https://www.uncommunaccord.fr/foire-aux-questions) — précisions sur le recrutement, les sessions et la consultation publique.
 - [Mémento Paris, 13 octobre 2026](https://www.lememento.paris/article_13-10-2026-societe-un-commun-accord-retient-six-grands-dilemmes-pour-les-travaux-de-ses-150-citoyens) — corroboration secondaire du calendrier de sélection et de la présentation des thèmes à la deuxième session.
+
+
+## 16. Prise en compte des propositions : le test de redevabilité — 11 décembre 2026
+
+Le reportage du *Monde* publié le 6 décembre 2026, alors que l'assemblée est à mi-parcours, rapporte qu'une participante s'interroge sur la manière dont le travail collectif pourra peser dans le débat présidentiel et être repris par les candidats. L'article indique que les 150 citoyens doivent sélectionner en février les propositions qu'ils souhaitent mettre en avant et qu'un temps supplémentaire est prévu pour les présenter. Ce témoignage établit l'existence de cette préoccupation chez une participante citée ; il ne permet pas d'en mesurer la fréquence dans le panel.
+
+Un contrepoint institutionnel est fourni par le rapport de la Cour des comptes du 17 septembre 2026 sur les dispositifs de participation citoyenne à la décision publique. Pour les dispositifs de l'État qu'elle examine, la Cour souligne notamment l'hétérogénéité des méthodes, le manque d'évaluation des effets sur la décision et l'importance de la redevabilité : les autorités doivent rendre compte des suites données et expliquer les décisions de prise en compte, de modification ou de rejet. Ce rapport ne porte pas sur Un commun accord ; il fournit une grille d'analyse, pas un jugement sur cette initiative.
+
+Pour évaluer la phase finale d'Un commun accord, il faudra donc suivre séparément :
+1. **Production** : propositions retenues, degré d'accord, désaccords et opinions minoritaires.
+2. **Transmission** : destinataires, format de restitution, calendrier et conditions de publicité.
+3. **Réponse** : réponses motivées des candidats ou institutions, y compris en cas de refus ou de reformulation.
+4. **Effets** : reprises dans le débat, engagements, décisions, mise en œuvre et éventuels effets mesurables.
+
+La visibilité d'une proposition n'est pas sa prise en compte ; sa reprise dans un programme n'est pas une décision ; une décision annoncée n'est pas une mise en œuvre. Cette chaîne doit être suivie sans attribuer à l'assemblée une responsabilité qui relève des décideurs. La portée démocratique de la démarche dépendra autant de la qualité de la délibération que de la traçabilité de la réception de ses résultats.
+
+Sources :
+- [Le Monde, reportage du 6 décembre 2026](https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html).
+- [Cour des comptes, rapport du 17 septembre 2026](https://www.ccomptes.fr/fr/publications/les-dispositifs-de-participation-citoyenne-la-decision-publique).
