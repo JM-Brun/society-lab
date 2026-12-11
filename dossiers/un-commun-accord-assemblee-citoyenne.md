@@ -287,3 +287,52 @@ Cette session semble marquer le passage d'une phase d'acculturation générale v
 ### Source
 
 - Compte rendu attribué à Un commun accord, republié par Savoir Animal, 10 novembre 2026 : https://savoir-animal.fr/3e-session-un-commun-accord-150-citoyens-confrontent-points-de-vue-sur-grands-dilemmes/
+
+## 17. Publication de la liste finale des six dilemmes (mise à jour du 11 décembre 2026)
+
+La page d'actualité officielle « Voici la liste finale des 6 dilemmes » (URL canonique : https://www.uncommunaccord.fr/actualites/voici-la-liste-finale-des-6-dilemmes-un-commun-accord) confirme les six formulations retenues. La FAQ officielle et la page d'accueil reprennent également cette liste. La publication précise le fil rouge revendiqué par l'initiative : « Au 21e siècle, pouvons-nous encore espérer tout avoir ? ». Elle indique que la consultation publique a recueilli 92 000 contributions et 48 000 propositions de nouvelles thématiques, puis que le comité d'organisation a finalisé les six dilemmes en concertation avec des représentants des 150 citoyens. Ces volumes et cette procédure restent des déclarations de l'organisateur, non des résultats audités indépendamment.
+
+### Formulations exactes retenues
+
+1. **Alimentation** — « Peut-on manger une nourriture saine et produite en France à un prix abordable ? »
+2. **Intelligence artificielle** — « Doit-on limiter le développement de l’intelligence artificielle ? »
+3. **Mobilités et énergie** — « Peut-on s’affranchir rapidement des carburants fossiles sans contraindre la liberté de déplacement ? »
+4. **Aménagement et biodiversité** — « Peut-on aménager et développer les territoires tout en préservant les espaces naturels ? »
+5. **Eau** — « Peut-on continuer à consommer de l’eau comme avant, alors que les sécheresses se multiplient ? »
+6. **Réindustrialisation** — « Doit-on réindustrialiser le pays quitte à en assumer les coûts économiques et environnementaux ? »
+
+### Lecture transversale du cadrage
+
+Les six questions ne sont pas six objets homogènes. Elles combinent des formulations descriptives, des arbitrages normatifs et des présupposés différents. Elles doivent être analysées comme des cadrages de délibération, et non comme des propositions scientifiques déjà validées.
+
+| Dilemme | Tension rendue visible | Variables et ambiguïtés à expliciter |
+|---|---|---|
+| Alimentation | Qualité nutritionnelle, origine nationale et accessibilité économique | Définition de « sain » ; production française des matières premières ou transformation ; contenu importé des intrants ; prix payé, revenu disponible et coût complet environnemental ; répartition de la valeur dans la chaîne. |
+| IA | Bénéfices attendus du développement et maîtrise de ses risques | Développement de la recherche, capacité des modèles, déploiement, usages et infrastructures ne sont pas équivalents ; distinguer interdiction, moratoire, plafonnement, régulation par les usages et conditions d'autorisation. |
+| Mobilités | Réduction rapide de la dépendance fossile et liberté effective de déplacement | Distinguer besoin de mobilité, accessibilité des services et usage de la voiture ; différencier territoires, motifs, personnes, voyageurs et fret ; préciser ce que signifie « rapidement » et quelles alternatives sont disponibles. |
+| Territoires | Développement, logement et infrastructures face à la préservation des milieux | Distinguer artificialisation, densification, rénovation, renaturation, fragmentation écologique et consommation d'espaces ; préciser les échelles territoriales et les fonctions écologiques concernées. |
+| Eau | Maintien des usages et adaptation à une disponibilité hydrique plus variable | Distinguer prélèvement, consommation nette, restitution, stockage et qualité ; usages domestiques, agricoles, industriels et énergétiques ; saisonnalité et bassin versant ; sécheresse météorologique, agricole et hydrologique. |
+| Réindustrialisation | Capacités productives et souveraineté face aux coûts économiques et écologiques | Distinguer relocalisation, création nette de capacités et montée en gamme ; dépendances amont ; emplois et valeur ajoutée ; subventions et coûts d'opportunité ; impacts locaux et cycle de vie des produits. |
+
+### Ce que la sélection permet — et ne permet pas — de dire
+
+- Les six thèmes couvrent plusieurs systèmes interdépendants : alimentation, numérique, énergie et mobilité, foncier et biodiversité, eau, industrie. Ils permettent donc d'étudier des arbitrages qui traversent plusieurs politiques publiques plutôt que six secteurs étanches.
+- Le fil rouge « peut-on encore tout avoir ? » met l'accent sur les limites, les contraintes et les arbitrages. C'est un cadrage intelligible pour ouvrir une délibération, mais il peut aussi orienter l'attention vers la rareté et le renoncement. Il faudra examiner si les travaux font également place aux complémentarités, innovations, changements d'organisation et co-bénéfices.
+- Les formulations sont asymétriques : certaines demandent « peut-on », d'autres « doit-on » ; la question sur l'eau évoque explicitement une situation de sécheresses croissantes ; celle sur la réindustrialisation introduit d'emblée l'acceptation de coûts. Ces différences méritent une analyse de cadrage, sans suffire à établir une intention d'orienter les réponses.
+- Le choix des six sujets est attribué au comité d'organisation, en concertation avec des représentants du panel, après une consultation publique. Il ne faut donc pas présenter la liste comme un vote direct des 92 000 personnes, ni comme une sélection statistique représentative de leurs préférences.
+- La consultation en ligne, la consultation des membres du panel et la décision finale du comité sont trois composantes distinctes. Les données disponibles ne détaillent pas encore la pondération respective de ces apports, les critères de sélection, les propositions écartées, les éventuelles reformulations ni les désaccords lors de la finalisation.
+
+Une publication secondaire datée du 13 octobre 2026 confirme que la liste a été présentée aux citoyens lors de la deuxième session des 10 et 11 octobre, après une double consultation du grand public et des membres de l'assemblée. Elle rapporte également que le fil rouge commun était celui de la possibilité de « tout avoir ». Cette corroboration confirme le calendrier général, mais ne constitue pas un audit des contributions ni des critères de sélection.
+
+### Conséquences pour la suite de la recherche
+
+1. Obtenir la liste initiale des dilemmes proposés, les résultats détaillés de la consultation et les 48 000 propositions (ou une documentation méthodologique permettant d'en comprendre le traitement).
+2. Documenter la consultation distincte des 150 citoyens : question posée, modalités, nombre de répondants et rôle des représentants consultés.
+3. Reconstituer les critères du comité d'organisation : complémentarité des sujets, faisabilité délibérative, équilibre entre domaines, fréquence des contributions ou autres critères.
+4. Comparer les formulations initiales et finales pour repérer les déplacements de cadrage, sans inférer une intention à partir du seul texte final.
+5. Suivre la manière dont les citoyens décomposent les dilemmes, reformulent les questions et font émerger des complémentarités ou des désaccords au fil des sessions.
+
+### Source ajoutée
+
+- Un commun accord, « Voici la liste finale des 6 dilemmes », actualité officielle : https://www.uncommunaccord.fr/actualites/voici-la-liste-finale-des-6-dilemmes-un-commun-accord (consultée le 11 décembre 2026).
+- Corroboration secondaire : Mémento Paris, « Société / “Un commun accord” retient six grands dilemmes pour les travaux de ses 150 citoyens », 13 octobre 2026 : https://www.lememento.paris/article_13-10-2026-societe-un-commun-accord-retient-six-grands-dilemmes-pour-les-travaux-de-ses-150-citoyens.
