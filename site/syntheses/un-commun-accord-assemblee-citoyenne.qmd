@@ -94,6 +94,14 @@ Les questions ne sont pas non plus des diagnostics scientifiques. « Sain », «
 
 La recherche sur les mini-publics suggère des effets possibles sur les connaissances et certaines capacités délibératives des participants. Elle invite aussi à distinguer les effets sur les participants de ceux sur les non-participants et sur les institutions. Ces résultats généraux ne préjugent pas de la qualité d'Un commun accord : ils définissent les dimensions à mesurer, pas un verdict anticipé.
 
+## Le point décisif après les délibérations : la redevabilité
+
+Un reportage du *Monde* publié à mi-parcours rapporte qu'une participante s'interroge sur la manière dont les propositions pourront peser dans le débat présidentiel. Ce témoignage ne permet pas de généraliser cette inquiétude aux 150 membres, mais il met en évidence une question centrale : que deviendront les propositions une fois l'assemblée terminée ?
+
+La Cour des comptes, dans son rapport de septembre 2026 sur les dispositifs publics de participation, souligne l'importance de rendre compte des suites données aux contributions et de motiver les décisions de prise en compte, de modification ou de rejet. Son rapport ne porte pas sur Un commun accord ; il fournit ici un cadre comparatif, pas une évaluation de l'initiative.
+
+Il faudra donc suivre quatre étapes distinctes : **production** des propositions et des désaccords ; **transmission** aux destinataires ; **réponse motivée** des responsables sollicités ; **effets observables** sur le débat, les décisions et leur mise en œuvre. Une proposition médiatisée n'est pas nécessairement prise en compte ; une reprise dans un programme n'est pas une décision ; une décision annoncée n'est pas une mise en œuvre.
+
 ## Bilan provisoire
 
 On peut décrire les caractéristiques annoncées du dispositif et analyser le cadrage de ses six thèmes. On ne peut pas encore conclure qu'il est représentatif au sens fort, indépendant dans les faits, pluraliste dans ses apports ou efficace politiquement. Il faudra disposer des données de recrutement, des supports d'information, des productions des groupes, des recommandations finales et du suivi de leurs suites.
@@ -106,6 +114,8 @@ Les six dilemmes sont donc une porte d'entrée vers les arbitrages collectifs, p
 - Un commun accord, [foire aux questions](https://www.uncommunaccord.fr/foire-aux-questions) — méthode de recrutement, calendrier et précisions sur la consultation.
 - Un commun accord, [site officiel](https://www.uncommunaccord.fr/), [présentation de l'initiative](https://www.uncommunaccord.fr/qui-sommes-nous), [charte des financeurs](https://www.uncommunaccord.fr/charte_financeurs.pdf) et [politique de confidentialité](https://www.uncommunaccord.fr/politique-de-confidentialite).
 - Compte rendu de la troisième session, [publication du 10 novembre 2026](https://savoir-animal.fr/3e-session-un-commun-accord-150-citoyens-confrontent-points-de-vue-sur-grands-dilemmes/).
+- *Le Monde*, [reportage du 6 décembre 2026 sur l'assemblée à mi-parcours](https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html).
+- Cour des comptes, [rapport sur les dispositifs de participation citoyenne à la décision publique](https://www.ccomptes.fr/fr/publications/les-dispositifs-de-participation-citoyenne-la-decision-publique) — cadre comparatif, non évaluation d'Un commun accord.
 - van der Does & Jacquet (2023), [revue systématique des effets de débordement](https://doi.org/10.1177/00323217211007278).
 - [Méta-analyse des effets des innovations démocratiques sur les participants (2024)](https://doi.org/10.1111/1475-6765.12722).
 - Germann (2025), [représentativité et légitimité perçue](https://doi.org/10.1017/S0007123424000322).
