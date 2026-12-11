@@ -136,3 +136,20 @@ Un reportage attribué à *Reporterre*, republié sur OnePlanete le 6 décembre 
 L'enjeu méthodologique devient celui de la confrontation des intérêts : qui est invité, quelles données sont présentées, comment les arguments sont-ils contradictoirement discutés, et quelles voix restent absentes ? La présence de plusieurs catégories d'acteurs ne suffit pas à établir un équilibre.
 
 [Lire le reportage attribué à Reporterre, republié sur OnePlanete](https://oneplanete.com/actualite-en-continu/un-commun-accord-de-jean-marc-jancovici-des-citoyens-motives-qui-craignent-detre-ignores/).
+
+
+## Dilemme alimentaire : un cadrage systémique à compléter
+
+La question « Peut-on manger une nourriture saine et produite en France à un prix abordable ? » combine trois critères sans en définir les indicateurs ni la hiérarchie. Les commentaires publics sous la présentation d'Aurélie Catallo font émerger des dimensions absentes de la formulation : rémunération agricole, conditions de travail, pesticides, ultra-transformation, rôle des industries agroalimentaires et soutiens publics. Ce matériau est exploratoire et non représentatif ; la présentation elle-même n'a pas encore pu être récupérée et analysée.
+
+L'étude du BASIC sur la création de valeur et les coûts sociétaux invite à distinguer le prix en caisse, le partage de la valeur dans la chaîne, les soutiens publics et les dépenses publiques associées à certains impacts négatifs. Pour 2021, elle estime à au moins 19,1 milliards d'euros les dépenses publiques de réparation ou compensation et à 48,4 milliards les soutiens publics aux acteurs du système alimentaire. Ces montants relèvent de périmètres différents : ils ne sont ni exhaustifs de tous les dommages ni directement additionnables. Le rapport est une étude commandée par un consortium associatif et réalisée par le BASIC ; ses conventions comptables et règles d'attribution doivent être contrôlées avant toute reprise non qualifiée.
+
+Les données Insee montrent que la puissance agricole agrégée française ne signifie pas autonomie alimentaire sur toute la chaîne : l'agriculture et les industries agroalimentaires pèsent environ 3,5 % du PIB et 5 % de l'emploi, tandis que les exploitations se concentrent et se spécialisent. L'IDDRI souligne que nourrir théoriquement la population à partir de la seule production domestique supposerait des transformations majeures de la production et de la consommation, et que les dépendances aux engrais azotés et protéines végétales importées comptent dans la résilience.
+
+La grille de comparaison doit donc couvrir : abordabilité et accès ; qualité nutritionnelle et sanitaire ; rémunération et travail ; partage de valeur et pouvoir de marché ; empreinte écologique et résilience ; répartition et efficacité des soutiens publics. Ces objectifs ne sont pas nécessairement incompatibles, mais leurs arbitrages doivent être explicités.
+
+Sources :
+- [BASIC — Étude sur la création de valeur et les coûts sociétaux](https://basic.coop/v2/content/uploads/2024/11/BASIC_Couts-societaux-systeme-alimentaire_Synthese_octobre2025_vfinale2.pdf).
+- [Insee — Tissu productif et approches sectorielles (novembre 2026)](https://www.insee.fr/fr/statistiques/9080401).
+- [IDDRI — PAC, climat, souveraineté alimentaire](https://www.iddri.org/fr/publications-et-evenements/autre-publication/pac-climat-souverainete-alimentaire-enjeux-dune).
+- [IDDRI — Gestion des risques agricoles et PAC 2028-2034](https://www.iddri.org/sites/default/files/PDF/Publications/Catalogue%20Iddri/Propositions/202605-PB0326-gestion%20risques%20agricoles.pdf).
