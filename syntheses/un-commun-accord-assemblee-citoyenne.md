@@ -245,3 +245,12 @@ L'analyse des auditions doit être conduite avec une grille commune : compétenc
 L'ordre de traitement proposé est : alimentation, eau et réindustrialisation (vidéos mises en avant sur le site officiel), puis IA, déplacements et aménagement. L'objectif n'est pas de résumer six heures de vidéo pour elles-mêmes, mais d'identifier les éléments probants, les désaccords, les omissions et les arbitrages que la délibération doit rendre explicites.
 
 Source primaire : [vidéothèque officielle d'Un commun accord](https://www.uncommunaccord.fr/videotheque). Les titres, durées des trois premières vidéos et intervenants sont également présentés sur la [page d'accueil officielle](https://www.uncommunaccord.fr/). La liste des intervenants des trois autres auditions est corroborée par une [description secondaire de la vidéothèque](https://podtail.com/podcast/les-actus-locales-de-rlp/jancovici-un-commun-accord-les-citoyens-se-par).
+
+
+### Quatrième session : les propositions commencent à se consolider
+
+Un reportage de terrain attribué à *Reporterre*, republié sur OnePlanete le 6 décembre, décrit la quatrième session des 5 et 6 décembre : travail en groupes sur les dilemmes, consolidation de premières propositions et échanges avec des représentants de collectivités, d'entreprises, de syndicats et d'associations. Pour le dilemme des déplacements, il rapporte notamment un signal-prix carbone avec redistribution, le développement d'alternatives et la question de restrictions éventuelles sur les vols. Ces arguments sont des positions rapportées, non des conclusions de l'assemblée. Le reportage ne donne ni les propositions écrites, ni leur degré d'accord, ni la distribution des opinions dans le panel.
+
+Cette étape appelle un examen précis de la représentation des intérêts : diversité des acteurs auditionnés, sélection des intervenants, données mobilisées, temps de parole et possibilité de contradiction. Une pluralité de secteurs présents ne suffit pas à démontrer un équilibre des perspectives.
+
+Source : [Reporterre, reportage sur la quatrième session, republication OnePlanete (6 décembre 2026)](https://oneplanete.com/actualite-en-continu/un-commun-accord-de-jean-marc-jancovici-des-citoyens-motives-qui-craignent-detre-ignores/).
