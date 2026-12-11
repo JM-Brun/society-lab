@@ -127,3 +127,12 @@ Les six dilemmes sont donc une porte d'entrée vers les arbitrages collectifs, p
 - Germann (2025), [représentativité et légitimité perçue](https://doi.org/10.1017/S0007123424000322).
 
 [Consulter le dossier documentaire et la synthèse de référence dans le dépôt GitHub](https://github.com/JM-Brun/society-lab/blob/main/syntheses/un-commun-accord-assemblee-citoyenne.md).
+
+
+## Quatrième session : premiers arbitrages en discussion
+
+Un reportage attribué à *Reporterre*, republié sur OnePlanete le 6 décembre 2026, décrit le travail en petits groupes des 5 et 6 décembre, la consolidation de premières propositions et les échanges avec des représentants de collectivités, entreprises, syndicats et associations. Sur les déplacements, il rapporte notamment des arguments en faveur d'un signal-prix carbone avec redistribution et du développement des alternatives, ainsi que la question de restrictions sur les vols. Ces arguments ne sont pas des conclusions de l'assemblée : le reportage ne publie ni les propositions écrites, ni leur degré d'accord, ni la distribution des positions dans le panel.
+
+L'enjeu méthodologique devient celui de la confrontation des intérêts : qui est invité, quelles données sont présentées, comment les arguments sont-ils contradictoirement discutés, et quelles voix restent absentes ? La présence de plusieurs catégories d'acteurs ne suffit pas à établir un équilibre.
+
+[Lire le reportage attribué à Reporterre, republié sur OnePlanete](https://oneplanete.com/actualite-en-continu/un-commun-accord-de-jean-marc-jancovici-des-citoyens-motives-qui-craignent-detre-ignores/).
