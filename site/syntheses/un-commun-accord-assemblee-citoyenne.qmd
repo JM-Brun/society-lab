@@ -1,0 +1,112 @@
+---
+title: "Un commun accord : une assemblée citoyenne face à six dilemmes"
+subtitle: "Ce que le dispositif permet d’examiner — et ce qu’il reste à démontrer"
+date: 2026-12-11
+description: "Analyse provisoire du processus délibératif, des six dilemmes retenus et des conditions nécessaires pour en évaluer la portée démocratique."
+---
+
+::: {.synthesis-finding}
+**Synthèse provisoire · Confiance faible sur l’évaluation globale du dispositif**
+
+Un commun accord réunit un panel annoncé de 150 citoyens tirés au sort autour de six dilemmes de société. La liste finale donne un périmètre clair aux travaux, mais ne permet pas encore de juger la représentativité effective du panel, le pluralisme de l'information, la qualité de la délibération ou l'influence des recommandations. Ces dimensions doivent être évaluées séparément.
+:::
+
+## Une assemblée, pas un sondage
+
+L'initiative associe un panel de citoyens, des auditions, des temps de délibération et une consultation ouverte en ligne. Ces composantes ne remplissent pas la même fonction.
+
+Le tirage au sort vise à constituer un mini-public diversifié ; il ne garantit pas, à lui seul, que le panel final représente la population. Les refus, les non-réponses, les remplacements et l'attrition peuvent modifier sa composition. La consultation ouverte élargit les possibilités de contribution, mais les personnes qui y participent se sélectionnent elles-mêmes. Ses volumes ne mesurent donc pas directement l'opinion de la population française.
+
+La question pertinente n'est pas seulement de savoir combien de personnes ont participé, mais qui a pu participer, dans quelles conditions, avec quelles informations et avec quel effet sur les décisions.
+
+## Six dilemmes pour organiser la discussion
+
+La publication finale retient six questions. Elles portent sur des domaines distincts, mais leurs mécanismes se croisent.
+
+| Domaine | Dilemme retenu |
+|---|---|
+| Alimentation | Peut-on manger une nourriture saine et produite en France à un prix abordable ? |
+| Intelligence artificielle | Doit-on limiter le développement de l’intelligence artificielle ? |
+| Mobilités et énergie | Peut-on s’affranchir rapidement des carburants fossiles sans contraindre la liberté de déplacement ? |
+| Aménagement et biodiversité | Peut-on aménager et développer les territoires tout en préservant les espaces naturels ? |
+| Eau | Peut-on continuer à consommer de l’eau comme avant, alors que les sécheresses se multiplient ? |
+| Réindustrialisation | Doit-on réindustrialiser le pays quitte à en assumer les coûts économiques et environnementaux ? |
+
+Le fil rouge annoncé — « Au 21e siècle, pouvons-nous encore espérer tout avoir ? » — rend visibles les limites et les arbitrages. Il peut aussi conduire à présenter trop vite les choix comme des renoncements mutuellement exclusifs. Or une tension peut être atténuée par une innovation, une transformation des usages, une meilleure organisation ou une politique redistributive. Il faut le vérifier pour chaque cas plutôt que présumer un jeu à somme nulle.
+
+## Les six sujets forment un système interdépendant
+
+::: {.figure-panel}
+::: {.framework-list}
+::: {.framework-row}
+[Alimentation]{.framework-name}
+
+L'eau, les sols, l'énergie, les intrants et la logistique déterminent les conditions de production et le prix final.
+:::
+::: {.framework-row}
+[IA]{.framework-name}
+
+Les infrastructures numériques mobilisent de l'électricité, de l'eau, des matériaux et des capacités industrielles ; les usages transforment aussi le travail et la décision.
+:::
+::: {.framework-row}
+[Mobilités]{.framework-name}
+
+Les transports dépendent de l'énergie et de l'aménagement ; ils conditionnent l'accès à l'emploi, aux services et aux chaînes de production.
+:::
+::: {.framework-row}
+[Territoires]{.framework-name}
+
+Le logement, les infrastructures, l'agriculture et la biodiversité se disputent parfois le foncier, tout en pouvant produire des complémentarités.
+:::
+::: {.framework-row}
+[Eau]{.framework-name}
+
+La ressource relie les usages domestiques, agricoles, industriels et énergétiques aux écosystèmes et aux dynamiques territoriales.
+:::
+::: {.framework-row}
+[Industrie]{.framework-name}
+
+Les capacités productives dépendent de l'énergie, de l'eau, des matières, des compétences et des transports ; elles conditionnent aussi les possibilités de transition.
+:::
+:::
+:::
+:::
+
+Une lecture systémique doit distinguer les conflits réels de ressources, les complémentarités possibles et les déplacements d'impacts. Une production peut réduire une dépendance nationale tout en augmentant une pression locale ; une économie apparente peut déplacer des coûts vers les importations ou vers les générations futures. Les effets doivent être suivis sur l'ensemble du cycle de vie et selon les territoires concernés.
+
+## Ce que la sélection des six sujets établit
+
+L'organisateur indique que la consultation publique a recueilli 92 000 contributions et 48 000 propositions de nouvelles thématiques. La liste finale aurait été arrêtée par le comité d'organisation en concertation avec des représentants des 150 citoyens.
+
+Ces chiffres et cette procédure sont des déclarations de l'organisateur. Ils ne signifient pas que les 92 000 contributeurs ont voté directement sur les six formulations, ni que la liste constitue un échantillon statistiquement représentatif des préférences. Les critères de sélection, les propositions écartées, les règles de regroupement et les éventuelles reformulations restent à documenter.
+
+Les questions ne sont pas non plus des diagnostics scientifiques. « Sain », « abordable », « rapidement », « préserver », « comme avant » ou « réindustrialiser » demandent des définitions et des indicateurs. Les formulations en « peut-on » interrogent la faisabilité ; celles en « doit-on » impliquent des choix normatifs. Cette asymétrie mérite d'être analysée sans supposer une intention d'orienter les réponses.
+
+## Comment évaluer le dispositif
+
+| Dimension | Ce qu'il faudrait observer | Ce qui ne suffit pas |
+|---|---|---|
+| Recrutement | Procédure, taux de contact et d'acceptation, refus, remplacements, attrition, composition initiale et finale | L'annonce d'un tirage au sort |
+| Information | Liste des experts, supports remis, pluralité des disciplines et des arguments, qualité des sources | Le seul nombre d'auditions |
+| Délibération | Règles de facilitation, distribution de la parole, traitement des désaccords et des minorités | La recherche d'un consensus affiché |
+| Production | Traçabilité des propositions, raisons des arbitrages, opinions minoritaires, votes et degré d'accord | La seule publication d'une synthèse finale |
+| Effets | Réponses des décideurs, reprises, mises en œuvre et évaluations ultérieures | La visibilité médiatique ou le nombre de soutiens |
+
+La recherche sur les mini-publics suggère des effets possibles sur les connaissances et certaines capacités délibératives des participants. Elle invite aussi à distinguer les effets sur les participants de ceux sur les non-participants et sur les institutions. Ces résultats généraux ne préjugent pas de la qualité d'Un commun accord : ils définissent les dimensions à mesurer, pas un verdict anticipé.
+
+## Bilan provisoire
+
+On peut décrire les caractéristiques annoncées du dispositif et analyser le cadrage de ses six thèmes. On ne peut pas encore conclure qu'il est représentatif au sens fort, indépendant dans les faits, pluraliste dans ses apports ou efficace politiquement. Il faudra disposer des données de recrutement, des supports d'information, des productions des groupes, des recommandations finales et du suivi de leurs suites.
+
+Les six dilemmes sont donc une porte d'entrée vers les arbitrages collectifs, pas six réponses déjà établies. La contribution spécifique de Society Lab consiste à confronter les propositions citoyennes aux connaissances existantes, à rendre visibles les interdépendances et à séparer les constats empiriques des choix de valeur.
+
+## Sources et approfondissements
+
+- Un commun accord, [liste finale des six dilemmes](https://www.uncommunaccord.fr/actualites/voici-la-liste-finale-des-6-dilemmes-un-commun-accord) — formulations et procédure de sélection rapportée par l'organisateur.
+- Un commun accord, [site officiel](https://www.uncommunaccord.fr/), [présentation de l'initiative](https://www.uncommunaccord.fr/qui-sommes-nous), [charte des financeurs](https://www.uncommunaccord.fr/charte_financeurs.pdf) et [politique de confidentialité](https://www.uncommunaccord.fr/politique-de-confidentialite).
+- Compte rendu de la troisième session, [publication du 10 novembre 2026](https://savoir-animal.fr/3e-session-un-commun-accord-150-citoyens-confrontent-points-de-vue-sur-grands-dilemmes/).
+- van der Does & Jacquet (2023), [revue systématique des effets de débordement](https://doi.org/10.1177/00323217211007278).
+- [Méta-analyse des effets des innovations démocratiques sur les participants (2024)](https://doi.org/10.1111/1475-6765.12722).
+- Germann (2025), [représentativité et légitimité perçue](https://doi.org/10.1017/S0007123424000322).
+
+[Consulter le dossier documentaire et la synthèse de référence dans le dépôt GitHub](https://github.com/JM-Brun/society-lab/tree/main/syntheses).
