@@ -336,3 +336,33 @@ Une publication secondaire datée du 13 octobre 2026 confirme que la liste a ét
 
 - Un commun accord, « Voici la liste finale des 6 dilemmes », actualité officielle : https://www.uncommunaccord.fr/actualites/voici-la-liste-finale-des-6-dilemmes-un-commun-accord (consultée le 11 décembre 2026).
 - Corroboration secondaire : Mémento Paris, « Société / “Un commun accord” retient six grands dilemmes pour les travaux de ses 150 citoyens », 13 octobre 2026 : https://www.lememento.paris/article_13-10-2026-societe-un-commun-accord-retient-six-grands-dilemmes-pour-les-travaux-de-ses-150-citoyens.
+
+
+## 12. Contrepoints indépendants et enjeux de redevabilité — 11 décembre 2026
+
+Deux sources récentes permettent de replacer le dispositif dans un contexte plus large, sans prétendre l'évaluer directement.
+
+### Un reportage à mi-parcours : l'enjeu de la prise en compte
+
+Le reportage du *Monde* du 6 décembre 2026 décrit l'assemblée à mi-parcours et rapporte notamment l'interrogation d'une participante sur la manière dont les propositions pourront peser dans le débat présidentiel et être reprises par les candidats. L'article précise que les 150 citoyens doivent sélectionner les propositions qu'ils souhaitent mettre en avant en février 2027 et qu'un week-end supplémentaire a été annoncé pour leur présentation.
+
+Ce reportage apporte un matériau qualitatif utile : la question de la réception des propositions est déjà présente dans les préoccupations rapportées. Il ne permet toutefois pas de conclure que cette inquiétude est majoritaire, ni de mesurer la qualité des échanges ou la représentativité des témoignages cités. Il faut distinguer l'existence d'une interrogation, attestée par le reportage, de sa fréquence dans le panel.
+
+### Le cadre institutionnel : participation, décision et redevabilité
+
+Dans son rapport du 17 septembre 2026 sur les dispositifs de participation citoyenne à la décision publique, la Cour des comptes relève l'hétérogénéité des dispositifs de l'État, l'absence de cadre méthodologique partagé et les difficultés d'évaluation de leur impact sur la décision publique. Elle insiste sur la redevabilité : les responsables compétents doivent expliciter les suites données aux contributions et motiver les décisions de prise en compte, de modification ou de rejet.
+
+Ce rapport ne porte pas sur Un commun accord et ses conclusions ne peuvent pas lui être imputées. Il fournit néanmoins une grille d'analyse pertinente pour la phase post-assemblée : publication des propositions, identification de leurs destinataires, réponse explicite des responsables sollicités, justification des suites et suivi dans le temps.
+
+### Questions à documenter pour la suite
+
+- Les participants décideront-ils eux-mêmes du format de présentation et des destinataires de leurs propositions ? Le site officiel indique qu'ils choisiront la manière de s'adresser aux Français et pourront, s'ils le souhaitent, rencontrer les candidats.
+- Les responsables politiques sollicités s'engageront-ils à répondre proposition par proposition, y compris en cas de rejet ou de modification ?
+- Un mécanisme de suivi permettra-t-il de distinguer visibilité médiatique, reprise dans les programmes, décision formelle et mise en œuvre effective ?
+- Les désaccords internes, les propositions minoritaires et les arbitrages seront-ils publiés avec les propositions retenues ?
+
+**Conclusion intermédiaire :** la publication des recommandations ne suffira pas à établir leur influence. La qualité démocratique de la démarche dépendra aussi de la traçabilité de leur réception et de la capacité des destinataires à rendre compte de leurs décisions. Cette exigence vaut pour une initiative indépendante comme pour les dispositifs publics, même si leurs mandats et leurs obligations ne sont pas identiques.
+
+Sources :
+- [Le Monde, reportage du 6 décembre 2026](https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html).
+- [Cour des comptes, rapport du 17 septembre 2026](https://www.ccomptes.fr/fr/publications/les-dispositifs-de-participation-citoyenne-la-decision-publique).
