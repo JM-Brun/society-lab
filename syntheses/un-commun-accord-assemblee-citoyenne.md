@@ -158,20 +158,57 @@ Cette information documente mieux le déroulement concret du processus, mais ne 
 
 Source : [compte rendu du troisième week-end, 10 novembre 2026](https://savoir-animal.fr/3e-session-un-commun-accord-150-citoyens-confrontent-points-de-vue-sur-grands-dilemmes/).
 
-## 9. Mise à jour du cadrage des six dilemmes — 11 décembre 2026
 
-La publication officielle de la liste finale confirme les six formulations exactes et le fil rouge « Au 21e siècle, pouvons-nous encore espérer tout avoir ? ». Les sujets couvrent l'alimentation, l'intelligence artificielle, les mobilités et les énergies fossiles, l'aménagement et la biodiversité, l'eau et la réindustrialisation. La sélection est attribuée au comité d'organisation, en concertation avec des représentants des 150 citoyens, après une consultation publique annoncée à 92 000 contributions et 48 000 propositions de nouvelles thématiques. Ces volumes et modalités restent déclaratifs tant que les données et le protocole de sélection ne sont pas publiés et audités.
+## 15. Cadrage final des six dilemmes et portée de la sélection — 11 décembre 2026
 
-L'analyse des formulations fait apparaître des cadrages différents : accès à une alimentation saine, origine nationale et prix ; limites éventuelles du développement de l'IA ; vitesse de sortie des fossiles et liberté de déplacement ; développement territorial et préservation écologique ; continuité des usages de l'eau sous contrainte hydrologique ; réindustrialisation et acceptation de coûts. Les questions ne sont donc pas des hypothèses neutres ni des dilemmes strictement symétriques. Elles devront être décomposées avant toute évaluation : définitions, populations concernées, échelles spatiales, horizons temporels, coûts complets, alternatives et distribution des effets.
+La publication officielle fixe les six formulations retenues et les rattache au fil rouge : « Au 21e siècle, pouvons-nous encore espérer tout avoir ? ». Elle indique que le comité d'organisation a finalisé les dilemmes en concertation avec des représentants des 150 citoyens, après une consultation publique annoncée à 92 000 contributions et 48 000 propositions de nouvelles thématiques. Ces nombres et cette procédure sont rapportés par l'organisateur ; les données détaillées et les règles de sélection ne sont pas publiées dans cette ressource.
 
-Le fil rouge rend visibles les contraintes et les arbitrages, mais peut aussi privilégier une représentation en termes de renoncements. L'analyse devra donc rechercher aussi les complémentarités, co-bénéfices, innovations et changements d'organisation possibles. Les asymétries de formulation (questions en « peut-on » ou « doit-on », présupposé explicite de sécheresses croissantes, acceptation anticipée de coûts pour l'industrie) constituent des objets d'analyse du cadrage ; elles ne suffisent pas à démontrer une volonté d'orienter les réponses.
+### Les six questions
 
-Une source secondaire du 13 octobre 2026 confirme que les six thèmes ont été présentés aux citoyens lors de la deuxième session des 10 et 11 octobre après une double consultation. Elle ne permet pas davantage de reconstituer les règles de sélection. Les principaux éléments manquants restent la liste initiale, les propositions reçues, les critères de tri et de regroupement, la consultation propre au panel et la traçabilité des arbitrages du comité.
+1. **Alimentation** — « Peut-on manger une nourriture saine et produite en France à un prix abordable ? »
+2. **Intelligence artificielle** — « Doit-on limiter le développement de l’intelligence artificielle ? »
+3. **Mobilités et énergie** — « Peut-on s’affranchir rapidement des carburants fossiles sans contraindre la liberté de déplacement ? »
+4. **Aménagement et biodiversité** — « Peut-on aménager et développer les territoires tout en préservant les espaces naturels ? »
+5. **Eau** — « Peut-on continuer à consommer de l’eau comme avant, alors que les sécheresses se multiplient ? »
+6. **Réindustrialisation** — « Doit-on réindustrialiser le pays quitte à en assumer les coûts économiques et environnementaux ? »
 
-**Conséquence éditoriale :** les six dilemmes doivent rester un sous-objet du dossier sur le dispositif délibératif. Les traiter comme six dossiers scientifiques autonomes serait prématuré ; leur approfondissement dépendra des questions effectivement travaillées, des auditions, des productions citoyennes et de la disponibilité de sources probantes.
+### Les formulations ne sont pas des diagnostics scientifiques
 
+Elles organisent la discussion autour de tensions compréhensibles, mais ne définissent pas à elles seules les variables, les périmètres ou les critères permettant de trancher. Les questions en « peut-on » interrogent la faisabilité ; celles en « doit-on » appellent un arbitrage normatif. La question sur l'eau pose explicitement la multiplication des sécheresses ; celle sur l'industrie inclut l'acceptation de coûts dans sa formulation. Ces asymétries doivent être décrites sans en déduire une intention de manipulation.
 
-### Sources de la mise à jour du 11 décembre 2026
+| Sujet | Tension mise en avant | Décomposition nécessaire avant toute conclusion |
+|---|---|---|
+| Alimentation | Qualité sanitaire, origine française et prix abordable | Définir « sain » et « produit en France » ; distinguer matières premières, transformation et intrants ; mesurer accessibilité selon les revenus, répartition de la valeur et impacts environnementaux. |
+| IA | Développement technologique et maîtrise des risques | Séparer recherche, capacités des modèles, déploiement, usages et infrastructures ; comparer interdiction, moratoire, régulation des usages, normes et conditions d'autorisation. |
+| Mobilités | Sortie des fossiles et liberté de déplacement | Distinguer besoin de mobilité, accessibilité des services et usage de la voiture ; prendre en compte voyageurs, fret, territoires, revenus, alternatives et horizon temporel. |
+| Territoires | Développement, logement et infrastructures face aux milieux naturels | Distinguer artificialisation, densification, rénovation, renaturation et fragmentation ; préciser les fonctions écologiques et les échelles territoriales. |
+| Eau | Continuité des usages et disponibilité hydrique | Distinguer prélèvement, consommation nette, restitution, stockage et qualité ; comparer usages domestiques, agricoles, industriels et énergétiques à l'échelle des bassins et des saisons. |
+| Industrie | Capacités productives et souveraineté face aux coûts | Distinguer relocalisation et création nette de capacités ; intégrer énergie, eau, matières, compétences, emplois, dépendances amont, subventions et impacts sur le cycle de vie. |
+
+### Lire les six dilemmes comme un système
+
+Les six thèmes sont interdépendants, et non six secteurs étanches. L'alimentation dépend des sols, de l'eau, de l'énergie, des intrants et de la logistique. L'IA mobilise des infrastructures industrielles, électriques, hydriques et minérales, tout en transformant le travail et les rapports de pouvoir. Les mobilités structurent l'accès à l'emploi et aux services, l'organisation du territoire et les flux industriels. L'aménagement transforme simultanément les conditions du logement, de la biodiversité, de l'eau et des déplacements. L'industrie dépend des ressources, des réseaux, des compétences et des débouchés, et conditionne en retour les capacités de transition.
+
+Cette lecture systémique invite à tester trois types de relations :
+- **Conflits réels de ressources et d'usages** : concurrence localisée ou saisonnière pour l'eau, le foncier, l'énergie, les matières ou les capacités d'investissement.
+- **Complémentarités et co-bénéfices possibles** : rénovation et densification bien conçues, transports collectifs et accès aux services, efficacité matérielle, circularité, réduction des pollutions et de certaines dépendances.
+- **Déplacements de coûts et d'impacts** : importations, externalisation des émissions, dépendance à des chaînes d'approvisionnement, transfert de nuisances entre territoires ou entre générations.
+
+Le fil rouge « peut-on encore tout avoir ? » met l'accent sur les limites et les arbitrages. Il ne faut toutefois pas présumer que toute tension est un jeu à somme nulle. L'analyse doit établir, cas par cas, ce qui relève d'une contrainte physique, d'une contrainte technique, d'une organisation institutionnelle, d'un choix distributif ou d'une préférence collective.
+
+### Ce que la sélection établit — et ce qu'elle ne permet pas d'établir
+
+- Elle établit le périmètre thématique officiel des travaux à ce stade.
+- Elle ne signifie pas que les 92 000 contributeurs ont voté directement sur les six formulations, ni que la liste représente statistiquement leurs préférences.
+- Elle ne documente pas encore les propositions écartées, les règles de regroupement, les critères de choix, les pondérations ou les désaccords du comité.
+- Elle ne permet pas de conclure sur les réponses qui seront apportées par l'assemblée, encore moins sur la validité scientifique ou la faisabilité des options qui émergeront.
+- La sélection des sujets, la qualité de l'information, la délibération du panel et les suites données aux recommandations sont quatre objets d'évaluation distincts.
+
+### Conséquence pour la synthèse publique
+
+La synthèse Society Lab doit rester centrée sur la portée démocratique du dispositif et utiliser les six thèmes comme une entrée pour examiner la manière dont une assemblée citoyenne traite des interdépendances et des arbitrages collectifs. Elle ne doit pas se substituer à six revues scientifiques sectorielles. Les conclusions de fond sur l'alimentation, l'IA, l'énergie, les territoires, l'eau et l'industrie devront s'appuyer sur les études et données pertinentes, et non sur la seule formulation des dilemmes ou sur les opinions exprimées pendant les sessions.
+
+### Sources de cette actualisation
 
 - [Publication officielle : les six dilemmes retenus](https://www.uncommunaccord.fr/actualites/voici-la-liste-finale-des-6-dilemmes-un-commun-accord) — source primaire pour les formulations et la procédure déclarée de sélection.
 - [Mémento Paris, 13 octobre 2026](https://www.lememento.paris/article_13-10-2026-societe-un-commun-accord-retient-six-grands-dilemmes-pour-les-travaux-de-ses-150-citoyens) — corroboration secondaire du calendrier de sélection et de la présentation des thèmes à la deuxième session.
