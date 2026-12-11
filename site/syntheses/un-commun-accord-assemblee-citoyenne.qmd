@@ -76,9 +76,9 @@ Une lecture systémique doit distinguer les conflits réels de ressources, les c
 
 ## Ce que la sélection des six sujets établit
 
-L'organisateur indique que la consultation publique a recueilli 92 000 contributions et 48 000 propositions de nouvelles thématiques. Selon l'organisateur, le comité a arrêté la liste finale en concertation avec des représentants des 150 citoyens.
+L'organisateur indique que 92 000 personnes ont donné leur avis sur une liste de propositions et que 48 000 propositions de nouvelles thématiques ont été recueillies. Selon l'organisateur, le comité a arrêté la liste finale en concertation avec des représentants des 150 citoyens.
 
-Ces chiffres et cette procédure sont des déclarations de l'organisateur. Ils ne signifient pas que les 92 000 contributeurs ont voté directement sur les six formulations, ni que la liste constitue un échantillon statistiquement représentatif des préférences. Les critères de sélection, les propositions écartées, les règles de regroupement et les éventuelles reformulations restent à documenter.
+La FAQ précise aussi qu'environ 200 000 numéros de téléphone auraient été composés en juillet et août pour constituer le panel, avec un objectif de diversité selon le genre, l'âge, le diplôme, la catégorie socioprofessionnelle, la région et le type de territoire. Ces chiffres et cette procédure sont des déclarations de l'organisateur. Ils ne signifient pas que les 92 000 contributeurs ont voté directement sur les six formulations, ni que la liste constitue un échantillon statistiquement représentatif des préférences. Les critères de sélection, les propositions écartées, les règles de regroupement et les éventuelles reformulations restent à documenter.
 
 Les questions ne sont pas non plus des diagnostics scientifiques. « Sain », « abordable », « rapidement », « préserver », « comme avant » ou « réindustrialiser » demandent des définitions et des indicateurs. Les formulations en « peut-on » interrogent la faisabilité ; celles en « doit-on » impliquent des choix normatifs. Cette asymétrie mérite d'être analysée sans supposer une intention d'orienter les réponses.
 
@@ -103,6 +103,7 @@ Les six dilemmes sont donc une porte d'entrée vers les arbitrages collectifs, p
 ## Sources et approfondissements
 
 - Un commun accord, [liste finale des six dilemmes](https://www.uncommunaccord.fr/actualites/voici-la-liste-finale-des-6-dilemmes-un-commun-accord) — formulations et procédure de sélection rapportée par l'organisateur.
+- Un commun accord, [foire aux questions](https://www.uncommunaccord.fr/foire-aux-questions) — méthode de recrutement, calendrier et précisions sur la consultation.
 - Un commun accord, [site officiel](https://www.uncommunaccord.fr/), [présentation de l'initiative](https://www.uncommunaccord.fr/qui-sommes-nous), [charte des financeurs](https://www.uncommunaccord.fr/charte_financeurs.pdf) et [politique de confidentialité](https://www.uncommunaccord.fr/politique-de-confidentialite).
 - Compte rendu de la troisième session, [publication du 10 novembre 2026](https://savoir-animal.fr/3e-session-un-commun-accord-150-citoyens-confrontent-points-de-vue-sur-grands-dilemmes/).
 - van der Does & Jacquet (2023), [revue systématique des effets de débordement](https://doi.org/10.1177/00323217211007278).
