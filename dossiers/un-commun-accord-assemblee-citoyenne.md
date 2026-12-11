@@ -1,5 +1,5 @@
 ---
-id: "DOSSIER-UN-COMMUN-ACCORD-DELIBERATIVE-ASSEMBLY"
+id: "aOSSIER-UN-COMMUN-ACCORD-DE'IBERATIVE-ASSEMBLY"
 title: "Un commun accord : initiative citoyenne, assemblée délibérative et six dilemmes de société"
 summary: "Documente l'initiative Un commun accord, son assemblée de 150 citoyens tirés au sort, son dispositif d'information et de délibération, ses garanties annoncées et les six dilemmes retenus. Distingue les déclarations de l'organisateur des vérifications indépendantes et évalue le processus à partir de la littérature sur les assemblées citoyennes."
 status: "researching"
