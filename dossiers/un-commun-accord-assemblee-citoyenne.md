@@ -411,3 +411,16 @@ Sources :
 - [Vidéothèque officielle d'Un commun accord](https://www.uncommunaccord.fr/videotheque).
 - [Page d'accueil officielle — dernières auditions](https://www.uncommunaccord.fr/), qui présente les trois auditions et leurs durées.
 - [Description secondaire recensant les six auditions du 24 novembre et les intervenants](https://podtail.com/podcast/les-actus-locales-de-rlp/jancovici-un-commun-accord-les-citoyens-se-par).
+
+
+## 14. Quatrième session : premières propositions et retour des acteurs de terrain — 6 décembre 2026
+
+Un reportage attribué à *Reporterre*, republié sur OnePlanete, documente la quatrième session des 5 et 6 décembre. Il décrit le travail en petits groupes sur les deux dilemmes attribués à chaque citoyen et la consolidation de premières propositions. Plus de trente représentants de collectivités, d'entreprises, de syndicats et d'associations auraient été sollicités ; parmi les personnes citées figurent des responsables d'Air France, de SNCF Voyageurs et de Biocoop.
+
+Pour le dilemme des déplacements, le reportage rapporte des arguments distincts : renchérir les transports thermiques par une taxe carbone avec redistribution vers les ménages modestes ; développer des alternatives ; et envisager des restrictions sur les vols en l'absence d'alternative décarbonée viable. Ils illustrent un arbitrage entre signal-prix, compensation sociale, disponibilité des alternatives et limites physiques de la décarbonation. Ce ne sont pas des conclusions de l'assemblée, mais des positions rapportées dans un reportage ponctuel.
+
+Le reportage mentionne aussi un participant décrivant l'intérêt de l'apprentissage lors des premières sessions. Il ne mesure pas la progression des connaissances de l'ensemble du panel et ne donne ni les productions écrites des groupes, ni le degré d'accord, ni la distribution des positions.
+
+**Conséquence analytique :** le processus passe de l'information générale à la confrontation avec des acteurs de terrain et à l'élaboration de premières propositions. Il devient important de documenter qui est entendu, sur quel périmètre, avec quel temps de parole, quelles données et quelles possibilités de contradiction. La diversité sectorielle des intervenants ne garantit pas, à elle seule, une représentation équilibrée des intérêts.
+
+Source : [reportage attribué à Reporterre, republié sur OnePlanete, 6 décembre 2026](https://oneplanete.com/actualite-en-continu/un-commun-accord-de-jean-marc-jancovici-des-citoyens-motives-qui-craignent-detre-ignores/).
