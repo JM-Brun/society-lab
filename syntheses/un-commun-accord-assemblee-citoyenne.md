@@ -232,3 +232,16 @@ La visibilité d'une proposition n'est pas sa prise en compte ; sa reprise dans 
 Sources :
 - [Le Monde, reportage du 6 décembre 2026](https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html).
 - [Cour des comptes, rapport du 17 septembre 2026](https://www.ccomptes.fr/fr/publications/les-dispositifs-de-participation-citoyenne-la-decision-publique).
+
+
+## 17. Les auditions d'experts : ouvrir l'analyse du contenu — 11 décembre 2026
+
+La vidéothèque officielle rend accessibles des auditions organisées autour des six dilemmes. La page d'accueil présente trois enregistrements de la troisième session, le 24 novembre 2026 : alimentation (Aurélie Catallo, Nicolas Bricas, Quentin Mathieu ; 1 h 16), eau (Yves Tramblay, Hélène Arambourou, Sébastien Chazot ; 1 h 04) et réindustrialisation (Xavier Timbeau, Olivier Lluansi, Anthony Morlet-Lavidalie ; 1 h 18). Une description secondaire de la vidéothèque recense également les auditions consacrées à l'IA (Laurence Devillers, Arthur Grimonpont, Sylvia Serfaty), aux déplacements (Aurélien Bigo, Diane Strauss, Christian Gollier) et à l'aménagement (Virginie Dumoulin, Fabrice Bonnifet, Leila Thominiaux).
+
+Cette cartographie constitue un inventaire de ressources, pas encore une évaluation du contenu. Les vidéos n'ont pas été transcrites ni analysées ici. Il serait donc prématuré de conclure à l'équilibre des expertises, à la pluralité des arguments ou à la qualité scientifique de l'information délivrée. Le nombre d'intervenants ne garantit pas à lui seul le pluralisme.
+
+L'analyse des auditions doit être conduite avec une grille commune : compétences et intérêts pertinents des intervenants ; affirmations factuelles et périmètres ; sources et hypothèses ; mécanismes causaux ; incertitudes ; options et arbitrages ; controverses non présentées ; questions et objections des citoyens. Les arguments importants seront ensuite confrontés à des sources indépendantes, sans traiter l'autorité d'un intervenant comme une preuve.
+
+L'ordre de traitement proposé est : alimentation, eau et réindustrialisation (vidéos mises en avant sur le site officiel), puis IA, déplacements et aménagement. L'objectif n'est pas de résumer six heures de vidéo pour elles-mêmes, mais d'identifier les éléments probants, les désaccords, les omissions et les arbitrages que la délibération doit rendre explicites.
+
+Source primaire : [vidéothèque officielle d'Un commun accord](https://www.uncommunaccord.fr/videotheque). Les titres, durées des trois premières vidéos et intervenants sont également présentés sur la [page d'accueil officielle](https://www.uncommunaccord.fr/). La liste des intervenants des trois autres auditions est corroborée par une [description secondaire de la vidéothèque](https://podtail.com/podcast/les-actus-locales-de-rlp/jancovici-un-commun-accord-les-citoyens-se-par).
