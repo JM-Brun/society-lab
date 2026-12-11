@@ -3,7 +3,7 @@ id: "SYNTHESIS-POLITICS-UN-COMMUN-ACCORD"
 title: "Un commun accord : bilan du dispositif d'assemblée citoyenne"
 domain: "politics"
 status: "provisional"
-last_reviewed: "2026-11-17"
+last_reviewed: "2026-12-11"
 owner: ""
 related_dossiers: ["dossiers/un-commun-accord-assemblee-citoyenne.md"]
 related_claims: []
@@ -157,3 +157,15 @@ Le compte rendu rapporte 17 696 contributeurs et 51 859 messages pour cette cons
 Cette information documente mieux le déroulement concret du processus, mais ne remplace pas les supports remis, la liste complète des experts, les transcriptions, les observations des échanges et les productions des groupes. La conclusion sur le pluralisme et la qualité délibérative reste donc ouverte.
 
 Source : [compte rendu du troisième week-end, 10 novembre 2026](https://savoir-animal.fr/3e-session-un-commun-accord-150-citoyens-confrontent-points-de-vue-sur-grands-dilemmes/).
+
+## 9. Mise à jour du cadrage des six dilemmes — 11 décembre 2026
+
+La publication officielle de la liste finale confirme les six formulations exactes et le fil rouge « Au 21e siècle, pouvons-nous encore espérer tout avoir ? ». Les sujets couvrent l'alimentation, l'intelligence artificielle, les mobilités et les énergies fossiles, l'aménagement et la biodiversité, l'eau et la réindustrialisation. La sélection est attribuée au comité d'organisation, en concertation avec des représentants des 150 citoyens, après une consultation publique annoncée à 92 000 contributions et 48 000 propositions de nouvelles thématiques. Ces volumes et modalités restent déclaratifs tant que les données et le protocole de sélection ne sont pas publiés et audités.
+
+L'analyse des formulations fait apparaître des cadrages différents : accès à une alimentation saine, origine nationale et prix ; limites éventuelles du développement de l'IA ; vitesse de sortie des fossiles et liberté de déplacement ; développement territorial et préservation écologique ; continuité des usages de l'eau sous contrainte hydrologique ; réindustrialisation et acceptation de coûts. Les questions ne sont donc pas des hypothèses neutres ni des dilemmes strictement symétriques. Elles devront être décomposées avant toute évaluation : définitions, populations concernées, échelles spatiales, horizons temporels, coûts complets, alternatives et distribution des effets.
+
+Le fil rouge rend visibles les contraintes et les arbitrages, mais peut aussi privilégier une représentation en termes de renoncements. L'analyse devra donc rechercher aussi les complémentarités, co-bénéfices, innovations et changements d'organisation possibles. Les asymétries de formulation (questions en « peut-on » ou « doit-on », présupposé explicite de sécheresses croissantes, acceptation anticipée de coûts pour l'industrie) constituent des objets d'analyse du cadrage ; elles ne suffisent pas à démontrer une volonté d'orienter les réponses.
+
+Une source secondaire du 13 octobre 2026 confirme que les six thèmes ont été présentés aux citoyens lors de la deuxième session des 10 et 11 octobre après une double consultation. Elle ne permet pas davantage de reconstituer les règles de sélection. Les principaux éléments manquants restent la liste initiale, les propositions reçues, les critères de tri et de regroupement, la consultation propre au panel et la traçabilité des arbitrages du comité.
+
+**Conséquence éditoriale :** les six dilemmes doivent rester un sous-objet du dossier sur le dispositif délibératif. Les traiter comme six dossiers scientifiques autonomes serait prématuré ; leur approfondissement dépendra des questions effectivement travaillées, des auditions, des productions citoyennes et de la disponibilité de sources probantes.
