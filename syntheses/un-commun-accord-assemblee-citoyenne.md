@@ -169,3 +169,9 @@ Le fil rouge rend visibles les contraintes et les arbitrages, mais peut aussi pr
 Une source secondaire du 13 octobre 2026 confirme que les six thèmes ont été présentés aux citoyens lors de la deuxième session des 10 et 11 octobre après une double consultation. Elle ne permet pas davantage de reconstituer les règles de sélection. Les principaux éléments manquants restent la liste initiale, les propositions reçues, les critères de tri et de regroupement, la consultation propre au panel et la traçabilité des arbitrages du comité.
 
 **Conséquence éditoriale :** les six dilemmes doivent rester un sous-objet du dossier sur le dispositif délibératif. Les traiter comme six dossiers scientifiques autonomes serait prématuré ; leur approfondissement dépendra des questions effectivement travaillées, des auditions, des productions citoyennes et de la disponibilité de sources probantes.
+
+
+### Sources de la mise à jour du 11 décembre 2026
+
+- [Publication officielle : les six dilemmes retenus](https://www.uncommunaccord.fr/actualites/voici-la-liste-finale-des-6-dilemmes-un-commun-accord) — source primaire pour les formulations et la procédure déclarée de sélection.
+- [Mémento Paris, 13 octobre 2026](https://www.lememento.paris/article_13-10-2026-societe-un-commun-accord-retient-six-grands-dilemmes-pour-les-travaux-de-ses-150-citoyens) — corroboration secondaire du calendrier de sélection et de la présentation des thèmes à la deuxième session.
