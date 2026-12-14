@@ -63,3 +63,33 @@ candidates:
     decision: selected
     source_id: SOURCE-PREFECTURE-GUILLOUARD-LOI-EAU-2026
     decision_reason: "Notice préfectorale identifiant une procédure loi sur l'eau distincte de la consultation espèces protégées ; récépissé détaillé à récupérer pour caractériser son objet et ses prescriptions."
+  - candidate_id: CANDIDATE-API-OUEST-FRANCE-GUILLOUARD-2025
+    title: "Immobilier. Legendre va transformer l’emblématique friche Guillouard sur l’île de Nantes"
+    discovered_at: "2026-12-14T10:57:12Z"
+    decision: selected
+    source_id: SOURCE-API-OUEST-FRANCE-GUILLOUARD-2025
+    decision_reason: "Article de presse daté du 10 décembre 2025, directement consacré à la reconversion ; accès intégral non obtenu, donc valeur informative limitée au titre, à la date et à la piste documentaire."
+  - candidate_id: CANDIDATE-LEGENDRE-GUILLOUARD-CHANTIER-REEMPLOI-2026
+    title: "Visite du site de l’ancienne manufacture Guillouard : déconstruction et réemploi"
+    discovered_at: "2026-12-14T10:57:12Z"
+    decision: selected
+    source_id: SOURCE-LEGENDRE-GUILLOUARD-CHANTIER-REEMPLOI-2026
+    decision_reason: "Communication du maître d’ouvrage apportant une actualisation majeure sur les travaux de déconstruction et les flux de réemploi ; chiffres conservés comme déclaratifs et à auditer."
+  - candidate_id: CANDIDATE-OUEST-FRANCE-WATTIGNIES-DEPLACEMENT-ESS-2026
+    title: "Sur l’île de Nantes, ce lieu de l’économie sociale et solidaire devra déménager prochainement"
+    discovered_at: "2026-12-14T10:57:12Z"
+    decision: selected
+    source_id: SOURCE-OUEST-FRANCE-WATTIGNIES-DEPLACEMENT-ESS-2026
+    decision_reason: "Piste journalistique utile pour documenter les conséquences urbaines sur les lieux de l’ESS ; lien avec Guillouard et identité du lieu non établis, à ne pas présumer."
+  - candidate_id: CANDIDATE-DUMAS-HUAULT-MEMOIRE-2026
+    title: "Mémoire de Florent Huault — dépôt DUMAS dumas-05557942v1"
+    discovered_at: "2026-12-14T10:57:12Z"
+    decision: deferred
+    source_id: SOURCE-DUMAS-HUAULT-MEMOIRE-2026
+    decision_reason: "PDF inaccessible et notice bibliographique non retrouvée ; titre, sujet et pertinence pour Guillouard non vérifiés. Ne pas exploiter avant identification et lecture."
+  - candidate_id: CANDIDATE-HAL-KEROUANTON-ILE-NANTES-2000-2020
+    title: "L’Île de Nantes. « Parce que, en fait, le passé est aussi incertain que l’avenir » — 2000-2020"
+    discovered_at: "2026-12-14T10:57:12Z"
+    decision: selected
+    source_id: SOURCE-HAL-KEROUANTON-ILE-NANTES-2000-2020
+    decision_reason: "Texte académique de contexte sur l'histoire du projet urbain et les enjeux patrimoniaux de l'Île de Nantes ; ne constitue pas une source spécifique sur l'usine Guillouard."
