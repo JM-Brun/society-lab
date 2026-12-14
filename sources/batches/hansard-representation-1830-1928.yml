@@ -1,0 +1,39 @@
+batch_id: BATCH-2026-12-14-HANSARD-REPRESENTATION-1830-1928
+created_at: "2026-12-14T10:34:00Z"
+origin:
+  kind: referral
+  description: "URL transmise explicitement pour ingestion dans Society Lab."
+  reference_url: "https://towardsdatascience.com/hansard-text-analysis-shows-how-representation-changed-18301928/"
+selection_criteria:
+  include:
+    - "Source documentant une analyse historique des débats parlementaires britanniques et des transformations du sens ou des usages de la représentation."
+  exclude:
+    - "Ne pas transformer un résumé éditorial ou un résultat annoncé en résultat vérifié sans accès au texte intégral et à ses éléments méthodologiques."
+status: review
+notes: >-
+  Première qualification documentaire. L'existence, le titre, l'auteur Renish Joshi
+  et la date de publication du 9 décembre 2026 sont corroborés par des index
+  secondaires de la publication. Le site Towards Data Science bloque l'accès
+  automatisé à l'article dans cette session. Le seul résultat rapporté repéré
+  dans les aperçus est une baisse de 2,42 % à 0,41 % des mentions de langage
+  relatif à la qualification patrimoniale, sur la base de l'archive Historic
+  Hansard et d'un traitement Python/TF-IDF. Ces chiffres sont des assertions
+  de l'article, non vérifiées ici. Ne pas créer de SOURCE, STUDY ou CLAIM
+  canonique ni de relation du graphe avant lecture du texte intégral,
+  identification de la définition du dénominateur, du corpus, du prétraitement
+  et des critères de classification.
+candidates:
+  - candidate_id: CANDIDATE-HANSARD-REPRESENTATION-1830-1928
+    title: "Hansard Text Analysis Shows How 'Representation' Changed, 1830–1928"
+    canonical_url: "https://towardsdatascience.com/hansard-text-analysis-shows-how-representation-changed-18301928/"
+    discovered_at: "2026-12-14T10:34:00Z"
+    decision: deferred
+    decision_reason: "Lecture intégrale et vérification méthodologique nécessaires ; l'accès automatisé à la page originale est bloqué et les aperçus secondaires ne suffisent pas à qualifier les résultats."
+    reviewer_note: >-
+      Auteur et date rapportés par les index : Renish Joshi, 2026-12-09.
+      Aperçu seulement : analyse Python/TF-IDF de Historic Hansard ; variation
+      annoncée de 2,42 % à 0,41 % pour les mentions de langage relatif aux
+      qualifications patrimoniales. Vérifier si l'objet mesuré est bien
+      l'évolution sémantique de « representation » ou une analyse distincte
+      de termes liés à la propriété ; le titre et l'aperçu ne suffisent pas
+      à établir ce lien.
