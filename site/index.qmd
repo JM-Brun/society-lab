@@ -62,6 +62,18 @@ Suivre les effets possibles sur le salaire, le revenu disponible et le coût du 
 Que sait-on de l’exécution des peines, de la récidive et des coûts ?
 :::
 
+::: {.topic-card .topic-justice}
+::: {.topic-art aria-hidden="true"}
+[ ]{} [ ]{} [ ]{}
+:::
+
+[Démocratie]{.topic-label}
+
+### [Un commun accord : une assemblée citoyenne](syntheses/un-commun-accord-assemblee-citoyenne.qmd)
+
+Six dilemmes, 150 citoyens tirés au sort : que peut-on réellement évaluer ?
+:::
+
 ::: {.topic-card .topic-energy}
 ::: {.topic-art aria-hidden="true"}
 [ ]{} [ ]{} [ ]{}

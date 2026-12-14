@@ -7,6 +7,7 @@ project:
     - syntheses/smic-france.qmd
     - syntheses/tig-france.qmd
     - syntheses/comparaison-scenarios-transition-2026.qmd
+    - syntheses/un-commun-accord-assemblee-citoyenne.qmd
 
 website:
   title: Society Lab

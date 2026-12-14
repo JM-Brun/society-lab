@@ -1,0 +1,155 @@
+---
+title: "Un commun accord : une assemblée citoyenne face à six dilemmes"
+subtitle: "Ce que le dispositif permet d’examiner — et ce qu’il reste à démontrer"
+date: 2026-12-11
+description: "Analyse provisoire du processus délibératif, des six dilemmes retenus et des conditions nécessaires pour en évaluer la portée démocratique."
+---
+
+::: {.synthesis-finding}
+**Synthèse provisoire · Confiance faible sur l’évaluation globale du dispositif**
+
+Un commun accord réunit un panel annoncé de 150 citoyens tirés au sort autour de six dilemmes de société. La liste finale donne un périmètre clair aux travaux, mais ne permet pas encore de juger la représentativité effective du panel, le pluralisme de l'information, la qualité de la délibération ou l'influence des recommandations. Ces dimensions doivent être évaluées séparément.
+:::
+
+## Une assemblée, pas un sondage
+
+L'initiative associe un panel de citoyens, des auditions, des temps de délibération et une consultation ouverte en ligne. Ces composantes ne remplissent pas la même fonction.
+
+Le tirage au sort vise à constituer un mini-public diversifié ; il ne garantit pas, à lui seul, que le panel final représente la population. Les refus, les non-réponses, les remplacements et l'attrition peuvent modifier sa composition. La consultation ouverte élargit les possibilités de contribution, mais les personnes qui y participent se sélectionnent elles-mêmes. Ses volumes ne mesurent donc pas directement l'opinion de la population française.
+
+La question pertinente n'est pas seulement de savoir combien de personnes ont participé, mais qui a pu participer, dans quelles conditions, avec quelles informations et avec quel effet sur les décisions.
+
+## Six dilemmes pour organiser la discussion
+
+La publication finale retient six questions. Elles portent sur des domaines distincts, mais leurs mécanismes se croisent.
+
+| Domaine | Dilemme retenu |
+|---|---|
+| Alimentation | Peut-on manger une nourriture saine et produite en France à un prix abordable ? |
+| Intelligence artificielle | Doit-on limiter le développement de l’intelligence artificielle ? |
+| Mobilités et énergie | Peut-on s’affranchir rapidement des carburants fossiles sans contraindre la liberté de déplacement ? |
+| Aménagement et biodiversité | Peut-on aménager et développer les territoires tout en préservant les espaces naturels ? |
+| Eau | Peut-on continuer à consommer de l’eau comme avant, alors que les sécheresses se multiplient ? |
+| Réindustrialisation | Doit-on réindustrialiser le pays quitte à en assumer les coûts économiques et environnementaux ? |
+
+Le fil rouge annoncé — « Au 21e siècle, pouvons-nous encore espérer tout avoir ? » — rend visibles les limites et les arbitrages. Il peut aussi conduire à présenter trop vite les choix comme des renoncements mutuellement exclusifs. Or une tension peut être atténuée par une innovation, une transformation des usages, une meilleure organisation ou une politique redistributive. Il faut le vérifier pour chaque cas plutôt que présumer un jeu à somme nulle.
+
+## Les six sujets forment un système interdépendant
+
+::: {.figure-panel}
+::: {.framework-list}
+::: {.framework-row}
+[Alimentation]{.framework-name}
+
+L'eau, les sols, l'énergie, les intrants et la logistique déterminent les conditions de production et le prix final.
+:::
+::: {.framework-row}
+[IA]{.framework-name}
+
+Les infrastructures numériques mobilisent de l'électricité, de l'eau, des matériaux et des capacités industrielles ; les usages transforment aussi le travail et la décision.
+:::
+::: {.framework-row}
+[Mobilités]{.framework-name}
+
+Les transports dépendent de l'énergie et de l'aménagement ; ils conditionnent l'accès à l'emploi, aux services et aux chaînes de production.
+:::
+::: {.framework-row}
+[Territoires]{.framework-name}
+
+Le logement, les infrastructures, l'agriculture et la biodiversité se disputent parfois le foncier, tout en pouvant produire des complémentarités.
+:::
+::: {.framework-row}
+[Eau]{.framework-name}
+
+La ressource relie les usages domestiques, agricoles, industriels et énergétiques aux écosystèmes et aux dynamiques territoriales.
+:::
+::: {.framework-row}
+[Industrie]{.framework-name}
+
+Les capacités productives dépendent de l'énergie, de l'eau, des matières, des compétences et des transports ; elles conditionnent aussi les possibilités de transition.
+:::
+:::
+:::
+:::
+
+Une lecture systémique doit distinguer les conflits réels de ressources, les complémentarités possibles et les déplacements d'impacts. Une production peut réduire une dépendance nationale tout en augmentant une pression locale ; une économie apparente peut déplacer des coûts vers les importations ou vers les générations futures. Les effets doivent être suivis sur l'ensemble du cycle de vie et selon les territoires concernés.
+
+## Ce que la sélection des six sujets établit
+
+L'organisateur indique que 92 000 personnes ont donné leur avis sur une liste de propositions et que 48 000 propositions de nouvelles thématiques ont été recueillies. Selon l'organisateur, le comité a arrêté la liste finale en concertation avec des représentants des 150 citoyens.
+
+La FAQ précise aussi qu'environ 200 000 numéros de téléphone auraient été composés en juillet et août pour constituer le panel, avec un objectif de diversité selon le genre, l'âge, le diplôme, la catégorie socioprofessionnelle, la région et le type de territoire. Ces chiffres et cette procédure sont des déclarations de l'organisateur. Ils ne signifient pas que les 92 000 contributeurs ont voté directement sur les six formulations, ni que la liste constitue un échantillon statistiquement représentatif des préférences. Les critères de sélection, les propositions écartées, les règles de regroupement et les éventuelles reformulations restent à documenter.
+
+Les questions ne sont pas non plus des diagnostics scientifiques. « Sain », « abordable », « rapidement », « préserver », « comme avant » ou « réindustrialiser » demandent des définitions et des indicateurs. Les formulations en « peut-on » interrogent la faisabilité ; celles en « doit-on » impliquent des choix normatifs. Cette asymétrie mérite d'être analysée sans supposer une intention d'orienter les réponses.
+
+## Comment évaluer le dispositif
+
+| Dimension | Ce qu'il faudrait observer | Ce qui ne suffit pas |
+|---|---|---|
+| Recrutement | Procédure, taux de contact et d'acceptation, refus, remplacements, attrition, composition initiale et finale | L'annonce d'un tirage au sort |
+| Information | Liste des experts, supports remis, pluralité des disciplines et des arguments, qualité des sources | Le seul nombre d'auditions |
+| Délibération | Règles de facilitation, distribution de la parole, traitement des désaccords et des minorités | La recherche d'un consensus affiché |
+| Production | Traçabilité des propositions, raisons des arbitrages, opinions minoritaires, votes et degré d'accord | La seule publication d'une synthèse finale |
+| Effets | Réponses des décideurs, reprises, mises en œuvre et évaluations ultérieures | La visibilité médiatique ou le nombre de soutiens |
+
+La recherche sur les mini-publics suggère des effets possibles sur les connaissances et certaines capacités délibératives des participants. Elle invite aussi à distinguer les effets sur les participants de ceux sur les non-participants et sur les institutions. Ces résultats généraux ne préjugent pas de la qualité d'Un commun accord : ils définissent les dimensions à mesurer, pas un verdict anticipé.
+
+## Les auditions : un corpus à examiner, pas une preuve d'équilibre
+
+La [vidéothèque officielle](https://www.uncommunaccord.fr/videotheque) publie des auditions thématiques devant les 150 citoyens. La page d'accueil met notamment en avant les auditions du 24 novembre 2026 sur l'alimentation, l'eau et la réindustrialisation, chacune avec trois intervenants. D'autres auditions portent sur l'intelligence artificielle, les déplacements et l'aménagement des territoires.
+
+Ces enregistrements constituent un matériau essentiel pour évaluer la phase d'information. Mais la présence de plusieurs experts ne suffit pas à établir le pluralisme ou la robustesse scientifique des contenus. Il faut examiner les sources citées, les hypothèses, les incertitudes, les controverses, les intérêts pertinents et les questions des citoyens. Les vidéos sont repérées ; leur analyse détaillée reste à conduire.
+
+## Le point décisif après les délibérations : la redevabilité
+
+Un reportage du *Monde* publié à mi-parcours rapporte qu'une participante s'interroge sur la manière dont les propositions pourront peser dans le débat présidentiel. Ce témoignage ne permet pas de généraliser cette inquiétude aux 150 membres, mais il met en évidence une question centrale : que deviendront les propositions une fois l'assemblée terminée ?
+
+La Cour des comptes, dans son rapport de septembre 2026 sur les dispositifs publics de participation, souligne l'importance de rendre compte des suites données aux contributions et de motiver les décisions de prise en compte, de modification ou de rejet. Son rapport ne porte pas sur Un commun accord ; il fournit ici un cadre comparatif, pas une évaluation de l'initiative.
+
+Il faudra donc suivre quatre étapes distinctes : **production** des propositions et des désaccords ; **transmission** aux destinataires ; **réponse motivée** des responsables sollicités ; **effets observables** sur le débat, les décisions et leur mise en œuvre. Une proposition médiatisée n'est pas nécessairement prise en compte ; une reprise dans un programme n'est pas une décision ; une décision annoncée n'est pas une mise en œuvre.
+
+## Bilan provisoire
+
+On peut décrire les caractéristiques annoncées du dispositif et analyser le cadrage de ses six thèmes. On ne peut pas encore conclure qu'il est représentatif au sens fort, indépendant dans les faits, pluraliste dans ses apports ou efficace politiquement. Il faudra disposer des données de recrutement, des supports d'information, des productions des groupes, des recommandations finales et du suivi de leurs suites.
+
+Les six dilemmes sont donc une porte d'entrée vers les arbitrages collectifs, pas six réponses déjà établies. La contribution spécifique de Society Lab consiste à confronter les propositions citoyennes aux connaissances existantes, à rendre visibles les interdépendances et à séparer les constats empiriques des choix de valeur.
+
+## Sources et approfondissements
+
+- Un commun accord, [liste finale des six dilemmes](https://www.uncommunaccord.fr/actualites/voici-la-liste-finale-des-6-dilemmes-un-commun-accord) — formulations et procédure de sélection rapportée par l'organisateur.
+- Un commun accord, [foire aux questions](https://www.uncommunaccord.fr/foire-aux-questions) — méthode de recrutement, calendrier et précisions sur la consultation.
+- Un commun accord, [site officiel](https://www.uncommunaccord.fr/), [présentation de l'initiative](https://www.uncommunaccord.fr/qui-sommes-nous), [charte des financeurs](https://www.uncommunaccord.fr/charte_financeurs.pdf) et [politique de confidentialité](https://www.uncommunaccord.fr/politique-de-confidentialite).
+- Compte rendu de la troisième session, [publication du 10 novembre 2026](https://savoir-animal.fr/3e-session-un-commun-accord-150-citoyens-confrontent-points-de-vue-sur-grands-dilemmes/).
+- *Le Monde*, [reportage du 6 décembre 2026 sur l'assemblée à mi-parcours](https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html).
+- Cour des comptes, [rapport sur les dispositifs de participation citoyenne à la décision publique](https://www.ccomptes.fr/fr/publications/les-dispositifs-de-participation-citoyenne-la-decision-publique) — cadre comparatif, non évaluation d'Un commun accord.
+- van der Does & Jacquet (2023), [revue systématique des effets de débordement](https://doi.org/10.1177/00323217211007278).
+- [Méta-analyse des effets des innovations démocratiques sur les participants (2024)](https://doi.org/10.1111/1475-6765.12722).
+- Germann (2025), [représentativité et légitimité perçue](https://doi.org/10.1017/S0007123424000322).
+
+[Consulter le dossier documentaire et la synthèse de référence dans le dépôt GitHub](https://github.com/JM-Brun/society-lab/blob/main/syntheses/un-commun-accord-assemblee-citoyenne.md).
+
+
+## Quatrième session : premiers arbitrages en discussion
+
+Un reportage attribué à *Reporterre*, republié sur OnePlanete le 6 décembre 2026, décrit le travail en petits groupes des 5 et 6 décembre, la consolidation de premières propositions et les échanges avec des représentants de collectivités, entreprises, syndicats et associations. Sur les déplacements, il rapporte notamment des arguments en faveur d'un signal-prix carbone avec redistribution et du développement des alternatives, ainsi que la question de restrictions sur les vols. Ces arguments ne sont pas des conclusions de l'assemblée : le reportage ne publie ni les propositions écrites, ni leur degré d'accord, ni la distribution des positions dans le panel.
+
+L'enjeu méthodologique devient celui de la confrontation des intérêts : qui est invité, quelles données sont présentées, comment les arguments sont-ils contradictoirement discutés, et quelles voix restent absentes ? La présence de plusieurs catégories d'acteurs ne suffit pas à établir un équilibre.
+
+[Lire le reportage attribué à Reporterre, republié sur OnePlanete](https://oneplanete.com/actualite-en-continu/un-commun-accord-de-jean-marc-jancovici-des-citoyens-motives-qui-craignent-detre-ignores/).
+
+
+## Dilemme alimentaire : un cadrage systémique à compléter
+
+La question « Peut-on manger une nourriture saine et produite en France à un prix abordable ? » combine trois critères sans en définir les indicateurs ni la hiérarchie. Les commentaires publics sous la présentation d'Aurélie Catallo font émerger des dimensions absentes de la formulation : rémunération agricole, conditions de travail, pesticides, ultra-transformation, rôle des industries agroalimentaires et soutiens publics. Ce matériau est exploratoire et non représentatif ; la présentation elle-même n'a pas encore pu être récupérée et analysée.
+
+L'étude du BASIC sur la création de valeur et les coûts sociétaux invite à distinguer le prix en caisse, le partage de la valeur dans la chaîne, les soutiens publics et les dépenses publiques associées à certains impacts négatifs. Pour 2021, elle estime à au moins 19,1 milliards d'euros les dépenses publiques de réparation ou compensation et à 48,4 milliards les soutiens publics aux acteurs du système alimentaire. Ces montants relèvent de périmètres différents : ils ne sont ni exhaustifs de tous les dommages ni directement additionnables. Le rapport est une étude commandée par un consortium associatif et réalisée par le BASIC ; ses conventions comptables et règles d'attribution doivent être contrôlées avant toute reprise non qualifiée.
+
+Les données Insee montrent que la puissance agricole agrégée française ne signifie pas autonomie alimentaire sur toute la chaîne : l'agriculture et les industries agroalimentaires pèsent environ 3,5 % du PIB et 5 % de l'emploi, tandis que les exploitations se concentrent et se spécialisent. L'IDDRI souligne que nourrir théoriquement la population à partir de la seule production domestique supposerait des transformations majeures de la production et de la consommation, et que les dépendances aux engrais azotés et protéines végétales importées comptent dans la résilience.
+
+La grille de comparaison doit donc couvrir : abordabilité et accès ; qualité nutritionnelle et sanitaire ; rémunération et travail ; partage de valeur et pouvoir de marché ; empreinte écologique et résilience ; répartition et efficacité des soutiens publics. Ces objectifs ne sont pas nécessairement incompatibles, mais leurs arbitrages doivent être explicités.
+
+Sources :
+- [BASIC — Étude sur la création de valeur et les coûts sociétaux](https://basic.coop/v2/content/uploads/2024/11/BASIC_Couts-societaux-systeme-alimentaire_Synthese_octobre2025_vfinale2.pdf).
+- [Insee — Tissu productif et approches sectorielles (novembre 2026)](https://www.insee.fr/fr/statistiques/9080401).
+- [IDDRI — PAC, climat, souveraineté alimentaire](https://www.iddri.org/fr/publications-et-evenements/autre-publication/pac-climat-souverainete-alimentaire-enjeux-dune).
+- [IDDRI — Gestion des risques agricoles et PAC 2028-2034](https://www.iddri.org/sites/default/files/PDF/Publications/Catalogue%20Iddri/Propositions/202605-PB0326-gestion%20risques%20agricoles.pdf).
