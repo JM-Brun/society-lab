@@ -1,0 +1,63 @@
+batch_id: BATCH-2026-12-14-HANSARD-METHODOLOGY-LITERATURE
+created_at: "2026-12-14T10:36:00Z"
+origin:
+  kind: web_search
+  description: "Recherche bibliographique ciblée sur les méthodes d'analyse diachronique du corpus Hansard et l'histoire de ses pratiques de compte rendu."
+  query: "Hansard corpus history reporting practices semantic change parliamentary discourse corpus linguistics"
+  reference_url: "https://api.parliament.uk/historic-hansard/index.html"
+selection_criteria:
+  include:
+    - "Travail scientifique ou documentation institutionnelle portant directement sur le corpus Hansard, ses pratiques documentaires ou son analyse diachronique."
+    - "Métadonnées bibliographiques vérifiables et résumé ou texte accessible permettant une qualification initiale."
+  exclude:
+    - "Travaux simplement consacrés au parlementarisme britannique sans analyse du corpus ou de ses conditions de production."
+status: review
+notes: >-
+  Six références complémentaires ont été ajoutées au registre canonique. Les statuts
+  d'accès décrivent l'accès vérifié à la notice ou au texte consulté, pas nécessairement
+  l'accès aux données ou à toutes les annexes. Les résultats des études ne sont pas
+  importés comme claims : les textes intégraux et leurs limites doivent être examinés
+  avant toute synthèse ou relation probante dans le graphe.
+candidates:
+  - candidate_id: CANDIDATE-ALEXANDER-HANSARD-HISTORY-2023
+    title: "Speech in the British Hansard"
+    canonical_url: "https://doi.org/10.1075/scl.111.01ale"
+    discovered_at: "2026-12-14T10:36:00Z"
+    decision: selected
+    source_id: SOURCE-ALEXANDER-HANSARD-HISTORY-2023
+    decision_reason: "Référence de fond sur l'histoire des pratiques de compte rendu et les limites de représentativité du corpus ; manuscrit accepté accessible."
+  - candidate_id: CANDIDATE-ABERCROMBIE-BATISTA-NAVARRO-2019
+    title: "Semantic Change in the Language of UK Parliamentary Debates"
+    canonical_url: "https://aclanthology.org/W19-4726/"
+    discovered_at: "2026-12-14T10:36:00Z"
+    decision: selected
+    source_id: SOURCE-ABERCROMBIE-BATISTA-NAVARRO-SEMANTIC-HANSARD-2019
+    decision_reason: "Étude directement pertinente sur le changement sémantique dans Hansard ; notice ACL et PDF accessibles."
+  - candidate_id: CANDIDATE-SCHNEIDER-REVEILHAC-2023
+    title: "Colloquialisation, compression and democratisation in British parliamentary debates"
+    canonical_url: "https://doi.org/10.1075/scl.111.12sch"
+    discovered_at: "2026-12-14T10:36:00Z"
+    decision: selected
+    source_id: SOURCE-SCHNEIDER-REVEILHAC-HANSARD-DEMOCRATISATION-2023
+    decision_reason: "Étude de corpus explicitement consacrée aux liens entre évolution linguistique et démocratisation ; accès éditeur restreint."
+  - candidate_id: CANDIDATE-HILTUNEN-VARTIAINEN-2024
+    title: "A corpus-pragmatic analysis of linguistic democratisation in the British Hansard: Comparing the two Houses"
+    canonical_url: "https://doi.org/10.1075/jhp.00075.hil"
+    discovered_at: "2026-12-14T10:36:00Z"
+    decision: selected
+    source_id: SOURCE-HILTUNEN-VARTIAINEN-HANSARD-DEMOC-2024
+    decision_reason: "Étude utile sur les différences Commons/Lords et les interférences éditoriales ; accès au texte intégral restreint."
+  - candidate_id: CANDIDATE-RHEAULT-ET-AL-2016
+    title: "Measuring Emotion in Parliamentary Debates with Automated Textual Analysis"
+    canonical_url: "https://doi.org/10.1371/journal.pone.0168843"
+    discovered_at: "2026-12-14T10:36:00Z"
+    decision: selected
+    source_id: SOURCE-RHEAULT-BEELEN-COCHRANE-HIRST-HANSARD-EMOTION-2016
+    decision_reason: "Étude quantitative en libre accès avec description détaillée du corpus, de la méthode et de limites pertinentes."
+  - candidate_id: CANDIDATE-DEMMEN-JEFFRIES-WALKER-2018
+    title: "Charting the semantics of labour relations in House of Commons debates spanning two hundred years"
+    canonical_url: "https://doi.org/10.1075/dapsac.80.04dem"
+    discovered_at: "2026-12-14T10:36:00Z"
+    decision: selected
+    source_id: SOURCE-DEMMEN-JEFFRIES-WALKER-LABOUR-HANSARD-2018
+    decision_reason: "Étude méthodologique connexe sur l'annotation sémantique historique de Hansard ; accès au texte intégral éditeur restreint."
