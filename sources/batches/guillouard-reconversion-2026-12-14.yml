@@ -3,7 +3,7 @@ created_at: "2026-12-14T10:43:00Z"
 origin:
   kind: manual_search
   description: "Ingestion déclenchée par une communication de l'agence Devillers et Associés annonçant sa sélection pour la reconversion de l'ancienne usine Guillouard sur l'Île de Nantes. Recherche de sources complémentaires institutionnelles, historiques et techniques pour contextualiser le projet."
-  query: "Usine Guillouard Île de Nantes reconversion Devillers et Associés Legendre SAMOA histoire site réemploi renaturation consultation espèces protégées"
+  query: "Usine Guillouard Île de Nantes reconversion Devillers et Associés Legendre SAMOA histoire site réemploi renaturation consultation espèces protégées Wattignies Ouest-France"
 selection_criteria:
   include:
     - "Sources directement relatives au site Guillouard, à son histoire industrielle, à la sélection de l'équipe de maîtrise d'œuvre ou aux opérations annoncées de reconversion."
@@ -51,3 +51,9 @@ candidates:
     decision: selected
     source_id: SOURCE-ECOMINERO-LEGENDRE-GUILLOUARD-REEMPLOI
     decision_reason: "Contexte du dispositif de soutien et des objectifs de réemploi ; ne constitue pas une évaluation indépendante des résultats."
+  - candidate_id: CANDIDATE-OUEST-FRANCE-WATTIGNIES-GUILLOUARD-2026
+    title: "Derrière le Wattignies, un mini-quartier de cinq hectares sort de terre, sur l’île de Nantes"
+    discovered_at: "2026-12-14T10:46:48Z"
+    decision: selected
+    source_id: SOURCE-OUEST-FRANCE-WATTIGNES-GUILLOUARD-2026
+    decision_reason: "Source journalistique locale utile pour contextualiser le projet Guillouard avec l'opération du Wattignies ; accès intégral payant/non vérifié et périmètre des cinq hectares à distinguer de l'emprise Guillouard d'environ deux hectares."
