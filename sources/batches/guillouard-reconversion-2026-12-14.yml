@@ -1,0 +1,53 @@
+batch_id: BATCH-GUILLOUARD-RECONVERSION-2026-12-14
+created_at: "2026-12-14T10:43:00Z"
+origin:
+  kind: manual_search
+  description: "Ingestion déclenchée par une communication de l'agence Devillers et Associés annonçant sa sélection pour la reconversion de l'ancienne usine Guillouard sur l'Île de Nantes. Recherche de sources complémentaires institutionnelles, historiques et techniques pour contextualiser le projet."
+  query: "Usine Guillouard Île de Nantes reconversion Devillers et Associés Legendre SAMOA histoire site réemploi renaturation consultation espèces protégées"
+selection_criteria:
+  include:
+    - "Sources directement relatives au site Guillouard, à son histoire industrielle, à la sélection de l'équipe de maîtrise d'œuvre ou aux opérations annoncées de reconversion."
+    - "Sources institutionnelles, patrimoniales, techniques ou produites par les acteurs identifiés du projet, avec provenance et rôle explicités."
+    - "Sources permettant de distinguer intentions de conception, procédures administratives, données de projet et réalisations de réemploi."
+  exclude:
+    - "Communications générales sur l'Île de Nantes sans lien documenté avec le site Guillouard."
+    - "Reprises secondaires sans provenance identifiable lorsque la source d'origine est accessible."
+    - "Toute affirmation d'impact environnemental, social ou économique non accompagnée d'un périmètre et d'une méthode vérifiables."
+status: open
+candidates:
+  - candidate_id: CANDIDATE-DA-GUILLOUARD-LAUREAT-2024
+    title: "Lauréat ! Île de Nantes — Reconversion Usine Guillouard / MOA Legendre / Coordination SAMOA"
+    discovered_at: "2026-12-14T10:43:00Z"
+    decision: selected
+    source_id: SOURCE-DEVILLERS-ASSOCIES-GUILLOUARD-LAUREAT-2024
+    decision_reason: "Source initiale demandée ; documente l'annonce de la sélection de D&A et les intentions déclarées, avec biais de communication du lauréat explicitement enregistré."
+  - candidate_id: CANDIDATE-LEGENDRE-GUILLOUARD-PROJET
+    title: "Guillouard — opération de reconversion sur l'Île de Nantes"
+    discovered_at: "2026-12-14T10:43:00Z"
+    decision: selected
+    source_id: SOURCE-LEGENDRE-GUILLOUARD-PROJET
+    decision_reason: "Source du maître d'ouvrage utile pour le programme, les surfaces et le calendrier prévisionnel ; les données sont traitées comme déclarations du porteur."
+  - candidate_id: CANDIDATE-PREFECTURE-GUILLOUARD-2026
+    title: "Restructuration du site Guillouard à Nantes — consultation publique relative aux espèces protégées"
+    discovered_at: "2026-12-14T10:43:00Z"
+    decision: selected
+    source_id: SOURCE-PREFECTURE-LOIRE-ATLANTIQUE-GUILLOUARD-ESPECES-2026
+    decision_reason: "Source administrative primaire pour repérer la procédure environnementale et le dossier de dérogation ; décision finale et dossier technique à examiner."
+  - candidate_id: CANDIDATE-PATRIMONIA-GUILLOUARD-HISTOIRE
+    title: "A. & L. Guillouard — histoire de l'entreprise"
+    discovered_at: "2026-12-14T10:43:00Z"
+    decision: selected
+    source_id: SOURCE-NANTES-PATRIMONIA-GUILLOUARD-HISTOIRE
+    decision_reason: "Contexte historique patrimonial nécessaire pour ne pas réduire le site à une friche immobilière ; synthèse à recouper avec les archives."
+  - candidate_id: CANDIDATE-RUSE-GUILLOUARD-REEMPLOI
+    title: "Guillouard — opération de réemploi et restructuration du site"
+    discovered_at: "2026-12-14T10:43:00Z"
+    decision: selected
+    source_id: SOURCE-R-USE-GUILLOUARD-REEMPLOI
+    decision_reason: "Source technique d'un prestataire impliqué, utile pour identifier les flux et indicateurs de réemploi annoncés ; méthodes de calcul et justificatifs non encore audités."
+  - candidate_id: CANDIDATE-ECOMINERO-LEGENDRE-GUILLOUARD
+    title: "Soutien au réemploi et à la réutilisation de PMCB sur les chantiers — Legendre Immobilier"
+    discovered_at: "2026-12-14T10:43:00Z"
+    decision: selected
+    source_id: SOURCE-ECOMINERO-LEGENDRE-GUILLOUARD-REEMPLOI
+    decision_reason: "Contexte du dispositif de soutien et des objectifs de réemploi ; ne constitue pas une évaluation indépendante des résultats."
