@@ -37,7 +37,7 @@ REFERENCE_FIELDS = {
     "CLAIM": {
         "SOURCE": ("source_ids",),
         "STUDY": ("study_ids",),
-        "DATASET": ("dataset_ids",),
+        "HYPOTHESIS": ("hypothesis_ids",),
     },
     "HYPOTHESIS": {"STUDY": ("supporting_study_ids", "challenging_study_ids")},
     "MECHANISM": {
@@ -134,13 +134,16 @@ def build_impact_report(
             ):
                 impacted.setdefault(kind, set()).add(record["id"])
 
-    # Level 2: claims using impacted studies/datasets; hypotheses using studies.
-    for kind in ("STUDY", "DATASET"):
-        impacted.setdefault("CLAIM", set()).update(
-            find_dependents(registries, impacted, "CLAIM", kind, (kind,))
-        )
+    # Level 2: claims and hypotheses explicitly linked to impacted studies.
+    impacted.setdefault("CLAIM", set()).update(
+        find_dependents(registries, impacted, "CLAIM", "STUDY", ("STUDY",))
+    )
     impacted.setdefault("HYPOTHESIS", set()).update(
         find_dependents(registries, impacted, "HYPOTHESIS", "STUDY", ("STUDY",))
+    )
+    # Claims may also depend on an affected hypothesis through hypothesis_ids.
+    impacted.setdefault("CLAIM", set()).update(
+        find_dependents(registries, impacted, "CLAIM", "HYPOTHESIS", ("HYPOTHESIS",))
     )
 
     # Level 3: explanatory mechanisms and forecasts explicitly tied to
