@@ -100,7 +100,25 @@ commands:
       packages: [PyYAML, jsonschema]
       git: not_required
     inputs:
-      - path: "registries, schemas, sources/lifecycle.yml, knowledge/graph.yml"
+      - path: knowledge/TAXONOMY.yml
+        mode: required_read
+      - path: knowledge/TAGS.yml
+        mode: required_read
+      - path: knowledge/RELATION_TYPES.yml
+        mode: required_read
+      - path: knowledge/TERRITORIES.yml
+        mode: required_read
+      - path: knowledge/graph.yml
+        mode: required_read
+      - path: syntheses/registry.yml
+        mode: required_read
+      - path: sources/lifecycle.yml
+        mode: required_read
+      - path: "nine canonical registries listed in scripts/validate/validate_registry.py"
+        mode: required_read
+      - path: "their nine record schemas plus territory and source-lifecycle schemas"
+        mode: required_read
+      - path: schemas/ingestion-batch.schema.json
         mode: required_read
     options: []
     outputs:
@@ -200,7 +218,7 @@ commands:
       git: conditional
       git_history: conditional_for_base_or_event_mode
     inputs:
-      - path: source, study, dataset, claim, hypothesis, mechanism, forecast, dossier registries, synthesis registry, and knowledge/graph.yml
+      - path: source, study, dataset, claim, hypothesis, mechanism, forecast, dossier, and concept registries; synthesis registry; and knowledge/graph.yml
         mode: required_read
       - path: sources/lifecycle.yml
         mode: conditional_read
