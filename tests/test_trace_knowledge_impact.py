@@ -188,6 +188,22 @@ class SourceImpactTracingTests(unittest.TestCase):
         self.assertEqual({x["id"] for x in report["graph_edges"]}, {"REL-A", "REL-DOMAIN"})
         self.assertNotIn("DOMAIN", report["records"])
 
+    def test_dossier_concept_associations_do_not_create_source_impact(self):
+        registries = {
+            **self.registries,
+            "DOSSIER": [{
+                "id": "DOSSIER-CONTEXT",
+                "title": "Context-only dossier",
+                "concept_ids": ["CONCEPT-A"],
+                "claim_ids": [],
+                "study_ids": [],
+                "hypothesis_ids": [],
+            }],
+            "CONCEPT": [{"id": "CONCEPT-A", "label": "Concept A"}],
+        }
+        report = build_impact_report(registries, self.graph, self.syntheses, "SOURCE-A")
+        self.assertNotIn("DOSSIER", report["records"])
+
     def test_unknown_source_fails_clearly(self):
         with self.assertRaisesRegex(ValueError, "Unknown source id"):
             build_impact_report(self.registries, self.graph, self.syntheses, "SOURCE-MISSING")
