@@ -19,6 +19,8 @@ commands:
     inputs:
       - path: sources/registry.yml
         mode: required_read
+      - path: sources/batches/*.yml and sources/batches/*.yaml
+        mode: required_read
       - path: schemas/ingestion-batch.schema.json
         mode: conditional_read
         condition: "--batch"
