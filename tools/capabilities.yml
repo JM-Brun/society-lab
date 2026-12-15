@@ -68,6 +68,7 @@ commands:
         mode: revision_read
       - path: governance/graph-reconciliation-exceptions.yml
         mode: optional_revision_read
+        condition: "when the file exists at the selected revision"
     options:
       - "--revision REF (default HEAD)"
       - "--base REF (optional comparison baseline)"
