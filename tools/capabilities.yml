@@ -21,6 +21,7 @@ commands:
         mode: required_read
       - path: schemas/ingestion-batch.schema.json
         mode: conditional_read
+        condition: "--batch"
       - path: "<--batch path>"
         mode: optional_read
         condition: "--batch"
