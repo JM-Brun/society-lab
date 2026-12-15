@@ -197,7 +197,7 @@ commands:
     options: []
     outputs:
       stdout: Markdown advisory report
-      stderr: metadata diagnostics
+      stderr: metadata diagnostics or uncaught Python traceback
       files: []
       environment:
         - name: GITHUB_STEP_SUMMARY
@@ -209,7 +209,8 @@ commands:
       network_access: none
     exit_codes:
       "0": report emitted; freshness alerts are advisory
-      "2": invalid synthesis metadata or missing related files
+      "1": uncaught registry read/YAML errors, synthesis file I/O errors, Git subprocess failures, or GITHUB_STEP_SUMMARY write failures (Python traceback on stderr)
+      "2": invalid synthesis metadata/front matter or missing related files caught by main
     failure_reporting:
       diagnostics_preserved: true
       partial_report_on_failure: false
