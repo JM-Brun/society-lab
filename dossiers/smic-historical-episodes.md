@@ -156,18 +156,19 @@ Ces mécanismes sont des canaux à tester ; ils ne prouvent pas qu'ils se matér
 
 ## 6. Ce qu'il faut mesurer pour passer d'une chronologie à une véritable évaluation
 
-### 6.1 Chronologie exhaustive
+### 6.1 Chronologie exhaustive — audit des données existantes
 
-Créer un fichier de données avec une ligne par date d'effet :
-- date d'effet et date d'annonce ;
-- SMIC horaire brut et mensuel brut ;
-- taux nominal de revalorisation ;
-- composante automatique liée aux prix ;
-- composante liée aux salaires de référence ;
-- coup de pouce discrétionnaire ;
-- durée légale du travail et règles de mensualisation ;
-- inflation utilisée et inflation constatée ;
-- source officielle et définition.
+Les fichiers événementiels 1970–1993 et 1994–2026 existent déjà ; ne pas créer une troisième chronologie parallèle. Les rapprocher en conservant une ligne par date d'effet et en vérifiant :
+- date d'effet et, séparément, date d'annonce ;
+- taux horaire brut légal et, si disponible, équivalent mensuel selon la durée légale ;
+- variation publiée et méthode de calcul (taux sous-jacents ou valeurs arrondies) ;
+- composante automatique liée aux prix et composante salariale, uniquement lorsque les fenêtres et bases sont documentées ;
+- coup de pouce discrétionnaire, séparé du résidu non expliqué ;
+- durée légale du travail, règles de mensualisation et coexistence éventuelle de GMR ;
+- inflation utilisée pour la formule et inflation constatée, sans substitution entre les deux ;
+- source officielle, identifiant de source et niveau de confiance.
+
+Une valeur manquante doit rester vide ou explicitement qualifiée ; ne pas la déduire par différence si les conventions de calcul ne sont pas comparables. Les fichiers canoniques et leurs limites sont recensés dans la section 9 bis.
 
 ### 6.2 Séries à rapprocher
 
