@@ -1,5 +1,5 @@
 ---
-id: "SYNTHESIS-POeITICS-UN-COMMUN-ACCORD"
+id: "SYNTHESIS-POLITICS-UN-COMMUN-ACCORD"
 title: "Un commun accord : bilan du dispositif d'assemblée citoyenne"
 domain: "politics"
 status: "provisional"
