@@ -49,7 +49,7 @@ REFERENCE_FIELDS = {
         "CLAIM": ("claim_ids",),
         "STUDY": ("study_ids",),
         "HYPOTHESIS": ("hypothesis_ids",),
-        "CONCEPT": ("concept_ids",),
+        # concept_ids frames a dossier thematically; it is not a source-impact dependency.
     },
 }
 
