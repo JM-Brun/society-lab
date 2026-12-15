@@ -23,8 +23,32 @@ class DiagnosticCapabilityManifestTests(unittest.TestCase):
         commands = manifest["commands"]
         ids = [command["id"] for command in commands]
         scripts = [command["script"] for command in commands]
+        self.assertEqual(
+            set(ids),
+            {
+                "ingestion-candidate-preflight",
+                "graph-reconciliation",
+                "registry-validation",
+                "synthesis-freshness",
+                "synthesis-validation",
+                "source-impact-trace",
+            },
+            "the inventory must cover the six audited diagnostics",
+        )
         self.assertEqual(len(ids), len(set(ids)), "command identifiers must be unique")
         self.assertEqual(len(scripts), len(set(scripts)), "each script must be declared once")
+
+        for command in commands:
+            for input_item in command["inputs"]:
+                if input_item["mode"] in {
+                    "optional_read",
+                    "conditional_read",
+                    "optional_revision_read",
+                }:
+                    self.assertTrue(
+                        input_item.get("condition"),
+                        f"{command['id']}: conditional input needs an explicit condition",
+                    )
 
         for command in commands:
             with self.subTest(command=command["id"]):
