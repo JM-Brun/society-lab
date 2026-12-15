@@ -93,6 +93,7 @@ Cette feuille de route organise un portefeuille éditorial. Elle ne crée ni sec
 **Socle existant**
 - Dossier : `dossiers/un-commun-accord-assemblee-citoyenne.md`.
 - Synthèse provisoire : `syntheses/un-commun-accord-assemblee-citoyenne.md`.
+- Issue #91 : ingestion, suivi documentaire et analyse du dispositif ; réutiliser cette issue pour les mises à jour plutôt que créer une issue de suivi concurrente.
 - Les six dilemmes sont identifiés : alimentation, IA, mobilités et fossiles, aménagement et biodiversité, eau, réindustrialisation.
 - Le dossier distingue déjà les déclarations de l'organisateur des vérifications indépendantes.
 
