@@ -214,3 +214,61 @@ La question centrale n'est donc pas simplement « la philanthropie remplace-t-el
 Cette note peut soutenir une future synthèse transversale sur la philanthropie, les fondations actionnaires et la gouvernance publique-privée. Elle ne doit pas devenir une conclusion générale sur la philanthropie.
 
 Aucune claim canonique n'est créée à ce stade. Les assertions sont conservées sous forme de propositions qualifiées, avec leur source, leur périmètre et leur statut probatoire.
+
+## 11. Actualisation au second semestre 2026 : accélération des engagements et question du refinancement
+
+Les documents publiés après le premier rapport d'activité précisent le développement de la FAGI.
+
+### Engagements au cours de la première année
+
+La réponse du Conseil d'Etat à la question écrite Q 4154-A, déposée le 28 octobre 2026, reprend dans le texte de la question une information attribuée à une interview de la présidente de la FAGI dans la *Tribune de Genève* du 30 juillet 2026 : environ 40 millions CHF sur les 52 millions mis à disposition auraient alors été engagés ; environ 50 projets auraient été traités, dont 23 acceptés et 31 refusés selon l'interview citée.
+
+Cette donnée doit être correctement attribuée : le chiffre de 40 millions et le décompte 23/31 figurent dans la question parlementaire, avec renvoi à la presse, et ne sont pas explicitement recalculés dans la réponse du Conseil d'Etat. Ils constituent donc un point de suivi journalistique repris par un document parlementaire, et non une certification comptable indépendante.
+
+Source : [Q 4154-A, Grand Conseil de Genève](https://ge.ch/grandconseil/data/texte/Q04154A.pdf), `SOURCE-GENEVA-Q4154A-FAGI-MULTILATERALISM-2026`.
+
+### Position du Conseil d'Etat sur le financement futur
+
+Le Conseil d'Etat répond qu'il ne peut pas, à ce stade, proposer de nouveaux moyens pour la FAGI en raison du plan d'économies en cours. Il se dit néanmoins disposé à réexaminer la question à l'occasion du budget 2028 et souhaite rester pleinement impliqué dans la fondation, notamment en continuant à contribuer à ses frais de fonctionnement.
+
+C'est une donnée importante pour l'analyse de la dépendance : le dispositif est temporaire (cinq ans), mais le gouvernement cantonal envisage déjà le maintien d'un soutien aux frais de fonctionnement et laisse ouverte une nouvelle dotation à partir de 2028. Cela ne démontre pas une dépendance durable des bénéficiaires, mais justifie de suivre la distinction entre :
+- pérennité de la structure FAGI ;
+- continuité des financements de projets ;
+- financement de ses frais de fonctionnement ;
+- autonomie financière des organisations bénéficiaires après la fin des subventions.
+
+### Critères anti-dépendance : règle explicite, résultat à mesurer
+
+Le site de la FAGI indique que les plans de financement des projets doivent prévoir des mécanismes pour éviter une dépendance financière durable à la fondation, que le soutien ne doit pas provoquer le désengagement d'autres donateurs et que les activités courantes ne sont pas financées. Il indique également que les projets sont soumis à une consultation préalable de la Confédération, qu'une commission consultative donne un préavis, que les conflits d'intérêts doivent conduire à une récusation et que des rapports narratifs et financiers avec indicateurs sont attendus.
+
+Source : [FAGI — critères, procédure, gouvernance et projets soutenus](https://fagi.org/fr/), `SOURCE-FAGI-WEBSITE-PROJECTS-GOVERNANCE-2026`.
+
+Ces règles sont des garde-fous pertinents. Leur effectivité ne pourra être évaluée qu'à partir des contrats de donation, des rapports d'exécution, des indicateurs de sortie et du devenir des organisations après la fin des financements. L'existence d'une clause anti-dépendance ne prouve pas qu'une dépendance n'apparaîtra pas.
+
+### Actualisation de la grille de suivi
+
+Pour chaque projet, Society Lab devrait enregistrer au minimum :
+
+| Dimension | Indicateur à suivre |
+|---|---|
+| Sélection | date de décision, montant demandé, montant accordé, motif ou critère public |
+| Exécution financière | engagement contractuel, versements effectifs, solde non utilisé |
+| Additionnalité | autres financements avant/après, cofinancements, maintien des contributions publiques |
+| Résultats | livrables, bénéficiaires, indicateurs préétablis, résultats vérifiés |
+| Gouvernance | préavis, consultations, déclarations d'intérêts, récusations |
+| Pérennité | financement récurrent après la subvention, coûts de fonctionnement transférés, fermeture ou consolidation |
+| Redevabilité | rapport public, audit, évaluation externe, possibilité de contestation |
+
+## 12. Actualisation de la conclusion
+
+Le cas FAGI permet désormais de dépasser l'opposition abstraite entre « remplacement de l'Etat » et « complémentarité philanthropique ». Il s'agit d'un dispositif précis dans lequel :
+- l'Etat et une fondation privée cofinancent une structure de droit privé ;
+- les décisions sont prises par un conseil où siègent des représentants des fondateurs et des personnalités institutionnelles ;
+- la Confédération est consultée sur les projets ;
+- le financement initial est substantiel et temporaire ;
+- les règles interdisent en principe le soutien aux activités courantes et visent à prévenir la dépendance ;
+- le gouvernement cantonal souhaite néanmoins rester impliqué dans les frais de fonctionnement et envisage un réexamen du financement en 2028.
+
+La question de recherche la plus féconde devient celle de la **gouvernance de la transition entre financement exceptionnel et financement durable** : qui décide qu'un projet a atteint son objectif, qui assume ses coûts récurrents, et quelles prestations disparaissent si les financements privés ou exceptionnels s'arrêtent ?
+
+Cette question peut être instruite empiriquement, projet par projet, sans généraliser à partir du seul cas genevois.
