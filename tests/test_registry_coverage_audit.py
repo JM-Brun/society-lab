@@ -34,13 +34,13 @@ class RegistryCoverageFileCountTests(unittest.TestCase):
             (root / "sources").mkdir()
             (root / "schemas").mkdir()
             (root / "sources" / "registry.yml").write_text(
-                "sources:\\n  - id: SOURCE-A\\n", encoding="utf-8"
+                "sources:\n  - id: SOURCE-A\n", encoding="utf-8"
             )
             (root / "sources" / "lifecycle.yml").write_text(
-                "events: []\\n", encoding="utf-8"
+                "events: []\n", encoding="utf-8"
             )
             (root / "sources" / "source-a.yml").write_text(
-                "id: SOURCE-A\\n", encoding="utf-8"
+                "id: SOURCE-A\n", encoding="utf-8"
             )
             (root / "schemas" / "source.schema.json").write_text(
                 json.dumps({"properties": {"id": {}}, "required": ["id"]}),
