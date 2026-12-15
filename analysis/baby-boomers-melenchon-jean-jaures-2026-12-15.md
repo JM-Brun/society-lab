@@ -127,3 +127,51 @@ La présente source relève de la sociologie électorale et des clivages génér
 - Statut : source enregistrée, analyse préliminaire ; pas de validation indépendante.
 - Usage autorisé dans le dossier : contextualisation et formulation d'hypothèses, avec attribution explicite à Fournier et Cluster17.
 - Usage non autorisé à ce stade : présenter les explications causales comme établies, présenter les intentions de vote comme des prédictions, ou compter l'article du Nouvel Obs comme une confirmation indépendante.
+
+
+## 9. Vérification complémentaire du sondage d'octobre 2026
+
+### Documentation méthodologique retrouvée
+
+Le rapport de résultats publié par Cluster17 pour Politico est désormais accessible indépendamment de la note de la Fondation Jean-Jaurès : https://cluster17.com/wp-content/uploads/2026/10/ITV-Politico-Octobre-C17.pdf. La notice déposée à la Commission des sondages est également disponible : https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf.
+
+Les documents permettent de préciser le dénominateur :
+- échantillon initial : 3 000 personnes représentatives de la population française majeure ;
+- personnes inscrites sur les listes électorales : 2 817 ;
+- personnes ayant exprimé une intention de vote dans le scénario 1 : 2 523 ;
+- effectif utile après redressement et pondération par la probabilité de vote : 1 920 ;
+- terrain : 19–22 octobre 2026 ; questionnaire auto-administré en ligne ; quotas et redressements sociodémographique et politique.
+
+Le rapport présente des marges d'erreur pour l'échantillon global de 3 000 personnes. La notice de la Commission donne les effectifs utiles après pondération et un tableau de marges correspondant. Ces marges ne doivent pas être appliquées mécaniquement aux sous-groupes générationnels : les effectifs de chaque cohorte et leur incertitude propre ne sont pas publiés dans les documents consultés.
+
+### Contrôle croisé des résultats par âge
+
+Le rapport Cluster17 présente une ventilation par classes d'âge (18–24, 25–34, 35–49, 50–64, 65–74 et 75+), mais pas le découpage en cohortes de naissance 1945–1954, 1955–1964 et après 1985 utilisé par Fournier. Dans le scénario 1, le rapport donne 43 % chez les 18–24 ans, 41 % chez les 25–34 ans, 13 % chez les 50–64 ans, 12 % chez les 65–74 ans et 10 % chez les 75 ans et plus pour Mélenchon.
+
+Ces résultats corroborent un gradient d'âge marqué, mais ils ne répliquent pas directement les taux de 8 % chez les baby-boomers et 37 % chez les personnes nées après 1985 rapportés par Fournier. Les classes d'âge et les cohortes de naissance ne se recouvrent pas exactement : en 2026, les personnes nées entre 1945 et 1964 se répartissent notamment entre plusieurs classes d'âge, tandis que les classes 65+ incluent aussi des personnes nées avant 1945. Il faut donc éviter de présenter les chiffres comme contradictoires ou interchangeables.
+
+Le rapport ne permet pas non plus de contrôler directement la composition générationnelle de l'électorat Mélenchon (63 % nés après 1985 et 16 % nés entre 1945 et 1964). Cette ventilation reste un résultat rapporté par la note, à vérifier auprès des tableaux détaillés ou des données individuelles de Cluster17.
+
+### Limite d'identification renforcée
+
+La disponibilité du rapport et de la notice améliore la transparence sur le sondage global, mais ne résout pas l'identification des effets de cohorte. Il manque encore :
+1. les effectifs non pondérés et pondérés par cohorte ;
+2. les distributions détaillées et les pondérations appliquées aux sous-groupes ;
+3. les intervalles d'incertitude des estimations générationnelles ;
+4. les croisements individuels permettant d'ajuster simultanément diplôme, revenu, catégorie socioprofessionnelle, territoire et participation ;
+5. les formulations et variables nécessaires à une comparaison harmonisée avec les vagues antérieures.
+
+**Conséquence éditoriale :** les chiffres générationnels de la note peuvent être rapportés comme résultats publiés par Fournier/Cluster17, en indiquant leur source et leur statut. Ils ne doivent pas être présentés comme une estimation dont Society Lab aurait reproduit le calcul ou vérifié la précision statistique.
+
+### Décision
+
+- Méthodologie de l'échantillon global : documentée par le rapport et la notice.
+- Ventilation par classes d'âge : vérifiée dans le rapport Cluster17.
+- Ventilation par cohortes de naissance : non répliquée indépendamment.
+- Précision statistique des sous-groupes générationnels : non documentée dans les pièces consultées.
+- Causalité générationnelle : non établie.
+- Statut de la source : conservé comme source secondaire analytique, utile pour formuler des hypothèses et décrire les résultats rapportés, pas comme preuve causale autonome.
+
+**Références méthodologiques ajoutées :**
+- Cluster17 pour Politico, *Intentions de vote 1er tour — présidentielle 2027, octobre 2026*, rapport de résultats, notamment p. 2 et p. 7 : https://cluster17.com/wp-content/uploads/2026/10/ITV-Politico-Octobre-C17.pdf.
+- Commission des sondages, notice n° 10339, enquête Cluster17 pour Politico du 19 au 22 octobre 2026 : https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf.
