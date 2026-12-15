@@ -31,7 +31,7 @@
       "required": ["path", "mode"],
       "properties": {
         "path": {"type": "string", "minLength": 1},
-        "mode": {"enum": ["required_read", "optional_read", "conditional_read", "revision_read"]},
+        "mode": {"enum": ["required_read", "optional_read", "conditional_read", "revision_read", "optional_revision_read"]},
         "condition": {"type": "string"}
       }
     },
