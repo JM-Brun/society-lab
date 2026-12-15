@@ -114,9 +114,45 @@ commands:
         mode: required_read
       - path: sources/lifecycle.yml
         mode: required_read
-      - path: "nine canonical registries listed in scripts/validate/validate_registry.py"
+      - path: sources/registry.yml
         mode: required_read
-      - path: "their nine record schemas plus territory and source-lifecycle schemas"
+      - path: research/studies/registry.yml
+        mode: required_read
+      - path: research/datasets/registry.yml
+        mode: required_read
+      - path: claims/registry.yml
+        mode: required_read
+      - path: hypotheses/registry.yml
+        mode: required_read
+      - path: forecasts/registry.yml
+        mode: required_read
+      - path: dossiers/registry.yml
+        mode: required_read
+      - path: knowledge/concepts/registry.yml
+        mode: required_read
+      - path: knowledge/mechanisms/registry.yml
+        mode: required_read
+      - path: schemas/source.schema.json
+        mode: required_read
+      - path: schemas/study.schema.json
+        mode: required_read
+      - path: schemas/dataset.schema.json
+        mode: required_read
+      - path: schemas/claim.schema.json
+        mode: required_read
+      - path: schemas/hypothesis.schema.json
+        mode: required_read
+      - path: schemas/forecast.schema.json
+        mode: required_read
+      - path: schemas/dossier.schema.json
+        mode: required_read
+      - path: schemas/concept.schema.json
+        mode: required_read
+      - path: schemas/mechanism.schema.json
+        mode: required_read
+      - path: schemas/territory.schema.json
+        mode: required_read
+      - path: schemas/source-lifecycle.schema.json
         mode: required_read
       - path: schemas/ingestion-batch.schema.json
         mode: required_read
