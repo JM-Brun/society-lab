@@ -19,7 +19,7 @@ commands:
     inputs:
       - path: sources/registry.yml
         mode: required_read
-      - path: schemas/batch.schema.json
+      - path: schemas/ingestion-batch.schema.json
         mode: conditional_read
       - path: "<--batch path>"
         mode: optional_read
