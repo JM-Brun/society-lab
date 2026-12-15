@@ -2,8 +2,8 @@
 
 - **Identifiant :** DOSSIER-SMIC-HISTORICAL-EPISODES
 - **Dossier parent :** [Augmenter le SMIC en France](smic-france-tradeoffs.md)
-- **Statut :** première synthèse historique documentée ; quantification chronologique exhaustive encore à produire
-- **Date de revue :** 14 novembre 2026
+- **Statut :** première synthèse historique documentée ; séries quantitatives événementielles et annuelles déjà disponibles, intégration comparative et audit de cohérence encore à consolider
+- **Date de revue :** 15 décembre 2026
 - **Périmètre :** France ; études françaises et comparaisons internationales explicitement signalées
 - **Question :** dans quels épisodes les revalorisations ont-elles amélioré le niveau de vie, pour quels groupes, et quels coûts ou effets secondaires ont été observés ?
 
@@ -249,6 +249,23 @@ Les rapports institutionnels peuvent synthétiser les études et proposer des re
 
 **Conclusion opérationnelle :**
 Ne pas classer une hausse comme bonne ou mauvaise sur son seul taux nominal. Évaluer simultanément le gain réel, le revenu disponible, l'accès et le maintien en emploi, les heures, les écarts de rémunération, les prix, les marges et le coût public. Le travail prioritaire est désormais la constitution d'une chronologie chiffrée reproductible et d'une matrice épisode-indicateur-source-méthode-résultat-incertitude.
+
+
+## 9 bis. Séries quantitatives déjà disponibles — état au 15 décembre 2026
+
+La chronologie quantitative n'est pas à reconstruire depuis zéro. Les fichiers suivants existent déjà dans `data/` et constituent les bases canoniques à réutiliser :
+
+| Ressource | Couverture et unité | Limite à conserver |
+|---|---|---|
+| [Revalorisations 1970–1993](../data/smic-revaluations-1970-1993.csv) | Événements et décomposition issue du tableau du Sénat | Fenêtres historiques et divergences de transcription documentées dans le dossier d'indexation ; les composantes ne sont pas automatiquement additives. |
+| [Revalorisations 1994–2026](../data/smic-revaluations-1994-2026.csv) | Dates d'effet, taux horaire brut, variation publiée, classification et source ; dernière ligne actuelle au 1er juin 2026 | Les classifications sont des annotations documentaires ; les taux publiés peuvent être arrondis. L'événement du 1er décembre 2026 n'est pas encore intégré à ce CSV. |
+| [Moyennes annuelles 1994–2026](../data/smic-annual-averages-1994-2026.csv) | Moyenne annuelle du taux horaire brut, valeurs officielles 1994–2025 | La valeur 2026 est explicitement partielle (janvier–octobre), et ne doit pas être présentée comme une moyenne annuelle complète. |
+| [Pouvoir d'achat réel 1970–2025](../data/smic-real-purchasing-power-1970-2025.csv) | Moyenne annuelle du SMIC horaire brut et IPC moyen, indice réel base 2015 | Mesure du taux horaire brut moyen, pas du salaire net, du revenu disponible ou du pouvoir d'achat des ménages. |
+| [Manifeste des séries mensuelles 1970–2025](../data/smic-monthly-source-manifest-1970-2025.yml) | Provenance INSEE, identifiants de séries, raccordement des bases et méthode d'annualisation | Le manifeste décrit les données et la méthode ; l'extraction mensuelle brute est conservée comme artefact de workflow et reste récupérable auprès de l'INSEE. |
+
+**Conséquence méthodologique :** la priorité est désormais l'audit différentiel des fichiers et leur articulation avec les épisodes narratifs, pas la création d'une nouvelle série. Il faut vérifier les ruptures de définition (SMIC/SMIG, GMR, dates de revalorisation, taux à date vs moyenne annuelle), les chevauchements et les sources de chaque ligne. Les événements de décembre 2026 doivent être ajoutés à la chronologie après rattachement à la source réglementaire canonique ; leur montant légal est documenté dans le dossier facteurs et mécanismes depuis la fusion de la PR #237. La moyenne annuelle 2026 restera partielle jusqu'à disponibilité des douze mois.
+
+Ces séries décrivent les montants et le pouvoir d'achat du plancher horaire. Elles ne constituent pas une chronologie des effets causaux : emploi, heures, prix, marges et revenus disponibles doivent rester des résultats séparés, rattachés aux études et données qui les mesurent.
 
 ## 10. Historique des révisions
 
