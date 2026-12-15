@@ -3,7 +3,7 @@ id: "DOSSIER-SMIC-FACTORS-TRANSMISSION-2026"
 title: "Facteurs déterminants du SMIC : règles, mécanismes et effets"
 domain: "economy-employment"
 status: "provisional"
-last_reviewed: "2026-11-18"
+last_reviewed: "2026-12-15"
 related_issues: [25, 26, 27, 28, 29, 36, 82, 84]
 ---
 
@@ -151,3 +151,31 @@ Sources vérifiées :
 - Gouvernement, transcription du 9 novembre 2026 : https://www.info.gouv.fr/actualite/conference-sociale-hausse-du-smic-de-1-6
 - Code du travail numérique, mise à jour du 17 novembre 2026 : https://code.travail.gouv.fr/actualite/smic-une-augmentation-au-1er-decembre-2026-quelles-consequences-sur-les-salaires
 - Ministère de l'Économie, communiqué du 13 novembre 2026 : https://presse.economie.gouv.fr/le-gouvernement-propose-des-mesures-pour-augmenter-le-pouvoir-dachat-de-13-million-dagents-publics-et-ouvre-cinq-chantiers-structurels-en-faveur-de-la-fonction-publique
+
+
+## Addendum — mise à jour des données officielles et du statut juridique (15 décembre 2026)
+
+### Données d'inflation désormais publiées
+
+L'Insee a publié les résultats définitifs de l'IPC de novembre le 11 décembre 2026. Le glissement annuel est de **+2,8 % pour l'ensemble de l'IPC** et de **+2,9 % pour les ménages du premier quintile de la distribution des niveaux de vie, hors tabac** ; pour ce dernier indice, la variation mensuelle de novembre est de −0,8 %. La définition de l'indice retenu pour la revalorisation du SMIC est bien celle des ménages du premier quintile hors tabac.
+
+La publication définitive de l'IPC de décembre est programmée par l'Insee au **15 janvier 2027 à 8 h 45**. La mention antérieure d'une mesure définitive attendue le 15 décembre ne doit donc pas être reprise comme une date de publication de l'IPC mensuel. Le rendez-vous du 15 décembre mentionné dans la communication ministérielle concerne également le comité de suivi des salaires ; il ne constitue pas la publication de l'IPC de décembre.
+
+### Décret et montant applicable
+
+Le décret n° 2026-1082 du 25 novembre 2026, publié au Journal officiel le 26 novembre et applicable au 1er décembre, fixe le SMIC brut horaire à **12,51 €** en métropole, soit **1 897,35 € brut mensuels** sur la base de 35 heures hebdomadaires. Il confirme juridiquement le relèvement de 1,6 % et l'application anticipée de la formule annuelle avec inflation anticipée et coup de pouce.
+
+### Ce qui reste à établir
+
+Le décret confirme le taux et les montants légaux, mais ne fournit pas une décomposition arithmétique autonome du point d'anticipation et des 0,6 point de coup de pouce. La ventilation 1,0 + 0,6 reste une explication gouvernementale, confirmée dans la communication ministérielle du 25 novembre, et non une réplication indépendante de la formule.
+
+Le glissement annuel de 2,9 % de l'indice du premier quintile en novembre ne peut pas être substitué directement au « 1 point » annoncé : il faut identifier la fenêtre de référence, la mesure d'inflation anticipée et les paramètres précis utilisés par le Gouvernement. Le chiffre de 2,9 % est une observation officielle sur douze mois pour novembre, tandis que le point annoncé est présenté comme une anticipation de fin d'année. Les objets et périodes doivent rester distincts.
+
+Le claim `CLAIM-SMIC-DEC-2026-ANNOUNCED-INCREASE` décrit l'annonce et demeure à distinguer d'une validation indépendante de son calcul. Conserver son statut de revue tant que la formule, les indices et les arrondis n'ont pas été réconciliés.
+
+Sources officielles :
+- Insee, IPC définitif de novembre 2026, publié le 11 décembre : https://www.insee.fr/fr/statistiques/9189458
+- Insee, définition de l'indice retenu pour le SMIC : https://www.insee.fr/fr/metadonnees/definition/c1557
+- Insee, calendrier de la prochaine publication définitive (15 janvier 2027) : https://www.insee.fr/fr/statistiques/9189458
+- Décret n° 2026-1082 du 25 novembre 2026 : https://www.legifrance.gouv.fr/eli/decret/2026/11/25/TRSX2630843D/jo/texte
+- Compte rendu du Conseil des ministres du 25 novembre 2026 : https://www.info.gouv.fr/conseil-des-ministres/compte-rendu-du-conseil-des-ministres-du-25-11-2026
