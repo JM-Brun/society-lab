@@ -58,7 +58,7 @@ def inventory(target: tuple[str, str, str, str, str, str]) -> dict[str, Any]:
         "schema": schema_rel,
         "prefix": prefix,
         "records": len(records),
-        "record_files": len(files),
+        "yaml_files_in_directory": len(files),
         "required": sorted(required),
         "properties": properties,
         "counts": counts,
@@ -117,12 +117,12 @@ def render(items: list[dict[str, Any]], syntheses: dict[str, Any]) -> str:
         "",
         "## Chaîne de contrôle",
         "",
-        "| Objet | Fichiers YAML dans le répertoire | Registre canonique / collection | Schéma JSON | Validateur | Fiches |",
+        "| Objet | Fichiers YAML racine (registre inclus) | Registre canonique / collection | Schéma JSON | Validateur | Fiches |",
         "|---|---:|---|---|---|---:|",
     ]
     for item in items:
         lines.append(
-            f"| {item['label']} | {item['record_files']} | `{item['registry']}#{item['collection']}` "
+            f"| {item['label']} | {item['yaml_files_in_directory']} | `{item['registry']}#{item['collection']}` "
             f"| `{item['schema']}` | `{VALIDATOR}` | {item['records']} |"
         )
     lines += ["", "## Couverture des propriétés", ""]
@@ -159,7 +159,7 @@ def render(items: list[dict[str, Any]], syntheses: dict[str, Any]) -> str:
         lines.append("Aucune anomalie de correspondance détectée.")
     lines += ["", "## Limites et interprétation",
         "",
-        "- Le nombre de fichiers YAML inclut le registre lui-même ; il ne signifie pas que chaque fiche est stockée dans un fichier distinct.",
+        "- Le nombre de fichiers YAML compte les fichiers directement dans le répertoire racine, registre et fichiers auxiliaires inclus ; il ne compte pas les sous-dossiers et ne correspond pas au nombre de fiches canoniques.",
         "- La présence d'une propriété ne vérifie ni sa qualité, ni sa précision, ni la validité de ses références.",
         "- Les champs imbriqués (par exemple `scope`, `source_verifications` ou `provenance`) sont comptés comme propriétés de premier niveau ; leur couverture interne doit faire l'objet d'un audit dédié.",
         "- Les contraintes conditionnelles et les exigences par étape du pipeline ne sont pas déduites de `required`.",

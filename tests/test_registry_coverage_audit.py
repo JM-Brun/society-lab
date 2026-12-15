@@ -1,10 +1,13 @@
+import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts" / "audit"))
 
-from audit_registry_coverage import TARGETS, audit_syntheses
+from audit_registry_coverage import TARGETS, audit_syntheses, inventory
 
 
 class RegistryCoverageTargetTests(unittest.TestCase):
@@ -22,6 +25,37 @@ class RegistryCoverageTargetTests(unittest.TestCase):
             "knowledge/mechanisms/registry.yml": ("mechanisms", "schemas/mechanism.schema.json", "MECHANISM"),
         }
         self.assertEqual(targets, expected)
+
+
+class RegistryCoverageFileCountTests(unittest.TestCase):
+    def test_yaml_file_count_is_distinct_from_canonical_record_count(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "sources").mkdir()
+            (root / "schemas").mkdir()
+            (root / "sources" / "registry.yml").write_text(
+                "sources:\n  - id: SOURCE-A\n", encoding="utf-8"
+            )
+            (root / "sources" / "lifecycle.yml").write_text(
+                "events: []\n", encoding="utf-8"
+            )
+            (root / "sources" / "source-a.yml").write_text(
+                "id: SOURCE-A\n", encoding="utf-8"
+            )
+            (root / "schemas" / "source.schema.json").write_text(
+                json.dumps({"properties": {"id": {}}, "required": ["id"]}),
+                encoding="utf-8",
+            )
+            target = (
+                "Source", "sources/registry.yml", "sources",
+                "schemas/source.schema.json", "SOURCE", "sources",
+            )
+            with patch("audit_registry_coverage.ROOT", root):
+                result = inventory(target)
+
+        self.assertEqual(result["records"], 1)
+        self.assertEqual(result["yaml_files_in_directory"], 3)
+        self.assertNotIn("record_files", result)
 
 
 class SynthesisRegistryIntegrityTests(unittest.TestCase):
