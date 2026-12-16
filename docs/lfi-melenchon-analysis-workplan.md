@@ -315,3 +315,18 @@ Le premier manuscrit est rédigé dans `analysis/lfi-melenchon-synthesis-draft-2
 - Publier une première synthèse sans attendre le chiffrage quinquennal, puis prévoir une seule mise à jour après sa publication annoncée pour début 2027.
 
 La recherche générale est close. Une nouvelle source n'est admise que si elle peut modifier un fait décisif, une attribution, une qualification, une défense majeure ou le niveau de confiance d'une proposition de la matrice.
+
+
+### Contrôle ciblé — rapport aux journalistes, déambulation du 12 décembre 2026
+
+**État du contrôle au 16 décembre 2026 : source secondaire retrouvée ; source audiovisuelle primaire non encore vérifiée.**
+
+Un compte rendu AFP repris par Outremers360 situe un échange avec les journalistes au marché Manrina, près de l'aéroport Aimé-Césaire, à Fort-de-France, le 12 décembre 2026. À la question de savoir si le fait d'avoir payé une boisson aux journalistes marquait un adoucissement de son rapport à la presse, Mélenchon répond, selon l'AFP : « Certainement pas et tenez-le-vous pour dit », puis « Je n'essaie pas de vous amadouer, j'essaie de vous instruire ». Référence : [Outremers360, 12 décembre 2026, dépêche AFP](https://www.outremers360.com/bassin-atlantique-appli/presidentielle-2027-cest-extremement-emouvant-en-martinique-jean-luc-melenchon-surfe-sur-ses-bons-resultats-de-2022), notamment le passage final de l'article.
+
+L'article incorpore un lecteur Facebook pointant vers une publication du compte officiel de Jean-Luc Mélenchon : [publication Facebook intégrée](https://www.facebook.com/JLMelenchon/posts/pfbid0GJnJbs2brPqL2q37cSpguW5Br5Pxy48V88fwVtbvFshbYx7fSQYPm8m2Fr46Vqgcl). Le lecteur n'a pas pu être consulté dans le contrôle effectué. La dépêche établit donc ce verbatim court comme propos rapporté par l'AFP, mais ne remplace pas l'écoute de l'enregistrement original.
+
+**Point de vigilance sur la citation plus longue circulant dans les notes de travail :** les formulations « c'est pas pareil » et « je sais que c'est presque une cause perdue » ne figurent pas dans le compte rendu AFP retrouvé. Ne pas les rattacher à cette séquence, ni les publier entre guillemets, tant que leur enregistrement, leur date et leur contexte exacts n'ont pas été retrouvés. Il peut s'agir d'un autre échange ; ce point reste ouvert et ne doit pas être fusionné avec l'épisode du marché Manrina.
+
+**Qualification éditoriale provisoire :** la réponse rapportée manifeste une posture explicitement pédagogique et peu conciliante à l'égard des journalistes. Elle peut nourrir l'analyse du rapport au contradicteur, mais l'interprétation doit rester proportionnée : la séquence complète est nécessaire pour apprécier la question initiale, le ton, les échanges précédents et la portée de la formule. Ne pas en déduire à elle seule une hostilité générale envers la presse.
+
+**Action résiduelle :** récupérer et écouter la vidéo complète de la publication Facebook ou une captation journalistique intégrale ; contrôler le verbatim, les interlocuteurs et la séquence. En l'absence de source primaire accessible, conserver uniquement le discours indirect attribué à la dépêche AFP et signaler cette limite.
