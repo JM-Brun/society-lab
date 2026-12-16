@@ -1,0 +1,274 @@
+# Philanthropie et pouvoir public à Genève — étude de cas Hans-Wilsdorf / FAGI
+
+Date de consolidation : 15 décembre 2026.
+
+Cette note poursuit la contre-enquête sur le documentaire ARTE *Le business du bien : la face cachée de la charité*. Elle exploite des documents du Grand Conseil genevois, le rapport d'activité de la Fondation pour l'adaptation de la Genève internationale (FAGI), les règles publiées par cette dernière, la charte de la Fondation Hans Wilsdorf, une enquête de la RTS publiée par Swissinfo et un arrêt du Tribunal fédéral.
+
+## 1. Un cas concret de cofinancement public-privé : la FAGI
+
+La Fondation pour l'adaptation de la Genève internationale a été créée conjointement par la République et canton de Genève et la Fondation Hans Wilsdorf en 2025. Elle est constituée en fondation de droit privé, pour cinq ans, sous la surveillance de l'autorité cantonale compétente. Elle vise à financer des projets d'adaptation des organisations internationales et ONG établies à Genève.
+
+### Apports financiers
+
+Les documents officiels établissent les apports suivants :
+
+| Contributeur | Engagement / contribution |
+|---|---:|
+| Etat de Genève | 25 millions CHF |
+| Fondation Hans Wilsdorf | 25 millions CHF |
+| Ville de Genève | 2 millions CHF |
+| **Total mis à disposition en 2025** | **52 millions CHF** |
+
+Le canton a inscrit sa contribution de 25 millions dans une loi votée par le Grand Conseil. Une convention de financement avec la FAGI a été signée le 1er décembre 2025. La contribution de la Fondation Hans Wilsdorf est attestée par un courrier du 29 juillet 2025 ; celle de la Ville de Genève par une convention du 19 novembre 2025.
+
+Sources :
+- [PL 13656-A, Grand Conseil de Genève](https://ge.ch/grandconseil/grandconseil/data/texte/PL13656A.pdf), `SOURCE-GENEVA-PL13656-FAGI-2025`.
+- [Rapport d'activité 2025 de la FAGI](https://fagi.org/files/rapport-activite-2025-vf-fr.pdf), `SOURCE-FAGI-ACTIVITY-REPORT-2025`.
+
+**Attention au périmètre comptable :** 52 millions CHF correspondent aux montants mis à disposition, pas aux dépenses de l'exercice 2025. La FAGI indique que 7 181 568 CHF de donations ont été engagées pour trois projets en décembre 2025 et que 7 485 088 CHF de revenus provenant de l'Etat et de la Fondation Hans Wilsdorf ont été reconnus dans les comptes de l'exercice. Les liquidités au 31 décembre 2025 s'élevaient à 6 019 707 CHF. Il faut donc distinguer capital disponible, engagements contractés, revenus comptabilisés et décaissements.
+
+### Projets financés au démarrage
+
+Le rapport d'activité 2025 liste trois décisions de financement :
+
+1. **AI Apprenticeship**, porté par Diplo Geneva : 1 253 056 CHF, formation de 100 à 150 employés d'organisations internationales à l'usage de l'IA.
+2. **AI for Inclusive Multilateralism**, également porté par Diplo Geneva : 1 128 512 CHF, soutien à la participation de missions permanentes francophones aux travaux de la Genève internationale.
+3. **Empowering International Geneva / GRID-Geneva**, porté par GRID Geneva : 4 800 000 CHF, développement de capacités communes d'analyse de données pour quatre entités onusiennes.
+
+Les projets doivent faire l'objet de contrats de donation avec objectifs et indicateurs. Leur mise en œuvre est prévue à partir de 2026. Ces données documentent des décisions de financement, pas encore les résultats ou l'impact des projets.
+
+### Suivi parlementaire en 2026
+
+Le rapport de gestion du Conseil d'Etat, examiné par la commission des finances du Grand Conseil, donne une photographie au 28 mai 2026 :
+
+- 91 projets reçus pour 279 millions CHF demandés ;
+- 32 projets traités, dont 15 validés et 17 refusés ;
+- 25,6 millions CHF engagés selon les projets validés ;
+- 8 contrats de donation signés ;
+- 52 millions CHF mis à disposition ;
+- budget de fonctionnement annuel 2026 : 858 000 CHF ;
+- secrétariat de 3 ETP.
+
+Source : [PL 13789-A, rapport de gestion 2025](https://ge.ch/grandconseil/data/texte/PL13789A.pdf), `SOURCE-GENEVA-PL13789A-FAGI-2026`.
+
+Il ne faut pas confondre les 25,6 millions engagés au 28 mai 2026 avec des décaissements effectifs. Les données fournissent néanmoins une mesure concrète de la vitesse de sélection et de l'échelle de l'intervention.
+
+## 2. Gouvernance : un dispositif hybride, avec des garde-fous et des zones à examiner
+
+### Composition et procédures
+
+Le conseil de fondation de la FAGI comprend cinq membres :
+- une représentante de la Fondation Hans Wilsdorf, Laurence Brenner, également responsable du pôle Culture et Humanitaire de cette fondation ;
+- Martine Brunschwig Graf, ancienne présidente du Conseil d'Etat, à la présidence de la FAGI ;
+- Giovanni Ferro Luzzi, professeur associé et directeur de l'IREG ;
+- Thomas Gürber, ambassadeur et chef de la division ONU de la Mission suisse ;
+- Isabelle Harsch, représentante de l'Etat de Genève à la FAGI et présidente de la Chambre de commerce, d'industrie et des services de Genève.
+
+Le DFAE est consulté sur les projets au titre des prérogatives fédérales en politique extérieure et de la loi sur l'Etat hôte. Une commission consultative émet des préavis. Les membres doivent se récuser en cas de conflit d'intérêts. Le rapport 2025 mentionne une politique de gestion des conflits d'intérêts, des déclarations annuelles de liens d'intérêts et un engagement de confidentialité.
+
+L'organe de révision externe est Berney Associés SA, dans le cadre d'un contrôle restreint. Ce contrôle ne doit pas être présenté comme un audit approfondi de performance ou d'impact.
+
+### Transparence des décisions
+
+Les règles publiques de la FAGI indiquent que :
+- le conseil prend la décision finale ;
+- les décisions sont communiquées aux demandeurs sans motivation ;
+- elles sont définitives et ne sont pas susceptibles de recours ;
+- des rapports narratifs et financiers sont exigés des porteurs de projet ;
+- les projets peuvent faire l'objet d'une évaluation externe, sur décision du conseil.
+
+C'est un point de gouvernance à documenter précisément. L'absence de motivation communiquée et l'absence de voie de recours ne prouvent pas une décision arbitraire : elles signifient toutefois que les candidats non retenus ne disposent pas, dans le dispositif décrit, d'une justification publique détaillée ou d'une procédure de contestation de la décision de financement.
+
+### Questions d'audit pertinentes
+
+1. Les préavis de la commission consultative sont-ils publiés, même sous forme anonymisée ?
+2. Les critères sont-ils appliqués de façon homogène et les notes ou grilles d'évaluation conservées ?
+3. Les déclarations de liens d'intérêts et les récusations sont-elles publiées ?
+4. Les évaluations externes sont-elles systématiques pour les financements les plus importants ?
+5. Les contrats et indicateurs sont-ils accessibles au public, au moins après décision ?
+6. Les décisions de financement sont-elles coordonnées avec les stratégies et budgets publics, sans transfert implicite de responsabilité ?
+7. Quelle part des 25,6 millions engagés est effectivement versée, à quelles dates et selon quelles conditions ?
+
+**Qualification :** la FAGI est un exemple documenté d'institution hybride associant fonds publics et privés, avec des procédures de consultation, de contrôle et de gestion des conflits d'intérêts. Son architecture est plus institutionnalisée qu'une simple attribution discrétionnaire de dons par une fondation privée ; certaines décisions restent cependant peu contestables et insuffisamment motivées du point de vue des candidats et du public.
+
+## 3. La fondation principale : rôle de mécène, alignement sur les politiques publiques et fiscalité
+
+La charte de la Fondation Hans Wilsdorf, adoptée le 8 juin 2023, énonce qu'elle entend jouer un rôle de mécène, voire d'initiateur, mais pas celui d'acteur ou de promoteur des projets soutenus. Elle indique que les projets importants doivent s'inscrire dans les objectifs de politique publique.
+
+La même charte précise que la fondation conserve son exonération fiscale pour cause d'utilité publique, tout en contribuant au financement des infrastructures collectives par le paiement volontaire d'impôts cantonaux, communaux et fédéraux.
+
+Source : [Charte de la Fondation Hans Wilsdorf](https://hanswilsdorf.ch/la-fondation/charte/).
+
+Cette formulation appelle une distinction stricte :
+- **exonération fiscale** : statut juridique qui dispense la fondation de certaines obligations fiscales ;
+- **contribution volontaire** : versement que la fondation choisit d'effectuer malgré l'exonération ;
+- **impôt légalement dû** : obligation fiscale résultant de la loi et d'une décision d'imposition.
+
+Les paiements volontaires ne doivent pas être présentés comme une preuve que la fondation est effectivement soumise à l'impôt dans les mêmes conditions qu'une entreprise commerciale. La nature, l'assiette, le calcul et la régularité de ces versements restent à examiner à partir de documents financiers et fiscaux accessibles.
+
+La charte fournit aussi un élément important pour l'analyse du pouvoir : la fondation dit vouloir aligner les projets qu'elle finance sur les objectifs de politique publique. Cet alignement peut être une forme de complémentarité utile, mais il pose une question de responsabilité : qui fixe les priorités, et comment s'assurer que le financeur privé ne transforme pas indirectement l'agenda public ?
+
+## 4. Le chiffre de 700 millions CHF distribués en 2025 : à attribuer à la RTS
+
+L'enquête de Marie Maurisse et François Pilet publiée par la RTS et reprise par Swissinfo le 26 novembre 2026 rapporte que la Fondation Hans Wilsdorf aurait distribué 700 millions CHF en 2025, dont 350 millions à Genève et 350 millions à des organisations internationales. Elle rapporte également que ces 350 millions genevois représenteraient 3 % du budget de l'Etat de Genève.
+
+Source : [Swissinfo / RTS — Des dons par centaines de millions : que cache la philanthropie suisse ?](https://www.swissinfo.ch/fre/le-meilleur-du-contenu-ssr/des-dons-par-centaines-de-millions-que-cache-la-philanthropie-suisse/92414699), `SOURCE-SWISSINFO-RTS-PHILANTHROPY-SWITZERLAND-2026`.
+
+Ces chiffres sont importants mais doivent être attribués à l'enquête journalistique tant que les comptes détaillés de la fondation ne permettent pas de les recalculer. Il faut notamment vérifier :
+- la définition de « distribué » : promesses, engagements, dons signés ou versements effectifs ;
+- la période comptable et le traitement des engagements pluriannuels ;
+- le périmètre de « Genève » et celui des « organisations internationales » ;
+- le traitement des dons exceptionnels, notamment au CICR ;
+- le dénominateur utilisé pour comparer les 350 millions au budget cantonal.
+
+La comparaison de 350 millions CHF à 3 % du budget de l'Etat est un ordre de grandeur journalistique, pas une mesure de la part de la fondation dans le financement des politiques publiques. Un don privé et un budget public n'ont ni la même fonction, ni la même structure, ni nécessairement la même année de rattachement.
+
+L'enquête rapporte aussi que le conseil de la fondation principale compte sept membres choisis par cooptation. La fondation reconnaît ainsi un mode de gouvernance interne non électif. Ce constat est pertinent pour la question de la redevabilité démocratique, mais ne constitue pas en lui-même une preuve de mauvaise gestion.
+
+## 5. Arrêt du Tribunal fédéral du 10 mai 2021 : le précédent existe, mais il ne concerne pas Wilsdorf
+
+L'enquête RTS fait le lien entre la décision de la Fondation Hans Wilsdorf de payer volontairement des impôts en 2019 et un arrêt du Tribunal fédéral de 2021 concernant les fondations détenant des entreprises. Le secrétaire général de la fondation affirme qu'il n'y a « aucun rapport » entre ces deux événements, tout en déclarant que la fondation ne pourrait pas être créée aujourd'hui au regard de la nouvelle jurisprudence.
+
+L'arrêt identifié est **2C_166/2020 du 10 mai 2021**. Il concerne une autre fondation, établie dans le canton de Vaud, active historiquement dans la restauration collective et propriétaire unique d'un groupe commercial. Il ne concerne pas la Fondation Hans Wilsdorf.
+
+Le Tribunal fédéral rappelle que, pour qu'une fondation détenant une participation importante dans une entreprise bénéficie de l'exonération fiscale, deux conditions cumulatives doivent être réunies :
+1. l'intérêt au maintien de l'entreprise doit rester subalterne par rapport au but d'utilité publique ;
+2. la fondation ne doit pas exercer d'activité dirigeante dans l'entreprise.
+
+Dans le cas jugé, la fondation avait 87,14 % de ses actifs investis dans l'entreprise et 94,14 % de ses revenus provenaient de celle-ci. Le Tribunal fédéral a estimé que la dépendance financière réciproque empêchait de considérer l'intérêt à la préservation de l'entreprise comme subalterne. Il a annulé l'exonération fiscale fédérale, cantonale et communale accordée par l'instance précédente.
+
+Source primaire : [Tribunal fédéral, arrêt 2C_166/2020](https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza%3A%2F%2Faza%3A%2F%2F10-05-2021-2C_166-2020&lang=fr&type=show_document&zoom=), `SOURCE-TRIBUNAL-FEDERAL-2C-166-2020-2021`.
+
+### Ce que l'arrêt permet de dire
+
+- Le droit suisse ne prohibe pas automatiquement la détention d'une participation importante par une fondation d'utilité publique.
+- La détention d'une entreprise est compatible avec l'exonération seulement sous conditions strictes.
+- L'analyse porte sur la réalité de la gouvernance, des flux financiers, de la dépendance économique et de la hiérarchie des buts.
+- L'intérêt à la préservation de l'entreprise ne doit pas devenir un objectif de fait supérieur ou équivalent à l'utilité publique.
+
+### Ce que l'arrêt ne permet pas de dire
+
+- Il ne permet pas de conclure que la Fondation Hans Wilsdorf a perdu ou devrait perdre son exonération.
+- Il ne démontre pas que la décision de verser volontairement des impôts en 2019 a été prise en réaction à cet arrêt.
+- Il ne permet pas de déterminer le traitement fiscal exact de la Fondation Hans Wilsdorf sans ses statuts complets, ses comptes, ses règles de gouvernance et les décisions de l'administration fiscale.
+
+La formulation rigoureuse est donc : **l'arrêt 2C_166/2020 constitue un précédent juridique pertinent pour les fondations actionnaires ; l'enquête RTS rapporte une proximité chronologique avec la décision de paiement volontaire de la Fondation Hans Wilsdorf, mais la causalité est contestée par son représentant et n'est pas établie.**
+
+## 6. Un cas de cofinancement culturel : 800 000 CHF pour 15 organisations
+
+Le canton de Genève indique que son dispositif de soutien aux organisations culturelles professionnelles pour 2025-2026 a attribué 800 000 CHF à 15 organisations, dont la moitié financée par une donation de la Fondation Hans Wilsdorf.
+
+La sélection a été réalisée après mise au concours et évaluation de dossiers répondant aux critères du programme. Le canton indique que le dispositif avait fait l'objet d'une évaluation positive et que le don privé a permis d'augmenter les montants.
+
+Source : [Canton de Genève — Soutien aux organisations culturelles 2025-2026](https://www.ge.ch/actualite/soutien-aux-organisations-culturelles-2025-2026-15-entites-beneficieront-12-03-2025), `SOURCE-GENEVA-CULTURE-FUNDING-2025-2026`.
+
+Ce cas constitue un exemple de complémentarité documentée, pas de substitution démontrée. Pour évaluer l'additionnalité, il faudrait comparer :
+- les crédits publics du dispositif en 2023-2024 et 2025-2026 ;
+- les montants publics par bénéficiaire avant et après le don ;
+- les budgets ordinaires des organisations ;
+- la situation contrefactuelle en l'absence de donation ;
+- les conditions éventuelles attachées au don.
+
+Le fait que le financement privé augmente les montants n'exclut pas que des arbitrages budgétaires publics puissent évoluer ailleurs. Il ne suffit pas non plus à conclure qu'il y a éviction de la dépense publique.
+
+## 7. Bilan probatoire
+
+| Proposition | Statut | Qualification |
+|---|---|---|
+| La Fondation Hans Wilsdorf possède Rolex et finance ses activités à partir des dividendes. | Établi par déclaration institutionnelle | Source primaire de la fondation ; comptes détaillés à compléter. |
+| Elle a cofondé avec le canton la FAGI et y a engagé 25 millions CHF. | Établi | Rapport d'activité et documents parlementaires. |
+| La FAGI associe ressources publiques et privées dans une structure de droit privé. | Établi | Statuts, loi de financement et rapport annuel. |
+| La FAGI a engagé 25,6 millions CHF dans 15 projets au 28 mai 2026. | Établi comme donnée de suivi parlementaire | Engagements, pas nécessairement décaissements. |
+| La gouvernance de la FAGI comporte des procédures de récusation et une politique de conflits d'intérêts. | Établi comme règle déclarée | L'effectivité reste à auditer. |
+| Les décisions de financement de la FAGI sont motivées publiquement et contestables. | Contredit par les règles publiées | Décisions finales communiquées sans motivation et non susceptibles de recours. |
+| La Fondation Hans Wilsdorf a distribué 700 millions CHF en 2025. | Rapporté par la RTS | À corroborer par des comptes détaillés et la définition des flux. |
+| La fondation verse volontairement des impôts tout en restant exonérée. | Déclaré dans sa charte | Nature et calcul des versements à documenter. |
+| L'arrêt 2C_166/2020 concerne la Fondation Hans Wilsdorf. | Faux | Il concerne une autre fondation vaudoise. |
+| L'arrêt 2C_166/2020 établit un test juridique pertinent pour les fondations actionnaires. | Établi | Intérêt à la préservation de l'entreprise subalterne et absence d'activité dirigeante. |
+| Les dons de Wilsdorf se substituent aux dépenses publiques genevoises. | Non établi | Les cas de cofinancement documentés ne suffisent pas à établir une substitution globale. |
+
+## 8. Conclusion analytique
+
+Le cas genevois ne se réduit ni à une démonstration de capture de l'action publique, ni à un exemple incontestable de complémentarité philanthropique.
+
+Il montre une fondation privée de grande ampleur, propriétaire d'un groupe commercial, dont les ressources permettent de financer des interventions d'intérêt général à l'échelle du territoire. Il montre aussi une institution publique qui choisit de co-construire avec cette fondation un véhicule de droit privé, doté de ressources publiques et privées, pour intervenir dans la politique de coopération internationale.
+
+La FAGI fournit un terrain d'observation particulièrement utile : objectifs définis par statuts, sélection de projets, consultation fédérale, gouvernance mixte, contrôle restreint, conflits d'intérêts, décisions non motivées, indicateurs et engagements pluriannuels. Ces éléments permettent de poser des questions institutionnelles précises sans présumer de la réponse.
+
+La question centrale n'est donc pas simplement « la philanthropie remplace-t-elle l'Etat ? », mais :
+
+**Dans quelles conditions une autorité démocratique peut-elle déléguer ou partager avec une fondation privée la sélection et le financement de priorités collectives, sans perdre la maîtrise des objectifs, la transparence des arbitrages et la possibilité de rendre des comptes ?**
+
+## 9. Suites documentaires
+
+1. Obtenir les comptes détaillés et le rapport d'activité 2025 de la Fondation Hans Wilsdorf, en vérifiant les montants de 700 millions rapportés par la RTS.
+2. Examiner les conventions de financement Etat–FAGI et Ville–FAGI, les statuts complets et les rapports d'évaluation des projets.
+3. Suivre la réalisation des trois projets 2025 et les décisions supplémentaires de 2026 : décaissements, indicateurs, résultats, audits externes.
+4. Comparer les budgets publics des secteurs concernés avant et après l'arrivée des financements privés.
+5. Clarifier juridiquement et comptablement la notion de « paiement volontaire d'impôts » par une fondation exonérée.
+6. Rechercher la décision fiscale individuelle et les statuts complets de la Fondation Hans Wilsdorf, si accessibles.
+7. Étudier les effets de cooptation du conseil de la fondation principale, sans inférer de la seule composition un conflit d'intérêts ou une irrégularité.
+
+## 10. Décision éditoriale pour Society Lab
+
+Cette note peut soutenir une future synthèse transversale sur la philanthropie, les fondations actionnaires et la gouvernance publique-privée. Elle ne doit pas devenir une conclusion générale sur la philanthropie.
+
+Aucune claim canonique n'est créée à ce stade. Les assertions sont conservées sous forme de propositions qualifiées, avec leur source, leur périmètre et leur statut probatoire.
+
+## 11. Actualisation au second semestre 2026 : accélération des engagements et question du refinancement
+
+Les documents publiés après le premier rapport d'activité précisent le développement de la FAGI.
+
+### Engagements au cours de la première année
+
+La réponse du Conseil d'Etat à la question écrite Q 4154-A, déposée le 28 octobre 2026, reprend dans le texte de la question une information attribuée à une interview de la présidente de la FAGI dans la *Tribune de Genève* du 30 juillet 2026 : environ 40 millions CHF sur les 52 millions mis à disposition auraient alors été engagés ; environ 50 projets auraient été traités, dont 23 acceptés et 31 refusés selon l'interview citée.
+
+Cette donnée doit être correctement attribuée : le chiffre de 40 millions et le décompte 23/31 figurent dans la question parlementaire, avec renvoi à la presse, et ne sont pas explicitement recalculés dans la réponse du Conseil d'Etat. Ils constituent donc un point de suivi journalistique repris par un document parlementaire, et non une certification comptable indépendante.
+
+Source : [Q 4154-A, Grand Conseil de Genève](https://ge.ch/grandconseil/data/texte/Q04154A.pdf), `SOURCE-GENEVA-Q4154A-FAGI-MULTILATERALISM-2026`.
+
+### Position du Conseil d'Etat sur le financement futur
+
+Le Conseil d'Etat répond qu'il ne peut pas, à ce stade, proposer de nouveaux moyens pour la FAGI en raison du plan d'économies en cours. Il se dit néanmoins disposé à réexaminer la question à l'occasion du budget 2028 et souhaite rester pleinement impliqué dans la fondation, notamment en continuant à contribuer à ses frais de fonctionnement.
+
+C'est une donnée importante pour l'analyse de la dépendance : le dispositif est temporaire (cinq ans), mais le gouvernement cantonal envisage déjà le maintien d'un soutien aux frais de fonctionnement et laisse ouverte une nouvelle dotation à partir de 2028. Cela ne démontre pas une dépendance durable des bénéficiaires, mais justifie de suivre la distinction entre :
+- pérennité de la structure FAGI ;
+- continuité des financements de projets ;
+- financement de ses frais de fonctionnement ;
+- autonomie financière des organisations bénéficiaires après la fin des subventions.
+
+### Critères anti-dépendance : règle explicite, résultat à mesurer
+
+Le site de la FAGI indique que les plans de financement des projets doivent prévoir des mécanismes pour éviter une dépendance financière durable à la fondation, que le soutien ne doit pas provoquer le désengagement d'autres donateurs et que les activités courantes ne sont pas financées. Il indique également que les projets sont soumis à une consultation préalable de la Confédération, qu'une commission consultative donne un préavis, que les conflits d'intérêts doivent conduire à une récusation et que des rapports narratifs et financiers avec indicateurs sont attendus.
+
+Source : [FAGI — critères, procédure, gouvernance et projets soutenus](https://fagi.org/fr/), `SOURCE-FAGI-WEBSITE-PROJECTS-GOVERNANCE-2026`.
+
+Ces règles sont des garde-fous pertinents. Leur effectivité ne pourra être évaluée qu'à partir des contrats de donation, des rapports d'exécution, des indicateurs de sortie et du devenir des organisations après la fin des financements. L'existence d'une clause anti-dépendance ne prouve pas qu'une dépendance n'apparaîtra pas.
+
+### Actualisation de la grille de suivi
+
+Pour chaque projet, Society Lab devrait enregistrer au minimum :
+
+| Dimension | Indicateur à suivre |
+|---|---|
+| Sélection | date de décision, montant demandé, montant accordé, motif ou critère public |
+| Exécution financière | engagement contractuel, versements effectifs, solde non utilisé |
+| Additionnalité | autres financements avant/après, cofinancements, maintien des contributions publiques |
+| Résultats | livrables, bénéficiaires, indicateurs préétablis, résultats vérifiés |
+| Gouvernance | préavis, consultations, déclarations d'intérêts, récusations |
+| Pérennité | financement récurrent après la subvention, coûts de fonctionnement transférés, fermeture ou consolidation |
+| Redevabilité | rapport public, audit, évaluation externe, possibilité de contestation |
+
+## 12. Actualisation de la conclusion
+
+Le cas FAGI permet désormais de dépasser l'opposition abstraite entre « remplacement de l'Etat » et « complémentarité philanthropique ». Il s'agit d'un dispositif précis dans lequel :
+- l'Etat et une fondation privée cofinancent une structure de droit privé ;
+- les décisions sont prises par un conseil où siègent des représentants des fondateurs et des personnalités institutionnelles ;
+- la Confédération est consultée sur les projets ;
+- le financement initial est substantiel et temporaire ;
+- les règles interdisent en principe le soutien aux activités courantes et visent à prévenir la dépendance ;
+- le gouvernement cantonal souhaite néanmoins rester impliqué dans les frais de fonctionnement et envisage un réexamen du financement en 2028.
+
+La question de recherche la plus féconde devient celle de la **gouvernance de la transition entre financement exceptionnel et financement durable** : qui décide qu'un projet a atteint son objectif, qui assume ses coûts récurrents, et quelles prestations disparaissent si les financements privés ou exceptionnels s'arrêtent ?
+
+Cette question peut être instruite empiriquement, projet par projet, sans généraliser à partir du seul cas genevois.
