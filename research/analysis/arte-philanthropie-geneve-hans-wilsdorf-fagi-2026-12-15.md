@@ -667,3 +667,48 @@ Il ne faut pas en déduire qu'il y a doublon : les outils régionaux existants e
 - comment les deux financements FAGI liés à la WMO (4,8 M CHF et 380 606 CHF) se répartissent en livrables, coûts et gouvernance, sans double comptage.
 
 **Hypothèse de travail à tester :** les deux projets pourraient former une chaîne complémentaire entre, d'une part, le suivi des investissements dans les services Hydromet (SUREAL–WMO) et, d'autre part, l'analyse de données climatiques et de risques (GRID-Geneva). Les sources publiques disponibles ne démontrent pas encore l'intégration technique ou opérationnelle de ces deux dispositifs. Cette relation doit rester une piste d'enquête, pas une relation factuelle établie.
+
+
+#### 14.7.1. Un autre dispositif WMO existe déjà à l'échelle institutionnelle : Projects Dashboard 2.0
+
+La comparaison ne doit pas se limiter aux deux tableaux régionaux. La WMO présente également un **Projects Dashboard 2.0** depuis sa page institutionnelle consacrée à l'ensemble de ses projets. Cette page précise que la WMO gère et supervise des projets financés par des contributions extrabudgétaires de plusieurs bailleurs, mis en œuvre avec ses Membres aux niveaux national et régional. Le tableau de bord est accessible depuis cette page, mais son contenu interactif n'est pas suffisamment exposé par la version textuelle consultable pour établir son périmètre exact, ses champs, sa couverture ou son degré de recouvrement avec le futur outil SUREAL. (SOURCE-WMO-PROJECTS-PORTFOLIO-DASHBOARD-2026.)
+
+La WMO répertorie par ailleurs ce Projects Dashboard 2.0 dans son catalogue général de tableaux de bord, aux côtés d'outils climatiques et sectoriels. Le catalogue est affiché comme mis à jour le 20 mai 2025. Cette existence constitue un antécédent institutionnel supplémentaire, mais ne prouve pas que le tableau de bord général recense les investissements Hydromet de tous les bailleurs et opérateurs : la page de portefeuille décrit surtout les projets que la WMO gère ou supervise. (SOURCE-WMO-DASHBOARDS-CATALOG-2025 ; SOURCE-WMO-PROJECTS-PORTFOLIO-DASHBOARD-2026.)
+
+La distinction de périmètre à tester devient donc la suivante :
+
+- **Projects Dashboard 2.0 :** portefeuille des projets gérés ou supervisés par la WMO, financés par des contributions extrabudgétaires ; périmètre institutionnel WMO.
+- **Partner Coordination Mechanism (PCM) :** mécanisme régional de coordination des bailleurs, partenaires de mise en œuvre et parties prenantes ; tableaux de bord régionaux Afrique et Pacifique.
+- **Projet SUREAL–WMO :** système annoncé comme mondial, visant la collecte automatisée d'informations sur les projets Hydromet, sans que la page FAGI précise si son univers est limité aux projets WMO ou couvre également les projets conduits par des gouvernements, banques de développement, fonds climatiques, ONG et autres opérateurs.
+
+Cette différence est décisive. Si le nouveau système agrège des projets extérieurs au portefeuille WMO et rend comparables les financements multi-bailleurs, il peut apporter une valeur nouvelle malgré les outils antérieurs. S'il ne fait que republier les projets déjà présents dans les systèmes WMO, l'additionnalité serait beaucoup plus faible. Les sources disponibles ne permettent pas encore de trancher.
+
+#### 14.7.2. Les fonctions de maintenance et d'interopérabilité étaient déjà identifiées par la WMO
+
+Une offre d'emploi WMO pour un poste d'Associate Partner Coordination Officer décrit explicitement les tâches associées au PCM : extension du mécanisme à d'autres régions, alignement des tableaux de bord avec d'autres cadres et outils (notamment le tableau de bord Early Warnings for All et le suivi financier des projets d'alerte précoce), maintenance des bases de données Hydromet et coordination avec les bailleurs et partenaires pour maintenir des informations exactes et à jour. L'annonce mentionne aussi une expérience en gestion de données et visualisation, avec Power BI comme compétence souhaitée. (SOURCE-WMO-ASSOCIATE-PARTNER-COORDINATION-OFFICER-2024.)
+
+Cette source est utile parce qu'elle rend visibles les coûts organisationnels souvent invisibles derrière le mot « automatisation » : collecte, normalisation, vérification, relance des partenaires, correction des données, alignement avec d'autres systèmes et maintenance. Elle suggère que le problème n'est pas seulement technique. L'automatisation de l'ingestion ne supprime pas le besoin de gouvernance des données ni celui d'un responsable institutionnel pour valider les informations.
+
+**Réserve sur la datation :** la page de recrutement affiche des métadonnées de mise en ligne incohérentes avec son contenu (l'en-tête de page mentionne le 29 septembre 2026, tandis que l'avis porte le numéro 2326, indique une date d'émission au 10 septembre 2024 et une échéance au 10 octobre 2024, déjà passée). La note utilise donc le document comme description des fonctions du poste et du modèle opérationnel du PCM, non comme preuve d'un recrutement récent ou d'un état actuel des effectifs.
+
+#### 14.7.3. Ce que l'automatisation doit réellement démontrer
+
+Le terme « automatiser la collecte » reste insuffisamment spécifié dans les informations publiques du projet. Il ne permet pas de savoir si le système utilisera des API, des imports structurés, l'extraction de documents, du web scraping, des formulaires alimentés par les partenaires ou une combinaison de ces méthodes. Il ne faut donc pas présumer que le projet repose sur une collecte autonome sans intervention humaine.
+
+Pour vérifier la valeur ajoutée, les livrables et indicateurs devraient rendre publics :
+
+1. **Périmètre du registre :** définition opérationnelle d'un projet Hydromet, inclusion des projets nationaux, régionaux et mondiaux, et couverture des projets financés par des bailleurs qui ne sont pas exécutés par la WMO.
+2. **Provenance :** source primaire de chaque enregistrement, date de collecte, date de dernière vérification, identité institutionnelle du fournisseur et lien vers le document justificatif.
+3. **Automatisation :** part des champs alimentés automatiquement, méthode par source, taux d'échec, taux de correction humaine et coût de maintenance.
+4. **Qualité et déduplication :** identifiants persistants, règles de rapprochement entre projets cofinancés, traitement des extensions et phases successives, gestion des montants dans plusieurs devises et prévention du double comptage.
+5. **Interopérabilité :** correspondance avec les bases PCM Afrique/Pacifique, Projects Dashboard 2.0, le suivi financier des systèmes d'alerte précoce et les autres référentiels WMO ; API et formats d'export documentés.
+6. **Adoption :** utilisateurs institutionnels, fréquence de consultation, mises à jour effectivement soumises par les partenaires et cas documentés où le registre a permis de coordonner ou de réorienter un financement.
+7. **Pérennité :** propriétaire de la base, responsable des validations, budget récurrent, documentation, licences, maintenance logicielle et continuité après les douze mois du financement FAGI.
+
+Un tableau de bord public n'est pas, à lui seul, une preuve de transparence substantielle. Il faut que les données soient suffisamment complètes, comparables, datées et auditables pour que les utilisateurs puissent identifier les lacunes, les doublons et les chevauchements financiers. L'indicateur de réussite ne devrait donc pas être le nombre de fiches ou de connexions, mais la proportion du portefeuille pertinent effectivement couvert et vérifié, ainsi que les décisions de coordination documentées qui en résultent.
+
+#### 14.7.4. Conclusion actualisée
+
+Trois niveaux d'antériorité sont désormais établis : les tableaux PCM régionaux Afrique et Pacifique, le portefeuille général WMO et son Projects Dashboard 2.0, et les fonctions de gestion/maintenance des données PCM déjà décrites dans une offre de poste WMO. Cela ne démontre toujours pas un doublon avec SUREAL–WMO. Le projet FAGI peut combler une lacune réelle s'il construit un registre mondial transversal, couvrant les investissements Hydromet au-delà des projets administrés par la WMO, avec des données normalisées, vérifiables et interopérables.
+
+**Question décisive à adresser à la WMO et à SUREAL :** le livrable financé par les 380 606 CHF est-il une extension automatisée du PCM et de Projects Dashboard 2.0, ou un registre mondial distinct agrégeant les projets de l'ensemble des bailleurs et opérateurs ? Pour y répondre, il faut obtenir la spécification fonctionnelle, le schéma de données, la liste des sources connectées, un exemple d'export et la répartition des responsabilités de validation et de maintenance. En l'absence de ces éléments, l'additionnalité technique et financière du projet demeure non démontrée.
