@@ -1,0 +1,295 @@
+schema_version: 1
+project: society-lab
+authority:
+  registries: project-local
+  execution: existing-project-workflows
+  note: >-
+    This manifest describes existing commands. It does not execute them,
+    grant permissions, or replace project validation workflows.
+commands:
+  - id: ingestion-candidate-preflight
+    script: scripts/audit/check_ingestion_candidates.py
+    command: [python, scripts/audit/check_ingestion_candidates.py]
+    working_directory: .
+    purpose: Detect exact metadata collisions between candidate sources and the canonical source registry.
+    prerequisites:
+      python: ">=3.12"
+      packages: [PyYAML, jsonschema]
+      git: not_required
+    inputs:
+      - path: sources/registry.yml
+        mode: required_read
+      - path: sources/batches/*.yml and sources/batches/*.yaml
+        mode: required_read
+      - path: schemas/ingestion-batch.schema.json
+        mode: conditional_read
+        condition: "--batch"
+      - path: "<--batch path>"
+        mode: optional_read
+        condition: "--batch"
+      - path: "<--artifact PATH>"
+        mode: optional_read
+        condition: "--artifact; repeatable and requires --batch"
+    options:
+      - "--batch PATH"
+      - "--artifact CANDIDATE_ID PATH (repeatable; requires --batch)"
+    outputs:
+      stdout: JSON report
+      stderr: argparse diagnostics
+      files: []
+      environment: []
+    side_effects:
+      canonical_data_mutation: none
+      filesystem_writes: none
+      network_access: none
+    exit_codes:
+      "0": report emitted
+      "2": invalid arguments, unreadable inputs, invalid YAML/schema/data
+    failure_reporting:
+      diagnostics_preserved: true
+      partial_report_on_failure: false
+
+  - id: graph-reconciliation
+    script: scripts/audit/report_graph_reconciliation.py
+    command: [python, scripts/audit/report_graph_reconciliation.py]
+    working_directory: .
+    purpose: Compare typed references in dossier/study registries with corresponding graph edges.
+    prerequisites:
+      python: ">=3.12"
+      packages: [PyYAML]
+      git: required
+      git_history: required_for_selected_revision
+    inputs:
+      - path: dossiers/registry.yml
+        mode: revision_read
+      - path: research/studies/registry.yml
+        mode: revision_read
+      - path: knowledge/graph.yml
+        mode: revision_read
+      - path: governance/graph-reconciliation-exceptions.yml
+        mode: optional_revision_read
+        condition: "when the file exists at the selected revision"
+    options:
+      - "--revision REF (default HEAD)"
+      - "--base REF (optional comparison baseline)"
+      - "--format markdown|json (default markdown)"
+      - "--json-output PATH (optional additional file output)"
+    outputs:
+      stdout: Markdown by default; JSON with --format json
+      stderr: argparse diagnostics
+      files:
+        - path: "<--json-output path>"
+          condition: "--json-output"
+          mode: optional_write
+          format: JSON
+      environment: []
+    side_effects:
+      canonical_data_mutation: none
+      filesystem_writes: caller_selected_report_only
+      network_access: none
+    exit_codes:
+      "0": report emitted
+      "2": invalid arguments, Git revision, registry, graph, or exception data
+    failure_reporting:
+      diagnostics_preserved: true
+      partial_report_on_failure: false
+
+  - id: registry-validation
+    script: scripts/validate/validate_registry.py
+    command: [python, scripts/validate/validate_registry.py]
+    working_directory: .
+    purpose: Validate project registries, schemas, identifiers, controlled vocabularies, references, lifecycle events, and graph edges.
+    prerequisites:
+      python: ">=3.12"
+      packages: [PyYAML, jsonschema]
+      git: not_required
+    inputs:
+      - path: knowledge/TAXONOMY.yml
+        mode: required_read
+      - path: knowledge/TAGS.yml
+        mode: required_read
+      - path: knowledge/RELATION_TYPES.yml
+        mode: required_read
+      - path: knowledge/TERRITORIES.yml
+        mode: required_read
+      - path: knowledge/graph.yml
+        mode: required_read
+      - path: syntheses/registry.yml
+        mode: required_read
+      - path: sources/lifecycle.yml
+        mode: required_read
+      - path: sources/registry.yml
+        mode: required_read
+      - path: research/studies/registry.yml
+        mode: required_read
+      - path: research/datasets/registry.yml
+        mode: required_read
+      - path: claims/registry.yml
+        mode: required_read
+      - path: hypotheses/registry.yml
+        mode: required_read
+      - path: forecasts/registry.yml
+        mode: required_read
+      - path: dossiers/registry.yml
+        mode: required_read
+      - path: knowledge/concepts/registry.yml
+        mode: required_read
+      - path: knowledge/mechanisms/registry.yml
+        mode: required_read
+      - path: schemas/source.schema.json
+        mode: required_read
+      - path: schemas/study.schema.json
+        mode: required_read
+      - path: schemas/dataset.schema.json
+        mode: required_read
+      - path: schemas/claim.schema.json
+        mode: required_read
+      - path: schemas/hypothesis.schema.json
+        mode: required_read
+      - path: schemas/forecast.schema.json
+        mode: required_read
+      - path: schemas/dossier.schema.json
+        mode: required_read
+      - path: schemas/concept.schema.json
+        mode: required_read
+      - path: schemas/mechanism.schema.json
+        mode: required_read
+      - path: schemas/territory.schema.json
+        mode: required_read
+      - path: schemas/source-lifecycle.schema.json
+        mode: required_read
+      - path: schemas/ingestion-batch.schema.json
+        mode: required_read
+    options: []
+    outputs:
+      stdout: success summary
+      stderr: validation diagnostics on failure
+      files: []
+      environment: []
+    side_effects:
+      canonical_data_mutation: none
+      filesystem_writes: none
+      network_access: none
+    exit_codes:
+      "0": all checked invariants pass
+      "1": one or more validation errors
+    failure_reporting:
+      diagnostics_preserved: true
+      partial_report_on_failure: false
+
+  - id: synthesis-freshness
+    script: scripts/validate/check_synthesis_freshness.py
+    command: [python, scripts/validate/check_synthesis_freshness.py]
+    working_directory: .
+    purpose: Report dossier changes committed after the declared synthesis review date.
+    prerequisites:
+      python: ">=3.12"
+      packages: [PyYAML]
+      git: required
+      git_history: required
+    inputs:
+      - path: syntheses/registry.yml
+        mode: required_read
+      - path: synthesis Markdown files and related dossier files
+        mode: required_read
+      - path: git history for related dossier paths
+        mode: required_read
+    options: []
+    outputs:
+      stdout: Markdown advisory report
+      stderr: metadata diagnostics or uncaught Python traceback
+      files: []
+      environment:
+        - name: GITHUB_STEP_SUMMARY
+          mode: optional_append
+          content: same Markdown report
+    side_effects:
+      canonical_data_mutation: none
+      filesystem_writes: optional_ci_summary_only
+      network_access: none
+    exit_codes:
+      "0": report emitted; freshness alerts are advisory
+      "1": uncaught registry read/YAML errors, synthesis file I/O errors, Git subprocess failures, or GITHUB_STEP_SUMMARY write failures (Python traceback on stderr)
+      "2": invalid synthesis metadata/front matter or missing related files caught by main
+    failure_reporting:
+      diagnostics_preserved: true
+      partial_report_on_failure: false
+
+  - id: synthesis-validation
+    script: scripts/validate/validate_syntheses.py
+    command: [python, scripts/validate/validate_syntheses.py]
+    working_directory: .
+    purpose: Validate dossier-to-synthesis registry mappings, front matter, statuses, confidence, and required sections.
+    prerequisites:
+      python: ">=3.12"
+      packages: [PyYAML]
+      git: not_required
+    inputs:
+      - path: dossiers/registry.yml
+        mode: required_read
+      - path: syntheses/registry.yml
+        mode: required_read
+      - path: dossier and synthesis Markdown files
+        mode: required_read
+    options: []
+    outputs:
+      stdout: validation summary and non-blocking unmapped-file warnings
+      stderr: validation diagnostics
+      files: []
+      environment: []
+    side_effects:
+      canonical_data_mutation: none
+      filesystem_writes: none
+      network_access: none
+    exit_codes:
+      "0": required synthesis mappings and metadata pass; unmapped files may be warned
+      "1": validation errors
+    failure_reporting:
+      diagnostics_preserved: true
+      partial_report_on_failure: false
+
+  - id: source-impact-trace
+    script: scripts/analysis/trace_knowledge_impact.py
+    command: [python, scripts/analysis/trace_knowledge_impact.py]
+    working_directory: .
+    purpose: Trace explicitly typed dependencies from a source or source lifecycle/change event; graph edges remain contextual.
+    prerequisites:
+      python: ">=3.12"
+      packages: [PyYAML]
+      git: conditional
+      git_history: conditional_for_base_or_event_mode
+    inputs:
+      - path: source, study, dataset, claim, hypothesis, mechanism, forecast, dossier, and concept registries; synthesis registry; and knowledge/graph.yml
+        mode: required_read
+      - path: sources/lifecycle.yml
+        mode: conditional_read
+        condition: "--event-id"
+      - path: Git revisions
+        mode: conditional_read
+        condition: "--base or --event-id with --revision"
+    options:
+      - "--source-id SOURCE_ID (working-tree mode)"
+      - "--base REF (source-change mode)"
+      - "--event-id EVENT_ID (lifecycle-event mode)"
+      - "--revision REF (required with --base or --event-id)"
+      - "--format markdown|json (default markdown)"
+      - "--json-output PATH (optional additional file output)"
+    outputs:
+      stdout: Markdown by default; JSON with --format json
+      stderr: argparse diagnostics
+      files:
+        - path: "<--json-output path>"
+          condition: "--json-output"
+          mode: optional_write
+          format: JSON
+      environment: []
+    side_effects:
+      canonical_data_mutation: none
+      filesystem_writes: caller_selected_report_only
+      network_access: none
+    exit_codes:
+      "0": impact report emitted
+      "2": invalid mode, revision, lifecycle event, or input data
+    failure_reporting:
+      diagnostics_preserved: true
+      partial_report_on_failure: false
