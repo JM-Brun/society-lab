@@ -100,7 +100,7 @@ Chaque sujet de recherche doit disposer d'une synthèse autonome, datée et rév
 
 ## État du projet
 
-Les structures de métadonnées, taxonomie transversale, types de relations et registres sont initialisés. Les dossiers Parcoursup, SMIC, TIG, Un Commun Accord, The Shift Project et LFI/Mélenchon disposent de bases documentaires et de synthèses à des degrés de maturité différents ; leurs résultats et limites restent à consolider selon la feuille de route éditoriale. Le domaine énergie comprend un dossier de cadrage comparatif et un premier volet quantitatif ; l'harmonisation des données, des coûts et des effets distributifs reste en cours.
+Les structures de métadonnées, taxonomie transversale, types de relations et registres sont initialisés. Les dossiers Parcoursup, SMIC, TIG, The Shift Project et LFI/Mélenchon disposent de bases documentaires à des degrés de maturité différents. Un Commun Accord reste explicitement au stade du suivi et du brouillon tant que l'initiative est en cours ; aucun bilan final n'est revendiqué. Les résultats et limites des autres dossiers restent à consolider selon la feuille de route éditoriale. Le domaine énergie comprend un dossier de cadrage comparatif et un premier volet quantitatif ; l'harmonisation des données, des coûts et des effets distributifs reste en cours.
 
 ## Langue et statut
 
