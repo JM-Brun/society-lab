@@ -351,3 +351,72 @@ Il faut distinguer au moins quatre scénarios :
 L'existence d'un financement initial ne permet pas de présumer lequel de ces scénarios se réalisera. Les contrats et rapports de suivi devraient permettre de vérifier si cette transition est prévue dès la conception des projets.
 
 **Conclusion provisoire actualisée :** la liste des projets renforce l'intérêt de traiter la FAGI comme un cas de gouvernance des transformations institutionnelles financées par un véhicule public-privé. L'enjeu n'est pas seulement de savoir qui donne l'argent, mais qui définit les priorités, qui contrôle l'exécution, qui bénéficie effectivement des capacités créées et qui en assume les coûts après la période de financement.
+
+
+## 10. Audit externe du pilotage de la Genève internationale : apport et limites pour l'évaluation de la FAGI
+
+Le 10 décembre 2026, la Cour des comptes de Genève a publié son rapport n° 211, *Audit de performance relatif au pilotage des conditions-cadres de la Genève internationale*. L'audit a été mené en coordination avec le Contrôle fédéral des finances. Il constitue une source indépendante importante pour replacer la FAGI dans l'architecture institutionnelle genevoise, mais son périmètre doit être respecté.
+
+### 10.1. Ce que l'audit examine réellement
+
+L'audit porte sur la gouvernance et le pilotage des conditions-cadres par les autorités fédérales, cantonales et municipales, ainsi que sur leur coordination avec les entités de soutien (CAGI, FIPOI, FAGI). Il comprend des entretiens avec la présidence et le secrétariat général de la FAGI.
+
+En revanche, la Cour exclut explicitement la vérification de la mise en œuvre opérationnelle des mesures par les entités de soutien et les acteurs de terrain. Le rapport n'est donc **ni un audit des contrats et décaissements de la FAGI, ni une évaluation indépendante de ses projets individuels, ni une mesure de leurs impacts**. Il ne faut pas le présenter comme une validation des résultats de la fondation.
+
+### 10.2. Constat institutionnel : coordination efficace, pilotage stratégique incomplet
+
+La Cour relève une bonne répartition des rôles et une collaboration efficace entre les trois niveaux d'autorités, ainsi qu'avec les entités de soutien. Les stratégies sont globalement alignées.
+
+Elle relève néanmoins plusieurs limites :
+- la déclaration commune des autorités hôtes date de 2019 et n'a pas été actualisée ;
+- le plan d'action associé ne fait pas l'objet d'un suivi et d'une mise à jour systématiques ;
+- les autorités ne disposent pas encore d'un tableau de bord commun permettant de suivre les conditions-cadres et l'atteinte des objectifs ;
+- les indicateurs suivis portent principalement sur les moyens engagés, les activités réalisées et l'évolution générale de l'écosystème, plutôt que sur les résultats stratégiques.
+
+La Cour formule cinq recommandations, toutes acceptées, avec des échéances allant de mars à décembre 2027. Elles portent notamment sur l'actualisation de la déclaration et du plan d'action, l'introduction d'un tableau de bord stratégique commun, le développement d'indicateurs de performance et la clarification des attentes à l'égard de la FIPOI. Il ne s'agit pas de recommandations directement adressées à la FAGI pour auditer ses bénéficiaires ou ses projets.
+
+### 10.3. Ce que la Cour documente sur les indicateurs de la FAGI
+
+Le rapport distingue explicitement les dispositifs de suivi des différents acteurs. Pour la FAGI, il mentionne des indicateurs quantitatifs et qualitatifs suivis projet par projet ; l'exemple donné est celui d'un programme de bourses, avec le nombre de participants, leur profil et les thèmes de travail. La Cour classe ces indicateurs parmi les indicateurs de réalisation des projets.
+
+Cette précision affine le diagnostic initial : il serait incorrect d'affirmer que la FAGI ne dispose d'aucun indicateur. En revanche, les indicateurs de réalisation ne démontrent pas à eux seuls les effets durables des projets, leur additionnalité ou leur contribution aux objectifs globaux de la Genève internationale. La Cour estime plus largement que les indicateurs existants de l'écosystème sont principalement descriptifs et ne permettent pas encore de relier de façon robuste les ressources et activités aux résultats stratégiques.
+
+Il faut donc distinguer trois niveaux d'évaluation :
+
+1. **Réalisation du projet** : livrables, personnes formées, participants, outils produits, partenariats mis en place.
+2. **Résultats pour les bénéficiaires** : amélioration d'une capacité, baisse d'un coût, accès accru à un service, meilleure participation ou continuité d'une fonction.
+3. **Effets systémiques** : coopération durable entre institutions, meilleure résilience financière, maintien ou développement de fonctions à Genève, amélioration de la capacité du système multilatéral à agir.
+
+Un indicateur du premier niveau ne doit pas être présenté comme une preuve du troisième.
+
+### 10.4. Une articulation à construire entre reporting de la fondation et pilotage public
+
+La FAGI demande aux bénéficiaires des rapports narratifs et financiers, annuels pour les projets pluriannuels, assortis de mesures d'impact basées sur des indicateurs prédéfinis. L'audit de la Cour porte sur un autre niveau : le pilotage des conditions-cadres par les autorités. Ces deux dispositifs pourraient être articulés, mais le rapport ne démontre pas qu'ils le sont déjà.
+
+Une chaîne d'évaluation cohérente pourrait relier :
+
+- les indicateurs contractuels propres à chaque projet ;
+- les résultats consolidés par domaine (IA, mutualisation, paix, santé, droits humains, etc.) ;
+- les objectifs stratégiques communs de la Genève internationale ;
+- les indicateurs de résilience et de pérennité après la fin des financements ;
+- les données de contexte permettant de distinguer les effets des projets de ceux des coupes budgétaires, des décisions des États membres et des évolutions géopolitiques.
+
+Cette articulation exige des définitions, dénominateurs, valeurs de référence, cibles, calendriers, sources de données et responsabilités de collecte explicites. Elle exige aussi de ne pas attribuer automatiquement à la FAGI toute évolution positive ou négative de la Genève internationale.
+
+### 10.5. Conséquence pour la question de redevabilité
+
+L'audit renforce la pertinence de la question de recherche, mais ne permet pas de conclure à un déficit spécifique de contrôle de la FAGI. Il met plutôt en évidence un problème plus large de mesure des résultats de la politique de soutien à la Genève internationale.
+
+La question empirique devient double :
+
+- **Au niveau de la fondation :** les rapports contractuels et évaluations de projets mesurent-ils autre chose que les livrables, et sont-ils rendus publics sous une forme agrégée ou anonymisée ?
+- **Au niveau des autorités :** les résultats des projets financés par la FAGI sont-ils intégrés dans le futur tableau de bord stratégique commun, avec une méthode permettant d'isoler leur contribution ?
+
+À la date de cette actualisation, les sources consultées établissent l'existence des obligations de reporting, la présence d'indicateurs de réalisation par projet et le besoin général de renforcer les indicateurs stratégiques. Elles ne permettent pas encore de vérifier la publication des rapports de bénéficiaires, ni de mesurer l'impact final des financements.
+
+### 10.6. Références
+
+- Cour des comptes de Genève, [Rapport n° 211 — rapport complet](https://cdc-ge.ch/wp-content/uploads/2026/12/Rapport_CdC_GI_VF.pdf), 10 décembre 2026.
+- Cour des comptes de Genève, [synthèse du rapport n° 211](https://cdc-ge.ch/wp-content/uploads/2026/12/Synthese_CdC_GI-VF.pdf).
+- FAGI, [critères et procédure de suivi des projets](https://fagi.org/fr/).
+- Conseil d'État genevois, [Q 4149-A](https://ge.ch/grandconseil/data/texte/Q04149A.pdf), 28 octobre 2026, pour le nombre de projets ayant bénéficié des fonds.
