@@ -582,3 +582,71 @@ Le financement par la FAGI ne permet pas, à lui seul, de conclure à une écono
 - ITC, [L’ITC se joint à une nouvelle initiative qui vise à tirer parti de l’IA au sein des services juridiques des Nations Unies](https://www.intracen.org/fr/nouvelles-et-evenements/nouvelles/litc-se-joint-a-une-nouvelle-initiative-qui-vise-a-tirer-parti-de), 6 juillet 2026 (SOURCE-ITC-GENEVA-LEGAL-TECH-ACCELERATOR-2026).
 - ITC, [publication institutionnelle annonçant le lancement avec le HCR et l’OIM](https://www.linkedin.com/posts/international-trade-centre_itc-unhcr-the-un-refugee-agency-and-iom-activity-7470854234935160832-nXFG) (SOURCE-ITC-LINKEDIN-GLTA-LAUNCH-2026).
 - Lance Bartholomeusz, [communication sur la création du dispositif et le soutien de la FAGI](https://www.linkedin.com/posts/lance-bartholomeusz-034802ba_moreforrefugees-un80-publicprivatepartnerships-innovation-activity-7450929887663652864-0p0B) (SOURCE-UNHCR-LEGAL-TECH-ACCELERATOR-LAUNCH-POST-2026).
+
+## 14. Empowering International Geneva / UN GRID-Geneva : une infrastructure existante mise en commun
+
+### 14.1. Financement et partenaires
+
+La FAGI a décidé le 1er décembre 2025 de financer le projet *Empowering International Geneva: Advancing Data Analytics for UN Agencies building on GRID-Geneva*, porté par GRID-Geneva, à hauteur de **4 800 000 CHF sur 36 mois**. Le projet concerne quatre agences des Nations Unies : le Programme des Nations unies pour le développement (PNUD), le Bureau des Nations unies pour la réduction des risques de catastrophe (UNDRR), le Programme des Nations unies pour l'environnement (PNUE) et l'Organisation météorologique mondiale (OMM). Son objectif annoncé est de renforcer leurs capacités communes d'analyse et de traitement des données en s'appuyant sur le centre GRID-Geneva. (SOURCE-GENEVA-PL13656-FAGI-2025 ; SOURCE-WMO-UN-GRID-GENEVA-LAUNCH-2026.)
+
+L'initiative UN GRID-Geneva a été officiellement lancée le 1er décembre 2026 par les quatre agences. La WMO indique que l'infrastructure doit transformer des images satellitaires, observations in situ, données géospatiales, modèles et statistiques en produits d'information utilisables pour la gouvernance environnementale mondiale. (SOURCE-WMO-UN-GRID-GENEVA-LAUNCH-2026.)
+
+### 14.2. Une infrastructure préexistante : ne pas attribuer toute sa valeur à la subvention
+
+Le projet ne part pas de zéro. La communication de la WMO indique que le centre GRID-Geneva s'appuie sur une infrastructure de données développée sur environ quarante ans. GRID-Geneva est historiquement un partenariat entre le PNUE, l'Université de Genève et l'Office fédéral suisse de l'environnement. La plateforme Environmental Country Profiles indique, pour sa part, avoir été développée initialement en 2022 avec le soutien et le financement de départ de la Commission européenne, avant d'évoluer vers un ensemble plus large de services de données, d'outils analytiques et de ressources. (SOURCE-WMO-UN-GRID-GENEVA-LAUNCH-2026 ; SOURCE-UNEPGRID-COUNTRY-DATA-PLATFORM-ABOUT-2026.)
+
+Cette antériorité change l'interprétation économique du projet : les 4,8 millions CHF ne peuvent être assimilés au coût de création d'une infrastructure entièrement nouvelle. Ils financent une nouvelle phase de coopération, de renforcement et d'élargissement de capacités existantes. Pour mesurer l'additionnalité, il faudra distinguer :
+
+- les actifs et services déjà disponibles avant décembre 2025 ;
+- les investissements, développements et coûts de fonctionnement supplémentaires imputables au projet FAGI ;
+- les contributions en nature des quatre agences et des partenaires historiques ;
+- les économies éventuelles réalisées par mutualisation, par rapport à des développements séparés ;
+- les coûts futurs nécessaires au maintien de l'infrastructure après les 36 mois.
+
+La référence à quarante années d'activité concerne le centre et son infrastructure historique ; elle ne signifie pas que l'ensemble des outils et produits lancés en 2026 existaient déjà sous leur forme actuelle.
+
+### 14.3. Des réalisations publiques observables au 16 décembre 2026
+
+Deux composantes permettent de dépasser le seul discours d'intention.
+
+**A. WMO State of the Climate Data Hub**
+
+La WMO a présenté une version bêta du *State of the Climate Data Hub* lors de la COP31, en novembre 2026. La plateforme est accessible publiquement. Elle permet d'explorer des cartes et graphiques interactifs portant notamment sur la température mondiale, la chaleur océanique et le niveau de la mer, de retrouver les données sous-jacentes et de consulter les méthodes utilisées pour construire les indicateurs. La page d'accueil consultée expose également une série sur l'anomalie de température de surface de la mer, avec exploration cartographique et temporelle. (SOURCE-WMO-UN-GRID-GENEVA-LAUNCH-2026 ; SOURCE-WMO-STATE-CLIMATE-DATA-HUB-2026.)
+
+La WMO indique que la plateforme est encore en bêta et qu'une version pleinement fonctionnelle est prévue pour la publication du rapport *State of the Global Climate 2026*, en mars 2027. Ce jalon est donc futur à la date de la présente analyse. Le lancement d'une bêta est une réalisation tangible, mais ne démontre ni l'adoption durable par les utilisateurs, ni l'amélioration de leurs décisions, ni une contribution mesurable à la réduction des risques climatiques.
+
+**B. Produits UNDRR sur les risques et la résilience**
+
+La WMO indique que la coopération avec GRID-Geneva soutient les *Risk and Resilience Metrics* de l'UNDRR, la visualisation des résultats des *Global Assessment Reports* et le développement d'outils de prospective stratégique. Le catalogue public des cartes de l'UNDRR documente des couches géospatiales, des sources de données et l'utilisation de MapX, plateforme développée par UNEP/GRID-Geneva. (SOURCE-WMO-UN-GRID-GENEVA-LAUNCH-2026 ; SOURCE-UNDRR-RISK-RESILIENCE-METRICS-METHODOLOGY-2026.)
+
+La documentation méthodologique de l'UNDRR est essentielle pour éviter les surinterprétations : certains indicateurs sont des modèles probabilistes de pertes potentielles ; d'autres sont des outils de repérage spatial. Une carte de superposition de risques et d'exposition ne constitue pas nécessairement une estimation de pertes, une prévision locale ou une évaluation exhaustive. La qualité, la résolution, la période et la fréquence de mise à jour dépendent des jeux de données sous-jacents. Lors de l'inspection, le visualiseur cartographique signalait temporairement une indisponibilité du service MapX ; cela ne suffit pas à conclure à une indisponibilité durable, mais constitue un point de disponibilité technique à suivre. (SOURCE-UNDRR-RISK-RESILIENCE-METRICS-METHODOLOGY-2026.)
+
+### 14.4. Grille d'évaluation : mesurer la mutualisation, pas seulement la production de cartes
+
+L'évaluation du projet devrait documenter plusieurs niveaux distincts :
+
+- **Infrastructure et capacités :** nouveaux pipelines de données, jeux intégrés, services de calcul, stockage, métadonnées, documentation, interfaces et ressources humaines effectivement financés par le projet.
+- **Interopérabilité :** standards communs, formats, API, référentiels, gestion des identifiants, provenance des données et capacité à réutiliser les mêmes produits par les quatre agences.
+- **Qualité scientifique et opérationnelle :** validation des données, incertitudes, résolution spatiale et temporelle, reproductibilité, versions, traçabilité des transformations et documentation des modèles.
+- **Adoption :** utilisateurs actifs par agence, fréquence d'utilisation, requêtes, téléchargements, réutilisation des données, intégration dans les rapports et processus décisionnels.
+- **Résultats institutionnels :** délais de production analytique, coûts évités, capacité à répondre à des demandes auparavant non couvertes, qualité de coordination entre agences.
+- **Effets pour les utilisateurs finaux :** décisions publiques effectivement informées par les produits, meilleure anticipation des risques, amélioration des plans d'adaptation ou de prévention. Ces effets nécessitent des études de cas et ne peuvent être inférés du seul nombre de cartes ou de téléchargements.
+- **Pérennité et gouvernance :** répartition des responsabilités, financement récurrent, maintenance, gestion des licences, accès aux données, cybersécurité, continuité de service, gestion des désaccords méthodologiques et indépendance scientifique.
+
+Un indicateur central serait le coût total par produit analytique effectivement réutilisé, comparé à un scénario crédible de production séparée par les quatre agences. Il faudrait toutefois éviter une comparaison simpliste : les coûts historiques de GRID-Geneva, les contributions en nature, les investissements antérieurs et les coûts de transition doivent être explicités.
+
+### 14.5. Risque de confusion entre mutualisation et centralisation
+
+La mutualisation peut réduire les duplications et améliorer l'interopérabilité, mais elle peut aussi créer une dépendance commune à un fournisseur, une infrastructure ou une équipe centrale. L'évaluation doit donc examiner les droits de décision des agences partenaires, la transparence des méthodes, la possibilité de reproduire les analyses, la portabilité des données et la capacité de chaque organisation à continuer ses activités en cas d'interruption du service commun.
+
+Le modèle n'est pas non plus automatiquement ouvert dans toutes ses dimensions. La WMO présente le Data Hub comme un dispositif d'accès ouvert aux données de ses rapports, mais cela ne signifie pas que toutes les données d'entrée, toutes les couches, tous les services ou tous les traitements de GRID-Geneva sont librement accessibles. Les conditions d'utilisation de la plateforme Environmental Country Profiles précisent que les données proviennent de sources multiples et peuvent être soumises à des licences particulières. (SOURCE-UNEPGRID-COUNTRY-DATA-PLATFORM-ABOUT-2026.)
+
+**Conclusion provisoire :** le projet GRID-Geneva présente, parmi les projets FAGI examinés jusqu'ici, l'une des matérialisations publiques les plus nettes : une initiative inter-agences officiellement lancée, une plateforme climatique bêta consultable et des produits de données et de visualisation mobilisés par l'UNDRR. Mais l'attribution des résultats au financement FAGI reste à établir, car les actifs, partenariats et services de GRID-Geneva sont largement antérieurs à 2025. La question décisive devient celle de l'additionnalité de la coopération : qu'est-ce que les quatre agences peuvent désormais produire ensemble qu'elles ne pouvaient pas produire auparavant, à quel coût complet et avec quelle adoption ?
+
+### 14.6. Références supplémentaires
+
+- FAGI, [projets soutenus — fiche Empowering International Geneva](https://fagi.org/fr/) (SOURCE-GENEVA-PL13656-FAGI-2025).
+- WMO, [Four UN agencies join forces to strengthen global data services](https://wmo.int/media/news/four-un-agencies-join-forces-strengthen-global-data-services), 1er décembre 2026 (SOURCE-WMO-UN-GRID-GENEVA-LAUNCH-2026).
+- WMO / UNEP-GRID, [State of the Climate Data Hub](https://climatedata.wmo.unepgrid.ch/) (SOURCE-WMO-STATE-CLIMATE-DATA-HUB-2026).
+- UNDRR, [Risk and Resilience Metrics: Methodology](https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology) (SOURCE-UNDRR-RISK-RESILIENCE-METRICS-METHODOLOGY-2026).
+- UNEP/GRID-Geneva, [Environmental Country Profiles — About us](https://countries.unepgrid.ch/node/896) (SOURCE-UNEPGRID-COUNTRY-DATA-PLATFORM-ABOUT-2026).
