@@ -7,11 +7,15 @@
 
 ## 1. Finalité
 
-Construire une synthèse non partisane, traçable et proportionnée aux preuves sur les principales critiques adressées à La France insoumise (LFI) et à Jean-Luc Mélenchon.
+Constituer un inventaire chronologique et thématique, aussi systématique et exhaustif que le corpus le permet, des erreurs factuelles, interventions, déclarations, décisions et positions de Jean-Luc Mélenchon qui méritent un examen critique. L'objectif est de documenter ce qui a été dit ou fait, pourquoi cela peut être problématique, quels principes ou faits sont en jeu, quels contre-arguments existent et ce qui demeure incertain.
 
-Le travail doit identifier les erreurs factuelles, contradictions, formulations problématiques, décisions contestables et défaillances réellement établies. Il doit aussi restituer les arguments les plus solides en défense, les corrections apportées et les limites des accusations. Il ne s'agit ni d'un réquisitoire ni d'une défense du mouvement.
+Le périmètre couvre notamment les positions sur l'Ukraine, la Russie, Poutine et Zelensky ; la cohérence du traitement de Poutine et de Netanyahou au regard du droit international ; les ambiguïtés, stéréotypes et propos pouvant relever de l'antisémitisme ; le rapport aux journalistes et aux médias ; le populisme et la personnalisation du pouvoir ; les pratiques de leadership et les tendances autoritaires éventuelles ; les rapports conflictuels avec les autres composantes de la gauche ; ainsi que les erreurs factuelles, prédictions et corrections.
 
-La non-partisanerie n'impose pas une équivalence artificielle : le poids des conclusions dépend de la qualité des éléments disponibles.
+L'inventaire n'est pas conçu comme un réquisitoire. Chaque épisode doit être établi par des sources, replacé dans son contexte, soumis à la meilleure objection disponible et confronté aux explications, réponses ou corrections de l'intéressé. Les qualifications doivent porter sur des faits et critères explicites, jamais sur une intention supposée. Les termes comme « populiste », « autoritaire », « antisémite » ou « complaisant » exigent une démonstration spécifique et ne sont pas des catégories automatiques.
+
+Il faut distinguer les déclarations et décisions personnelles de Mélenchon des positions officielles de LFI, des actes de ses dirigeants, élus et soutiens. Les motifs de refus de vote feront l'objet d'une analyse distincte, fondée sur les enquêtes et témoignages disponibles : ils ne seront pas déduits mécaniquement des controverses recensées.
+
+La non-partisanerie n'impose pas une équivalence artificielle : le poids des conclusions dépend de la qualité des éléments disponibles. Une critique solidement établie doit être formulée clairement ; une accusation fragile doit rester qualifiée comme telle.
 
 ## 2. Principe central : séparer les niveaux de responsabilité
 
