@@ -650,3 +650,20 @@ Le modèle n'est pas non plus automatiquement ouvert dans toutes ses dimensions.
 - WMO / UNEP-GRID, [State of the Climate Data Hub](https://climatedata.wmo.unepgrid.ch/) (SOURCE-WMO-STATE-CLIMATE-DATA-HUB-2026).
 - UNDRR, [Risk and Resilience Metrics: Methodology](https://www.undrr.org/building-risk-knowledge/risk-and-resilience/methodology) (SOURCE-UNDRR-RISK-RESILIENCE-METRICS-METHODOLOGY-2026).
 - UNEP/GRID-Geneva, [Environmental Country Profiles — About us](https://countries.unepgrid.ch/node/896) (SOURCE-UNEPGRID-COUNTRY-DATA-PLATFORM-ABOUT-2026).
+
+### 14.7. Articulation avec le projet FAGI-SUREAL sur les investissements Hydromet
+
+Le portefeuille FAGI comprend un second projet lié à la WMO : *Sustainable and Resilient Economy Lab (SUREAL) and World Meteorological Organization (WMO) collaboration for automating data collection of Hydromet Projects*, décidé le 19 janvier 2026, doté de **380 606 CHF sur 12 mois**. Il vise à automatiser la collecte, l'organisation et la présentation d'informations sur les projets météorologiques, climatiques et hydrologiques à l'échelle mondiale, au moyen d'un tableau de bord public. L'objectif annoncé est d'améliorer la coordination des investissements, de repérer les possibilités de collaboration, d'éviter les doublons et de mieux cibler les financements. (SOURCE-GENEVA-PL13656-FAGI-2025 ; SOURCE-WMO-PARTNER-COORDINATION-MECHANISM-HYDROMET-2025.)
+
+La WMO disposait cependant déjà d'un *Partner Coordination Mechanism* et de tableaux de bord interactifs pour les projets Hydromet en Afrique et dans le Pacifique, documentés sur son site et affichés comme mis à jour le 14 juillet 2025. (SOURCE-WMO-PARTNER-COORDINATION-MECHANISM-HYDROMET-2025.)
+
+Il ne faut pas en déduire qu'il y a doublon : les outils régionaux existants et le tableau de bord mondial automatisé projeté peuvent avoir des périmètres, des données, des utilisateurs et des fonctions différents. Mais cette antériorité rend nécessaire une comparaison fonctionnelle explicite :
+
+- quels jeux de données et champs sont déjà collectés dans les tableaux régionaux ;
+- quelles sources et quels formats sont automatisés par le nouveau projet ;
+- comment les données sont dédupliquées, actualisées et validées ;
+- si le futur tableau de bord agrège les systèmes régionaux ou les remplace ;
+- quelles fonctions analytiques supplémentaires sont fournies par GRID-Geneva dans le cadre du projet de 4,8 M CHF ;
+- comment les deux financements FAGI liés à la WMO (4,8 M CHF et 380 606 CHF) se répartissent en livrables, coûts et gouvernance, sans double comptage.
+
+**Hypothèse de travail à tester :** les deux projets pourraient former une chaîne complémentaire entre, d'une part, le suivi des investissements dans les services Hydromet (SUREAL–WMO) et, d'autre part, l'analyse de données climatiques et de risques (GRID-Geneva). Les sources publiques disponibles ne démontrent pas encore l'intégration technique ou opérationnelle de ces deux dispositifs. Cette relation doit rester une piste d'enquête, pas une relation factuelle établie.
