@@ -1,6 +1,6 @@
 ---
 id: "SYNTHESIS-POLITICS-UN-COMMUN-ACCORD"
-title: "Un commun accord : bilan du dispositif d'assemblée citoyenne"
+title: "Un commun accord : note de suivi et brouillon d'analyse du dispositif"
 domain: "politics"
 status: "provisional"
 last_reviewed: "2026-12-11"
@@ -14,7 +14,9 @@ temporal_scope: "2026-2027 ; références comparatives à compléter"
 confidence: "low"
 ---
 
-# Synthèse — Un commun accord : bilan du dispositif d'assemblée citoyenne
+# Brouillon de suivi — Un commun accord : dispositif d'assemblée citoyenne
+
+> **BROUILLON — INITIATIVE EN COURS (16 décembre 2026).** Ce document est une note de suivi et un brouillon d'analyse, pas un bilan final. Il sera révisé au fil des sessions ; aucune conclusion définitive sur la qualité du processus, les recommandations ou leurs effets ne sera formulée avant la clôture et l'examen des suites.
 
 > **En une phrase :** Un commun accord met en place une assemblée de 150 citoyens tirés au sort pour délibérer sur six dilemmes de société avant l'élection présidentielle de 2027 ; les caractéristiques générales du dispositif sont documentées par ses supports officiels, mais il est trop tôt pour conclure sur sa représentativité effective, la qualité de sa délibération ou son influence politique.
 
