@@ -2,8 +2,8 @@
 
 - **Identifiant :** DOSSIER-SMIC-HISTORICAL-EPISODES
 - **Dossier parent :** [Augmenter le SMIC en France](smic-france-tradeoffs.md)
-- **Statut :** première synthèse historique documentée ; quantification chronologique exhaustive encore à produire
-- **Date de revue :** 14 novembre 2026
+- **Statut :** première synthèse historique documentée ; séries quantitatives événementielles et annuelles déjà disponibles, intégration comparative et audit de cohérence encore à consolider
+- **Date de revue :** 15 décembre 2026
 - **Périmètre :** France ; études françaises et comparaisons internationales explicitement signalées
 - **Question :** dans quels épisodes les revalorisations ont-elles amélioré le niveau de vie, pour quels groupes, et quels coûts ou effets secondaires ont été observés ?
 
@@ -156,18 +156,19 @@ Ces mécanismes sont des canaux à tester ; ils ne prouvent pas qu'ils se matér
 
 ## 6. Ce qu'il faut mesurer pour passer d'une chronologie à une véritable évaluation
 
-### 6.1 Chronologie exhaustive
+### 6.1 Chronologie exhaustive — audit des données existantes
 
-Créer un fichier de données avec une ligne par date d'effet :
-- date d'effet et date d'annonce ;
-- SMIC horaire brut et mensuel brut ;
-- taux nominal de revalorisation ;
-- composante automatique liée aux prix ;
-- composante liée aux salaires de référence ;
-- coup de pouce discrétionnaire ;
-- durée légale du travail et règles de mensualisation ;
-- inflation utilisée et inflation constatée ;
-- source officielle et définition.
+Les fichiers événementiels 1970–1993 et 1994–2026 existent déjà ; ne pas créer une troisième chronologie parallèle. Les rapprocher en conservant une ligne par date d'effet et en vérifiant :
+- date d'effet et, séparément, date d'annonce ;
+- taux horaire brut légal et, si disponible, équivalent mensuel selon la durée légale ;
+- variation publiée et méthode de calcul (taux sous-jacents ou valeurs arrondies) ;
+- composante automatique liée aux prix et composante salariale, uniquement lorsque les fenêtres et bases sont documentées ;
+- coup de pouce discrétionnaire, séparé du résidu non expliqué ;
+- durée légale du travail, règles de mensualisation et coexistence éventuelle de GMR ;
+- inflation utilisée pour la formule et inflation constatée, sans substitution entre les deux ;
+- source officielle, identifiant de source et niveau de confiance.
+
+Une valeur manquante doit rester vide ou explicitement qualifiée ; ne pas la déduire par différence si les conventions de calcul ne sont pas comparables. Les fichiers canoniques et leurs limites sont recensés dans la section 9 bis.
 
 ### 6.2 Séries à rapprocher
 
@@ -249,6 +250,23 @@ Les rapports institutionnels peuvent synthétiser les études et proposer des re
 
 **Conclusion opérationnelle :**
 Ne pas classer une hausse comme bonne ou mauvaise sur son seul taux nominal. Évaluer simultanément le gain réel, le revenu disponible, l'accès et le maintien en emploi, les heures, les écarts de rémunération, les prix, les marges et le coût public. Le travail prioritaire est désormais la constitution d'une chronologie chiffrée reproductible et d'une matrice épisode-indicateur-source-méthode-résultat-incertitude.
+
+
+## 9 bis. Séries quantitatives déjà disponibles — état au 15 décembre 2026
+
+La chronologie quantitative n'est pas à reconstruire depuis zéro. Les fichiers suivants existent déjà dans `data/` et constituent les bases canoniques à réutiliser :
+
+| Ressource | Couverture et unité | Limite à conserver |
+|---|---|---|
+| [Revalorisations 1970–1993](../data/smic-revaluations-1970-1993.csv) | Événements et décomposition issue du tableau du Sénat | Fenêtres historiques et divergences de transcription documentées dans le dossier d'indexation ; les composantes ne sont pas automatiquement additives. |
+| [Revalorisations 1994–2026](../data/smic-revaluations-1994-2026.csv) | Dates d'effet, taux horaire brut, variation publiée, classification et source ; dernière ligne au 1er décembre 2026 | Les classifications sont des annotations documentaires ; les taux publiés peuvent être arrondis. L'événement du 1er décembre (12,51 € brut/heure) est désormais intégré avec la source réglementaire canonique. |
+| [Moyennes annuelles 1994–2026](../data/smic-annual-averages-1994-2026.csv) | Moyenne annuelle du taux horaire brut, valeurs officielles 1994–2025 | La valeur 2026 est explicitement partielle (janvier–octobre), et ne doit pas être présentée comme une moyenne annuelle complète. |
+| [Pouvoir d'achat réel 1970–2025](../data/smic-real-purchasing-power-1970-2025.csv) | Moyenne annuelle du SMIC horaire brut et IPC moyen, indice réel base 2015 | Mesure du taux horaire brut moyen, pas du salaire net, du revenu disponible ou du pouvoir d'achat des ménages. |
+| [Manifeste des séries mensuelles 1970–2025](../data/smic-monthly-source-manifest-1970-2025.yml) | Provenance INSEE, identifiants de séries, raccordement des bases et méthode d'annualisation | Le manifeste décrit les données et la méthode ; l'extraction mensuelle brute est conservée comme artefact de workflow et reste récupérable auprès de l'INSEE. |
+
+**Conséquence méthodologique :** la priorité est désormais l'audit différentiel des fichiers et leur articulation avec les épisodes narratifs, pas la création d'une nouvelle série. Il faut vérifier les ruptures de définition (SMIC/SMIG, GMR, dates de revalorisation, taux à date vs moyenne annuelle), les chevauchements et les sources de chaque ligne. L'événement du 1er décembre 2026 a été ajouté à la chronologie après enregistrement de la source réglementaire canonique `SOURCE-LEGIFRANCE-SMIC-DEC-2026-DECREE`. La ligne documente le taux légal et la variation calculée à partir des montants affichés ; elle ne vaut pas réplication de la ventilation gouvernementale 1,0 + 0,6. La moyenne annuelle 2026 restera partielle jusqu'à disponibilité des douze mois.
+
+Ces séries décrivent les montants et le pouvoir d'achat du plancher horaire. Elles ne constituent pas une chronologie des effets causaux : emploi, heures, prix, marges et revenus disponibles doivent rester des résultats séparés, rattachés aux études et données qui les mesurent.
 
 ## 10. Historique des révisions
 
