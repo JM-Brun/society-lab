@@ -134,60 +134,30 @@ Cette feuille de route organise un portefeuille éditorial. Elle ne crée ni sec
 
 **Sortie attendue :** évaluation rapport par rapport, puis bilan transversal des forces, limites et domaines de validité du corpus.
 
-### F. Jean-Luc Mélenchon — inventaire documenté des erreurs, interventions, déclarations et positions discutables
+### F. Jean-Luc Mélenchon et LFI — vérification finale du corpus existant
 
-**Finalité :** constituer un inventaire aussi systématique et exhaustif que le corpus le permet des erreurs factuelles, déclarations, interventions publiques, décisions et positions de Jean-Luc Mélenchon qui soulèvent des questions politiques, démocratiques, éthiques ou stratégiques. Il ne s'agit ni d'un réquisitoire ni d'une défense, ni d'une simple synthèse des controverses médiatiques. L'objectif est de comprendre précisément ce qui a été dit ou fait, pourquoi cela peut être problématique, quelle est la solidité de la critique et quels éléments la nuancent.
+**Statut éditorial :** dossier déjà largement instruit. La priorité n'est pas de reconstruire les axes ni de produire un nouvel inventaire parallèle, mais de vérifier les pièces originales effectivement mobilisées dans le manuscrit et la matrice de synthèse, puis de corriger les formulations qui ne résistent pas à ce contrôle.
 
-**Question directrice :** quels épisodes sont documentés, quelles critiques précises peut-on raisonnablement leur adresser, quelles réponses et contre-arguments existent, et que révèlent-ils éventuellement sur les pratiques de leadership, la cohérence politique et les rapports aux contre-pouvoirs ?
+**Référence canonique :** `docs/lfi-melenchon-analysis-workplan.md`, qui décrit les dix axes, les travaux déjà intégrés, les PR antérieures, les éléments restant à contrôler et le chemin de clôture. Le manuscrit est `analysis/lfi-melenchon-synthesis-draft-2026-12-09.md` ; la matrice transversale et le corpus détaillé sont suivis dans Wiki Knowledge. Ces supports doivent être relus avant toute nouvelle recherche.
 
-**Socle existant**
-- Plan analytique : `docs/lfi-melenchon-analysis-workplan.md`.
-- Feuille de route de synthèse : `docs/lfi-melenchon-synthesis-roadmap.md`.
-- Manuscrit de travail : `analysis/lfi-melenchon-synthesis-draft-2026-12-09.md`.
-- Dix axes déjà identifiés dans le plan analytique ; les travaux existants doivent être réutilisés et complétés, pas recommencés.
-- Le corpus d'investigation détaillé reste dans Wiki Knowledge selon la répartition inter-projets existante.
+**État à respecter**
+- Les axes 1 à 5 ont déjà fait l'objet d'évaluations contradictoires intégrées ; ne pas relancer de recherche générale sur le populisme, les médias, les conflits intragauche, la démocratie interne ou la responsabilité des dirigeants.
+- Les recherches générales sur le front républicain et la politique Russie/Ukraine sont indiquées comme terminées dans le plan ; ne pas recréer de catalogues de déclarations ou de votes.
+- Les axes antisémitisme/stéréotypes et Hamas/Gaza disposent déjà de dossiers et de synthèses substantielles ; les compléments doivent porter sur les citations et séquences originales réellement reprises dans le manuscrit, ainsi que sur les points explicitement laissés ouverts.
+- Le programme économique est documenté au niveau du contre-budget annuel ; respecter le calendrier de mise à jour indiqué dans le plan pour le chiffrage pluriannuel annoncé.
+- Les motifs de refus de vote restent un chantier distinct : ne les déduire ni du seul inventaire des controverses ni des résultats électoraux.
 
-**Périmètre thématique à inventorier**
-1. **Ukraine, Russie et rapport aux régimes autoritaires :** analyses de l'invasion russe, propositions diplomatiques et stratégiques, votes, déclarations sur Poutine, Zelensky, l'OTAN et la souveraineté ukrainienne ; distinguer erreur d'analyse, désaccord géopolitique et justification ou minimisation d'une agression.
-2. **Israël, Palestine et cohérence dans la condamnation des crimes :** positions sur Netanyahou, le gouvernement israélien, le Hamas, les civils et le droit international ; examiner la cohérence des critères employés pour les dirigeants et conflits différents. La comparaison avec Poutine doit porter sur la constance des principes et des qualifications, sans présumer l'identité des situations ni transformer des mandats ou accusations en condamnations pénales définitives.
-3. **Antisémitisme, stéréotypes et ambiguïtés :** propos explicites, stéréotypes historiques, formulations à double sens, sous-entendus, reprises de contenus problématiques, réactions et corrections. Distinguer strictement critique du gouvernement israélien, antisionisme, stéréotype antijuif et antisémitisme ; ne pas inférer une intention sans éléments.
-4. **Rapport aux journalistes et aux médias :** insultes, disqualification, condescendance, refus de répondre, mise en scène de la confrontation, accusations de manipulation et propos visant à « instruire » plutôt qu'à répondre. Examiner l'effet sur la contradiction démocratique sans assimiler toute critique des médias à une dérive.
-5. **Populisme et rapport au peuple :** opposition entre peuple et élites, personnalisation, simplification des conflits, prétention à incarner une volonté populaire homogène, traitement du pluralisme et des désaccords internes.
-6. **Pratiques de leadership et tendances autoritaires :** concentration de la décision, discipline, personnalisation, loyauté, tolérance à la contradiction, traitement des oppositions internes et rapport aux procédures. Employer « dérive autoritaire » comme hypothèse à examiner à partir d'indicateurs observables, pas comme étiquette préalable.
-7. **Rapport au reste de la gauche :** relations avec écologistes, communistes, socialistes, mouvements sociaux et figures dissidentes ; alliances, ruptures, injonctions, attaques personnelles, rapports de force et conséquences documentées. Distinguer responsabilité de Mélenchon, décisions de LFI et stratégie des autres partenaires.
-8. **Erreurs factuelles et rapport à la vérité :** affirmations vérifiables, chiffres, citations, annonces, prédictions et corrections ; mesurer la gravité, la répétition et la reconnaissance de l'erreur.
-9. **Responsabilité personnelle et cohérence éthique :** comportements, réactions aux controverses, excuses, justifications, sanctions et éventuelles différences entre principes affichés et pratiques.
-10. **Autres interventions et positions :** conserver une catégorie ouverte pour les épisodes importants qui ne rentrent pas dans les axes précédents, sans laisser les catégories prédéfinies filtrer les faits gênants.
+**Contrôles originaux résiduels**
+1. Pour chaque citation directe conservée dans le manuscrit, retrouver et consulter la vidéo, l'enregistrement, la transcription ou le document original ; vérifier le verbatim, la date, le contexte et la séquence complète. Si l'original n'est pas accessible ou n'a pas été écouté, remplacer la citation directe par un discours indirect correctement attribué, ou retirer le passage.
+2. Contrôler les sources primaires précises des exemples des axes 6 et 7 déjà retenus : formulations de 2023, séquences relatives au 7 octobre, communication Hanouna et enregistrements ciblés mentionnés dans le plan. Ne pas étendre le corpus sans lacune démontrée.
+3. Vérifier les pièces judiciaires et institutionnelles citées, leur portée procédurale exacte et leur état à la date de publication ; distinguer décision provisoire, mesure d'exécution, mandat, accusation et condamnation.
+4. Mettre à jour une seule fois les éléments explicitement datés ou en attente dans le plan (notamment le vote écologiste du 13 décembre 2026 et le chiffrage annoncé pour début 2027), sans rouvrir les axes clos.
+5. Effectuer une relecture du manuscrit contre la matrice : attribution personnelle/organisationnelle, meilleure défense, contre-exemples, absence de double comptage, niveau de confiance et proportionnalité des conclusions.
+6. Pour chaque affirmation décisive, vérifier que le lien adjacent mène bien à la pièce qui l'établit et non à un simple commentaire secondaire ; conserver les sources secondaires pour la contextualisation et les réactions.
 
-**Exemples à intégrer comme épisodes à vérifier, et non comme conclusions déjà qualifiées**
-- La déclaration adressée à un journaliste : « J'essaie pas de vous amadouer, j'essaie de vous instruire, c'est pas pareil. Et je sais que c'est presque une cause perdue ». Retrouver la séquence audiovisuelle complète, la date, le contexte et les échanges précédents ; analyser la posture de surplomb et le rapport à la contradiction sans extrapoler une intention.
-- La différence de traitement entre Vladimir Poutine et Benjamin Netanyahou au regard des accusations et procédures internationales relatives aux crimes de guerre. Comparer les déclarations, les actes, les qualifications juridiques et les réactions ; préciser que les mandats d'arrêt de la CPI ne sont pas des jugements de culpabilité et que les charges et contextes ne sont pas identiques.
-- Les propos et positions concernant Volodymyr Zelensky, l'invasion russe, les responsabilités respectives et les conditions de paix.
-- Les prises de position et comportements à l'égard des autres composantes de la gauche, notamment lorsque les désaccords deviennent des attaques personnelles ou des injonctions à l'alignement.
+**Règle d'admission d'une nouvelle recherche :** elle n'est justifiée que si elle peut modifier un fait décisif, une attribution, une qualification, une défense majeure ou le niveau de confiance d'une proposition déjà présente dans le manuscrit ou la matrice. Une nouvelle controverse ne doit pas être ajoutée simplement parce qu'elle est disponible ou médiatisée.
 
-**Fiche obligatoire pour chaque épisode**
-- Date, lieu/support, contexte et séquence complète.
-- Citation exacte ou description vérifiable de l'acte ; auteur et statut institutionnel au moment des faits.
-- Source primaire (vidéo intégrale, transcription, publication, vote ou document officiel) et sources secondaires de contextualisation.
-- Critique précise : ce qui est contestable, en quoi et selon quel principe ou fait.
-- Meilleur contre-argument, explication ou contexte favorable ; réponse de l'intéressé.
-- Vérification factuelle et juridique, avec distinction entre faits établis, interprétations et intentions non démontrées.
-- Conséquences observables, répétition éventuelle, correction, excuse ou absence de correction.
-- Qualification provisoire, niveau de confiance et questions encore ouvertes.
-- Responsabilité : Mélenchon personnellement, LFI, direction, groupe parlementaire ou partenaire ; ne jamais confondre ces niveaux.
-
-**Qualification des constats**
-- Erreur factuelle vérifiée ; erreur partielle ou formulation trompeuse ; prédiction infirmée ; désaccord politique ; déclaration problématique au regard d'un principe démocratique ; ambiguïté ou stéréotype ; accusation non démontrée ; épisode contextualisé ou corrigé.
-- Les termes « populiste », « autoritaire », « antisémite » ou « complaisant envers » ne sont jamais des étiquettes automatiques : ils doivent être explicités par des critères, des citations et des éléments contradictoires.
-- L'inventaire ne doit pas compter les épisodes comme des points à charge. Une même séquence peut relever de plusieurs axes, mais ne doit être comptée qu'une fois dans tout bilan quantitatif.
-
-**Motifs de refus de vote : chantier distinct**
-- Identifier les raisons déclarées par les électeurs à partir d'enquêtes, entretiens, questions ouvertes et travaux scientifiques.
-- Distinguer rejet de la personne, de LFI, du programme, du style de leadership, de certaines positions internationales, des controverses, et vote stratégique.
-- Ne pas attribuer aux électeurs des motifs que les enquêtes ne mesurent pas ; séparer corrélation, déclaration spontanée et causalité.
-- Relier les motifs de rejet aux épisodes documentés uniquement lorsque les sources permettent de le faire.
-
-**Sortie attendue :** un répertoire chronologique et thématique des épisodes, une matrice contradictoire des critiques et réponses, puis une synthèse expliquant les problèmes établis, les controverses non tranchées et les raisons de défiance électorale documentées. Aucune recommandation de vote et aucun verdict global préétabli.
+**Sortie attendue :** une synthèse contradictoire fiable, datée et publiable à partir du travail existant, accompagnée d'un relevé concis des vérifications effectuées et des limites qui subsistent. Aucun nouvel axe, répertoire ou backlog parallèle.
 
 ### G. Inégalités, ultra-richesse et contribution fiscale effective
 
