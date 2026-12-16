@@ -86,28 +86,33 @@ Cette feuille de route organise un portefeuille éditorial. Elle ne crée ni sec
 
 **Sortie attendue :** bilan d'efficacité et de mise en œuvre, sans assimiler sanction prononcée et mesure effectivement achevée.
 
-### D. Un Commun Accord — suivi de l'initiative et des six dilemmes
+### D. Un Commun Accord — dossier de suivi, analyse provisoire et brouillon
 
-**Question directrice :** le dispositif permet-il une délibération informée, pluraliste et inclusive, et quelles suites concrètes sont données aux recommandations ?
+**Statut éditorial :** initiative en cours ; le travail Society Lab reste un dossier de suivi et un brouillon interne. Aucun bilan final, aucune conclusion sur l'efficacité globale du dispositif et aucune présentation comme expérience achevée avant la clôture effective de l'initiative et la disponibilité des éléments de suivi.
+
+**Question directrice :** comment le dispositif est-il conçu et mis en œuvre, quelles conditions rendent sa délibération plus ou moins inclusive et pluraliste, et quelles suites seront effectivement données à ses travaux ?
 
 **Socle existant**
 - Dossier : `dossiers/un-commun-accord-assemblee-citoyenne.md`.
-- Synthèse provisoire : `syntheses/un-commun-accord-assemblee-citoyenne.md`.
-- Issue #91 : ingestion, suivi documentaire et analyse du dispositif ; réutiliser cette issue pour les mises à jour plutôt que créer une issue de suivi concurrente.
+- Synthèse provisoire : `syntheses/un-commun-accord-assemblee-citoyenne.md`, à maintenir explicitement comme brouillon non publiable en l'état.
+- Issue #91 : ingestion, suivi documentaire et analyse du dispositif ; continuer dans cette issue, sans créer de suivi concurrent.
 - Les six dilemmes sont identifiés : alimentation, IA, mobilités et fossiles, aménagement et biodiversité, eau, réindustrialisation.
-- Le dossier distingue déjà les déclarations de l'organisateur des vérifications indépendantes.
 
-**Suivi à effectuer au fil du calendrier 2026–2027**
-1. Recrutement : méthode, taux de contact/acceptation/refus, composition du panel invité et effectif réellement présent, attrition et remplacements.
-2. Information : intervenants, expertises, pluralisme, intérêts déclarés, documents transmis et temps de parole.
-3. Délibération : facilitation, conditions de contradiction, évolution des arguments et traçabilité des arbitrages.
-4. Participation publique : provenance et traitement des contributions, modération, doublons et lien avec les travaux du panel.
-5. Recommandations : formulation, désaccords, votes éventuels, minorités et justification.
-6. Suites : réponses des institutions, engagements, décisions, mise en œuvre et effets observables.
+**Pendant le déroulement**
+1. Consigner les dates, sessions, documents, auditions et changements de protocole effectivement publiés.
+2. Distinguer systématiquement faits vérifiés, déclarations de l'organisateur, observations partielles, hypothèses et questions ouvertes.
+3. Documenter recrutement, refus, attrition, présence réelle et composition du panel au fil des informations disponibles.
+4. Suivre pluralisme des intervenants, facilitation, accès aux documents, temps de parole et traitement des désaccords, sans conclure prématurément.
+5. Archiver les propositions et contributions publiques sans les assimiler aux positions du panel tiré au sort.
+6. Consigner les recommandations, réponses institutionnelles, engagements et mises en œuvre uniquement lorsqu'ils existent.
 
-**Garde-fou :** ne pas présenter la représentativité, la neutralité ou l'efficacité comme acquises sur la seule base des déclarations de l'organisateur. Actualiser la synthèse après chaque étape significative et à la clôture du dispositif.
+**Garde-fous et sortie**
+- Le document courant porte visiblement la mention « BROUILLON — initiative en cours ».
+- Les observations intermédiaires ne sont pas transformées en bilan de représentativité, de neutralité ou d'efficacité.
+- La clôture des sessions ne suffit pas à elle seule : l'évaluation des suites et de la mise en œuvre peut nécessiter un suivi ultérieur.
+- Le bilan final ne sera engagé qu'après vérification de la clôture, collecte des livrables finaux et définition d'une période raisonnable d'observation des suites.
 
-**Sortie attendue :** bilan du processus délibératif et suivi de ses suites, distincts des six dossiers de fond qui pourraient émerger des dilemmes.
+**Sortie attendue à ce stade :** journal documentaire et brouillon d'analyse évolutif, non présenté comme une évaluation définitive.
 
 ### E. The Shift Project — évaluation critique des travaux et scénarios
 
@@ -129,27 +134,60 @@ Cette feuille de route organise un portefeuille éditorial. Elle ne crée ni sec
 
 **Sortie attendue :** évaluation rapport par rapport, puis bilan transversal des forces, limites et domaines de validité du corpus.
 
-### F. Jean-Luc Mélenchon et LFI — pratiques, controverses et défiance électorale
+### F. Jean-Luc Mélenchon — inventaire documenté des erreurs, interventions, déclarations et positions discutables
 
-**Question directrice :** quels faits, décisions, déclarations et stratégies sont documentés, comment sont-ils défendus ou contestés, et quelles raisons les enquêtes permettent-elles d'identifier chez les personnes qui déclarent refuser de voter pour Mélenchon ?
+**Finalité :** constituer un inventaire aussi systématique et exhaustif que le corpus le permet des erreurs factuelles, déclarations, interventions publiques, décisions et positions de Jean-Luc Mélenchon qui soulèvent des questions politiques, démocratiques, éthiques ou stratégiques. Il ne s'agit ni d'un réquisitoire ni d'une défense, ni d'une simple synthèse des controverses médiatiques. L'objectif est de comprendre précisément ce qui a été dit ou fait, pourquoi cela peut être problématique, quelle est la solidité de la critique et quels éléments la nuancent.
+
+**Question directrice :** quels épisodes sont documentés, quelles critiques précises peut-on raisonnablement leur adresser, quelles réponses et contre-arguments existent, et que révèlent-ils éventuellement sur les pratiques de leadership, la cohérence politique et les rapports aux contre-pouvoirs ?
 
 **Socle existant**
 - Plan analytique : `docs/lfi-melenchon-analysis-workplan.md`.
 - Feuille de route de synthèse : `docs/lfi-melenchon-synthesis-roadmap.md`.
 - Manuscrit de travail : `analysis/lfi-melenchon-synthesis-draft-2026-12-09.md`.
-- Neuf axes documentés, avec distinction entre Mélenchon, LFI, sa direction, ses élus et ses soutiens.
-- Le corpus d'investigation détaillé reste dans Wiki Knowledge selon la répartition de travail déjà retenue.
+- Dix axes déjà identifiés dans le plan analytique ; les travaux existants doivent être réutilisés et complétés, pas recommencés.
+- Le corpus d'investigation détaillé reste dans Wiki Knowledge selon la répartition inter-projets existante.
 
-**À approfondir**
-1. Terminer la revue contradictoire des neuf axes et vérifier les sources primaires des épisodes structurants.
-2. Distinguer critique documentée, désaccord politique, accusation non démontrée et controverse factuelle.
-3. Documenter les réponses, corrections, sanctions, contre-exemples et responsabilités effectives.
-4. Étudier les motifs de refus de vote à partir d'enquêtes d'opinion, questions ouvertes, séries temporelles et travaux académiques disponibles.
-5. Distinguer raisons spontanément déclarées, facteurs associés statistiquement et effets causaux éventuellement identifiés.
-6. Ne pas déduire les motivations individuelles à partir du seul vote, d'une catégorie sociodémographique ou d'une polémique.
-7. Distinguer le rejet de Mélenchon, le rejet de LFI, le désaccord programmatique et les stratégies de vote.
+**Périmètre thématique à inventorier**
+1. **Ukraine, Russie et rapport aux régimes autoritaires :** analyses de l'invasion russe, propositions diplomatiques et stratégiques, votes, déclarations sur Poutine, Zelensky, l'OTAN et la souveraineté ukrainienne ; distinguer erreur d'analyse, désaccord géopolitique et justification ou minimisation d'une agression.
+2. **Israël, Palestine et cohérence dans la condamnation des crimes :** positions sur Netanyahou, le gouvernement israélien, le Hamas, les civils et le droit international ; examiner la cohérence des critères employés pour les dirigeants et conflits différents. La comparaison avec Poutine doit porter sur la constance des principes et des qualifications, sans présumer l'identité des situations ni transformer des mandats ou accusations en condamnations pénales définitives.
+3. **Antisémitisme, stéréotypes et ambiguïtés :** propos explicites, stéréotypes historiques, formulations à double sens, sous-entendus, reprises de contenus problématiques, réactions et corrections. Distinguer strictement critique du gouvernement israélien, antisionisme, stéréotype antijuif et antisémitisme ; ne pas inférer une intention sans éléments.
+4. **Rapport aux journalistes et aux médias :** insultes, disqualification, condescendance, refus de répondre, mise en scène de la confrontation, accusations de manipulation et propos visant à « instruire » plutôt qu'à répondre. Examiner l'effet sur la contradiction démocratique sans assimiler toute critique des médias à une dérive.
+5. **Populisme et rapport au peuple :** opposition entre peuple et élites, personnalisation, simplification des conflits, prétention à incarner une volonté populaire homogène, traitement du pluralisme et des désaccords internes.
+6. **Pratiques de leadership et tendances autoritaires :** concentration de la décision, discipline, personnalisation, loyauté, tolérance à la contradiction, traitement des oppositions internes et rapport aux procédures. Employer « dérive autoritaire » comme hypothèse à examiner à partir d'indicateurs observables, pas comme étiquette préalable.
+7. **Rapport au reste de la gauche :** relations avec écologistes, communistes, socialistes, mouvements sociaux et figures dissidentes ; alliances, ruptures, injonctions, attaques personnelles, rapports de force et conséquences documentées. Distinguer responsabilité de Mélenchon, décisions de LFI et stratégie des autres partenaires.
+8. **Erreurs factuelles et rapport à la vérité :** affirmations vérifiables, chiffres, citations, annonces, prédictions et corrections ; mesurer la gravité, la répétition et la reconnaissance de l'erreur.
+9. **Responsabilité personnelle et cohérence éthique :** comportements, réactions aux controverses, excuses, justifications, sanctions et éventuelles différences entre principes affichés et pratiques.
+10. **Autres interventions et positions :** conserver une catégorie ouverte pour les épisodes importants qui ne rentrent pas dans les axes précédents, sans laisser les catégories prédéfinies filtrer les faits gênants.
 
-**Sortie attendue :** synthèse contradictoire des pratiques et dossier distinct sur la défiance électorale, sans recommandation de vote ni classement politique.
+**Exemples à intégrer comme épisodes à vérifier, et non comme conclusions déjà qualifiées**
+- La déclaration adressée à un journaliste : « J'essaie pas de vous amadouer, j'essaie de vous instruire, c'est pas pareil. Et je sais que c'est presque une cause perdue ». Retrouver la séquence audiovisuelle complète, la date, le contexte et les échanges précédents ; analyser la posture de surplomb et le rapport à la contradiction sans extrapoler une intention.
+- La différence de traitement entre Vladimir Poutine et Benjamin Netanyahou au regard des accusations et procédures internationales relatives aux crimes de guerre. Comparer les déclarations, les actes, les qualifications juridiques et les réactions ; préciser que les mandats d'arrêt de la CPI ne sont pas des jugements de culpabilité et que les charges et contextes ne sont pas identiques.
+- Les propos et positions concernant Volodymyr Zelensky, l'invasion russe, les responsabilités respectives et les conditions de paix.
+- Les prises de position et comportements à l'égard des autres composantes de la gauche, notamment lorsque les désaccords deviennent des attaques personnelles ou des injonctions à l'alignement.
+
+**Fiche obligatoire pour chaque épisode**
+- Date, lieu/support, contexte et séquence complète.
+- Citation exacte ou description vérifiable de l'acte ; auteur et statut institutionnel au moment des faits.
+- Source primaire (vidéo intégrale, transcription, publication, vote ou document officiel) et sources secondaires de contextualisation.
+- Critique précise : ce qui est contestable, en quoi et selon quel principe ou fait.
+- Meilleur contre-argument, explication ou contexte favorable ; réponse de l'intéressé.
+- Vérification factuelle et juridique, avec distinction entre faits établis, interprétations et intentions non démontrées.
+- Conséquences observables, répétition éventuelle, correction, excuse ou absence de correction.
+- Qualification provisoire, niveau de confiance et questions encore ouvertes.
+- Responsabilité : Mélenchon personnellement, LFI, direction, groupe parlementaire ou partenaire ; ne jamais confondre ces niveaux.
+
+**Qualification des constats**
+- Erreur factuelle vérifiée ; erreur partielle ou formulation trompeuse ; prédiction infirmée ; désaccord politique ; déclaration problématique au regard d'un principe démocratique ; ambiguïté ou stéréotype ; accusation non démontrée ; épisode contextualisé ou corrigé.
+- Les termes « populiste », « autoritaire », « antisémite » ou « complaisant envers » ne sont jamais des étiquettes automatiques : ils doivent être explicités par des critères, des citations et des éléments contradictoires.
+- L'inventaire ne doit pas compter les épisodes comme des points à charge. Une même séquence peut relever de plusieurs axes, mais ne doit être comptée qu'une fois dans tout bilan quantitatif.
+
+**Motifs de refus de vote : chantier distinct**
+- Identifier les raisons déclarées par les électeurs à partir d'enquêtes, entretiens, questions ouvertes et travaux scientifiques.
+- Distinguer rejet de la personne, de LFI, du programme, du style de leadership, de certaines positions internationales, des controverses, et vote stratégique.
+- Ne pas attribuer aux électeurs des motifs que les enquêtes ne mesurent pas ; séparer corrélation, déclaration spontanée et causalité.
+- Relier les motifs de rejet aux épisodes documentés uniquement lorsque les sources permettent de le faire.
+
+**Sortie attendue :** un répertoire chronologique et thématique des épisodes, une matrice contradictoire des critiques et réponses, puis une synthèse expliquant les problèmes établis, les controverses non tranchées et les raisons de défiance électorale documentées. Aucune recommandation de vote et aucun verdict global préétabli.
 
 ### G. Inégalités, ultra-richesse et contribution fiscale effective
 
