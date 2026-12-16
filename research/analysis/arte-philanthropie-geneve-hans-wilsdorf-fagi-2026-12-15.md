@@ -272,3 +272,82 @@ Le cas FAGI permet désormais de dépasser l'opposition abstraite entre « rempl
 La question de recherche la plus féconde devient celle de la **gouvernance de la transition entre financement exceptionnel et financement durable** : qui décide qu'un projet a atteint son objectif, qui assume ses coûts récurrents, et quelles prestations disparaissent si les financements privés ou exceptionnels s'arrêtent ?
 
 Cette question peut être instruite empiriquement, projet par projet, sans généraliser à partir du seul cas genevois.
+
+
+## 9. Actualisation du portefeuille publié : quinze décisions datées de 2026
+
+Consultation du site officiel de la FAGI le 16 décembre 2026. La liste publique présente quinze projets dont la date de décision est comprise entre le 19 janvier et le 8 juillet 2026. La somme des montants affichés est de **25 536 987 CHF**. Il s'agit d'un calcul effectué à partir des montants publiés projet par projet ; ce total ne constitue ni une preuve de décaissement, ni un état comptable certifié. La page publique ne fournit pas, pour chaque projet, le montant effectivement versé à la date de consultation, les échéanciers de paiement ou les résultats déjà obtenus.
+
+| Projet | Porteur(s) indiqué(s) | Durée | Montant affiché | Décision |
+|---|---|---:|---:|---|
+| International Geneva Peace Fellowship Programme | Interpeace ; Geneva Graduate Institute | 12 mois | 1 087 000 CHF | 19 janvier 2026 |
+| Exploring collaborative paths for bigger impact on peace | Interpeace ; Kofi Annan Foundation | 48 mois | 1 600 000 CHF | 19 janvier 2026 |
+| Geneva Legal Tech Accelerator | Switzerland for UNHCR | 24 mois | 2 076 954 CHF | 19 janvier 2026 |
+| Strengthening Geneva’s Science-Policy Ecosystem | UNU Centre for Policy Research | 12 mois | 267 955 CHF | 19 janvier 2026 |
+| SUREAL–WMO collaboration for automated data collection | Organisation météorologique mondiale, avec SUREAL | 12 mois | 380 606 CHF | 19 janvier 2026 |
+| UNIDIR Centre of Excellence on AI, Peace and Security | UNIDIR | 48 mois | 4 186 000 CHF | 6 mars 2026 |
+| Adapting with accountability: humanitarian Geneva and AI | Switzerland for UNHCR | 24 mois | 1 233 578 CHF | 18 mars 2026 |
+| Catalyzing action to end hunger and malnutrition | Shamba Centre for Food & Climate | 12 mois | 449 954 CHF | 27 avril 2026 |
+| Transformer une crise en opportunité : réinventer l'écosystème humanitaire genevois | Norwegian Refugee Council / Hub Humanitaire | 42 mois | 1 708 895 CHF | 27 avril 2026 |
+| Operationalizing UN80 “Expertise on Demand” | Union internationale des télécommunications, avec le PNUD | 6 mois | 300 000 CHF | 8 juin 2026 |
+| Global Alliance for Human Rights | Haut-Commissariat des Nations unies aux droits de l'homme | 36 mois | 4 481 710 CHF | 8 juin 2026 |
+| Adapter l’architecture de la paix de Genève dans un monde fracturé | Centre pour le dialogue humanitaire | 36 mois | 1 500 000 CHF | 8 juin 2026 |
+| Initiative genevoise pour l’innovation dans la prévention du VIH | International AIDS Society, Medicines Patent Pool et HUG | 42 mois | 3 000 000 CHF | 8 juin 2026 |
+| Renforcer les capacités géospatiales de la Genève internationale | UNITAR / United Nations Satellite Centre | 24 mois | 2 497 685 CHF | 8 juillet 2026 |
+| The Bridge: Business and Human Rights Dialogue | Geneva Center for Business and Human Rights ; Service international des droits de l'homme | 18 mois | 766 650 CHF | 8 juillet 2026 |
+| **Total des quinze montants affichés** | | | **25 536 987 CHF** | |
+
+Source : site officiel de la FAGI, rubrique « Projets soutenus », source SOURCE-FAGI-WEBSITE-PROJECTS-GOVERNANCE-2026.
+
+### 9.1. Une typologie fonctionnelle du portefeuille
+
+La lecture des descriptifs permet de distinguer plusieurs fonctions, qui peuvent se chevaucher :
+
+- **Transformation numérique et capacités IA** : formation à l'IA, outils juridiques, automatisation de données, gouvernance de l'IA, usages humanitaires et outils géospatiaux.
+- **Mutualisation et restructuration organisationnelle** : partage de locaux et de fonctions support, services communs, coopération entre organisations, mécanismes d'expertise mutualisée.
+- **Production et circulation de connaissances** : interface science-politique, données météorologiques et hydrologiques, analyse géospatiale, recherche sur la paix et la sécurité.
+- **Coordination et diplomatie** : bourses pour les métiers de la paix, dialogues interétatiques, participation de pays francophones et du Sud global aux processus multilatéraux.
+- **Action thématique internationale** : droits humains, prévention du VIH, sécurité alimentaire et nutrition.
+
+Cette typologie est une classification analytique des objectifs affichés, non une évaluation indépendante de la pertinence ou des résultats des projets.
+
+### 9.2. Ce que ce portefeuille suggère — et ce qu'il ne prouve pas
+
+Trois observations peuvent être formulées avec prudence.
+
+1. **La logique de financement est principalement transformationnelle.** Plusieurs projets visent des infrastructures communes, des outils, des capacités ou de nouveaux modèles de coopération, plutôt que le financement récurrent des activités ordinaires. Cela correspond aux critères publics de la FAGI et à la présentation qu'en donne le Conseil d'Etat. Il reste à vérifier si les projets sont réellement additionnels et si les dépenses courantes ne sont pas indirectement déplacées vers les budgets des bénéficiaires.
+2. **L'IA constitue un axe transversal visible.** Elle apparaît dans les projets de formation, de services juridiques, d'action humanitaire et de gouvernance de la paix et de la sécurité. La liste ne permet pas de savoir si les outils seront interopérables, réutilisables, évalués indépendamment, ni si les gains annoncés se traduiront par une baisse nette des coûts ou une amélioration des services.
+3. **La stratégie vise aussi la consolidation de Genève comme écosystème institutionnel.** Les projets de mutualisation, de formation, de diplomatie et de capacités analytiques peuvent renforcer l'attractivité du territoire et la coopération entre organisations. Mais l'indicateur « renforcer la Genève internationale » ne se confond pas avec l'amélioration de résultats pour les populations concernées par les mandats de ces organisations.
+
+Il serait donc prématuré de qualifier l'ensemble du portefeuille de simple sauvetage budgétaire des organisations internationales, tout comme il serait excessif d'y voir déjà une transformation systémique réussie.
+
+### 9.3. Une question de périmètre et de cohérence des chiffres
+
+Le site de la FAGI présente quinze décisions datées de 2026 à la date de consultation, alors que des documents parlementaires antérieurs donnent d'autres photographies : 15 projets validés au 28 mai 2026, puis une réponse gouvernementale de novembre 2026 mentionnant 24 projets ayant déjà bénéficié de fonds. Ces chiffres ne sont pas nécessairement contradictoires : ils peuvent renvoyer à des dates d'extraction, à des catégories de projets ou à des périmètres différents. Ils ne doivent toutefois pas être fusionnés sans tableau de suivi permettant d'identifier chaque projet, sa date de décision, son contrat, ses engagements et ses paiements.
+
+### 9.4. Une question de redevabilité et d'évaluation
+
+Pour chacun des projets, la documentation publique devrait idéalement permettre d'identifier :
+- l'identifiant du projet et le bénéficiaire juridique final, distinct du porteur de projet ;
+- le montant autorisé, le montant contracté, les tranches dues et les paiements effectivement réalisés ;
+- les objectifs initiaux, indicateurs, valeurs de référence et cibles ;
+- les rapports narratifs et financiers annuels, ainsi que les évaluations externes éventuelles ;
+- les coûts de fonctionnement ou de maintenance après la fin de la subvention ;
+- les cofinancements, apports en nature et contributions d'autres bailleurs ;
+- les éventuels transferts de dépenses vers les budgets ordinaires des organisations.
+
+Les règles publiées prévoient un rapport narratif et financier assorti d'indicateurs, ainsi que la possibilité d'une évaluation externe décidée par le Conseil. Elles ne démontrent pas que ces rapports ou évaluations sont systématiquement rendus publics. Il faut donc distinguer redevabilité envers la fondation, contrôle financier, évaluation d'impact et transparence envers le public.
+
+### 9.5. Hypothèse de recherche à tester : l'effet de falaise après cinq ans
+
+La durée statutaire de la FAGI est limitée à cinq ans, tandis que plusieurs projets soutenus durent de trois à quatre ans et peuvent créer des outils, des équipes ou des services nécessitant une maintenance ultérieure. Cela ouvre une question institutionnelle concrète : **qui reprend la charge financière, la gouvernance et la responsabilité des capacités créées lorsque la FAGI cesse ses activités ?**
+
+Il faut distinguer au moins quatre scénarios :
+- transfert explicite à un budget public ou à une organisation bénéficiaire ;
+- reprise par plusieurs organisations dans un mécanisme mutualisé ;
+- financement récurrent par d'autres bailleurs ;
+- arrêt du service ou perte des capacités faute de financement.
+
+L'existence d'un financement initial ne permet pas de présumer lequel de ces scénarios se réalisera. Les contrats et rapports de suivi devraient permettre de vérifier si cette transition est prévue dès la conception des projets.
+
+**Conclusion provisoire actualisée :** la liste des projets renforce l'intérêt de traiter la FAGI comme un cas de gouvernance des transformations institutionnelles financées par un véhicule public-privé. L'enjeu n'est pas seulement de savoir qui donne l'argent, mais qui définit les priorités, qui contrôle l'exécution, qui bénéficie effectivement des capacités créées et qui en assume les coûts après la période de financement.
