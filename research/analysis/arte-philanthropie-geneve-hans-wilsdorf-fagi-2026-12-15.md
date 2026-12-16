@@ -297,7 +297,7 @@ Consultation du site officiel de la FAGI le 16 décembre 2026. La liste publique
 | The Bridge: Business and Human Rights Dialogue | Geneva Center for Business and Human Rights ; Service international des droits de l'homme | 18 mois | 766 650 CHF | 8 juillet 2026 |
 | **Total des quinze montants affichés** | | | **25 536 987 CHF** | |
 
-Source : site officiel de la FAGI, rubrique « Projets soutenus », source SOURCE-FAGI-WEBSITE-PROJECTS-GOVERNANCE-2026.
+Sources : site officiel de la FAGI, rubrique « Projets soutenus », source SOURCE-FAGI-WEBSITE-PROJECTS-GOVERNANCE-2026 ; réponse du Conseil d’Etat Q 4149-A du 28 octobre 2026, source SOURCE-GENEVA-Q4149A-FAGI-2026.
 
 ### 9.1. Une typologie fonctionnelle du portefeuille
 
