@@ -522,3 +522,63 @@ Le programme d'IA pose notamment une question distributive : si les outils augme
 - Interpeace, [première cohorte du International Geneva Peace Fellowship](https://www.interpeace.org/2026/), 1er septembre 2026 (SOURCE-INTERPEACE-GENEVA-PEACE-FELLOWSHIP-2026).
 - Interpeace, [présentation du programme](https://www.interpeace.org/international-geneva-peace-fellowship-programme/).
 - Geneva Solutions, Paula Dupraz-Dobias, [An AI apprenticeship programme seeks to empower international agency staff amid job cuts](https://genevasolutions.news/science-tech/an-ai-apprenticeship-programme-seeks-to-empower-international-agency-staff-amid-job-cuts), 26 novembre 2026, mise à jour le 7 décembre (SOURCE-GENEVA-SOLUTIONS-DIPLO-AI-APPRENTICESHIP-2026).
+
+## 13. Geneva Legal Tech Accelerator : lancement documenté, résultats encore non établis
+
+### 13.1. Financement et périmètre annoncé
+
+La FAGI indique que le *Geneva Legal Tech Accelerator: Empowering In-House Legal Innovation for Humanitarian and International Organizations* est porté par Switzerland for UNHCR, sur 24 mois, pour un montant de **2 076 954 CHF**. La décision de financement date du 19 janvier 2026. Le périmètre annoncé vise les équipes juridiques du HCR, de l’OIM et du Centre du commerce international (ITC), avec une intégration progressive d’autres organisations genevoises. Les moyens annoncés sont la formation pratique et le développement de cas d’usage concrets. (SOURCE-GENEVA-SOLUTIONS-DIPLO-AI-APPRENTICESHIP-2026 ; source FAGI officielle, voir références ci-dessous.)
+
+Une communication de l’ITC datée du 6 juillet 2026 confirme le lancement par le HCR en collaboration avec l’ITC et l’OIM. Elle présente l’initiative comme une plateforme pour améliorer les processus internes, la gestion des risques et l’usage des technologies juridiques par les équipes internes. Une publication institutionnelle de l’ITC confirme également le lancement conjoint. (SOURCE-ITC-GENEVA-LEGAL-TECH-ACCELERATOR-2026 ; SOURCE-ITC-LINKEDIN-GLTA-LAUNCH-2026.)
+
+### 13.2. Ce que les traces publiques permettent d’affirmer
+
+À la date de cette actualisation, les éléments publics retrouvés établissent :
+
+- l’existence d’un financement FAGI identifié et son montant annoncé ;
+- le lancement du dispositif avec trois organisations fondatrices : HCR, OIM et ITC ;
+- l’existence d’un projet de coopération entre équipes juridiques, inscrit dans le contexte de l’initiative ONU80 ;
+- l’intention de mobiliser des outils d’IA et de technologie juridique, des formations pratiques et des cas d’usage ;
+- la volonté affichée d’influencer les workflows juridiques au-delà de simples tâches de revue documentaire, selon les communications des responsables du projet.
+
+Ces éléments attestent le démarrage institutionnel et la structuration du partenariat. Ils ne démontrent pas encore que des outils sont déployés à l’échelle des trois organisations, qu’ils sont utilisés régulièrement, ni qu’ils produisent des gains nets mesurables.
+
+### 13.3. Une ambiguïté à ne pas effacer : efficacité juridique interne et bénéfices pour les mandants
+
+Les communications publiques associent parfois l’amélioration des opérations juridiques internes à des bénéfices plus larges, notamment l’extension des opportunités et la réduction des obstacles pour les petites entreprises. Or, le lien causal entre ces niveaux doit être explicité :
+
+1. **Réalisation technique et organisationnelle :** formation, cartographie des processus, prototypes, intégrations, procédures et outils effectivement mis en service.
+2. **Résultats pour les équipes juridiques :** délais de traitement, qualité des analyses, cohérence des avis, gestion des risques, charge de travail et satisfaction des utilisateurs.
+3. **Résultats pour les organisations et leurs mandants :** décisions plus rapides ou plus sûres, réduction des coûts, meilleure capacité de conseil et, le cas échéant, accès facilité aux services ou opportunités pour les publics concernés.
+
+Une amélioration du premier ou du deuxième niveau ne prouve pas automatiquement un effet au troisième. L’annonce de l’ITC évoque les petites entreprises, mais les informations publiques consultées ne montrent pas qu’elles utilisent directement les outils de l’accélérateur ni qu’un indicateur d’accès ou d’opportunité a déjà évolué. Cette distinction doit rester explicite dans toute synthèse.
+
+### 13.4. Grille d’évaluation adaptée aux opérations juridiques
+
+Pour dépasser le décompte des formations et des prototypes, les rapports futurs devraient permettre d’examiner :
+
+- **Adoption :** nombre d’équipes et d’utilisateurs actifs, fréquence d’usage, part des dossiers concernés, taux d’abandon et maintien de l’usage après la phase pilote.
+- **Qualité juridique :** exactitude des références et citations, taux d’erreurs matérielles, omissions, cohérence entre juristes, traçabilité, reproductibilité et proportion de sorties nécessitant une correction substantielle.
+- **Performance nette :** temps total par dossier, délais de cycle, coût complet (licences, intégration, contrôle humain, sécurité, maintenance), volume traité et complexité des dossiers. Un gain de temps déclaré ne suffit pas si le contrôle et la correction déplacent simplement le travail.
+- **Gestion du risque :** confidentialité du secret professionnel et des informations protégées, données personnelles et sensibles, localisation et conservation des données, contrôle des accès, journaux d’audit, sous-traitants, réutilisation des données pour l’entraînement, incidents et mécanismes de recours.
+- **Effets sur le travail :** transformation des tâches, autonomie professionnelle, apprentissage des juristes, charge cognitive, évolution des effectifs et répartition des gains de productivité.
+- **Mutualisation :** nombre d’organisations réellement intégrées, standards et composants réutilisables, gouvernance commune, partage de connaissances, coûts évités et dépendances créées.
+- **Pérennité :** coûts récurrents, financement après les 24 mois, propriété et portabilité des outils, documentation, réversibilité des fournisseurs et capacité des équipes à maintenir les systèmes.
+- **Effets pour les bénéficiaires finaux :** uniquement si un mécanisme est démontré entre le workflow juridique et un résultat observable pour les mandants ou les publics servis.
+
+Les comparaisons avant/après devraient contrôler la nature et le volume des dossiers, les changements d’effectifs, les réorganisations, la complexité juridique et les évolutions réglementaires. Lorsque c’est possible, des équipes ou catégories de dossiers comparables non encore équipées permettraient de mieux isoler les effets du dispositif.
+
+### 13.5. Lecture critique du modèle de financement
+
+Le projet est un cas utile pour étudier une philanthropie qui finance des capacités institutionnelles et une infrastructure de coopération, plutôt qu’un don ponctuel à une association. La question centrale n’est pas seulement de savoir si les outils fonctionnent, mais si le financement crée une capacité durable et partageable ou subventionne temporairement des fonctions internes qui devront ensuite être financées par les organisations bénéficiaires.
+
+Le financement par la FAGI ne permet pas, à lui seul, de conclure à une économie publique ou privée nette : il faudrait connaître les contributions en nature des organisations, les coûts récurrents, les licences et prestations externes, les économies effectivement réalisées, ainsi que la répartition des bénéfices entre les trois organisations. Il faut également distinguer les économies générales revendiquées par le HCR dans le cadre de sa stratégie « Deliver Better » des résultats propres à l’accélérateur : les communications du responsable de Switzerland for UNHCR mentionnent 110 M USD d’économies du HCR en 2025, mais ne permettent pas de les attribuer au projet. (SOURCE-UNHCR-LEGAL-TECH-ACCELERATOR-LAUNCH-POST-2026.)
+
+**Conclusion provisoire :** le Geneva Legal Tech Accelerator a dépassé le stade de la simple annonce de financement : le partenariat HCR–OIM–ITC a été publiquement lancé en 2026. En revanche, les traces consultées restent des communications de lancement et de cadrage. Elles ne constituent pas encore une preuve de déploiement opérationnel à grande échelle, de productivité nette, de qualité juridique, de sécurité, d’additionnalité ou de bénéfice pour les petites entreprises et autres publics finaux.
+
+### 13.6. Références supplémentaires
+
+- FAGI, [liste officielle des projets soutenus](https://fagi.org/fr/), fiche Geneva Legal Tech Accelerator (financement, durée, porteur, périmètre).
+- ITC, [L’ITC se joint à une nouvelle initiative qui vise à tirer parti de l’IA au sein des services juridiques des Nations Unies](https://www.intracen.org/fr/nouvelles-et-evenements/nouvelles/litc-se-joint-a-une-nouvelle-initiative-qui-vise-a-tirer-parti-de), 6 juillet 2026 (SOURCE-ITC-GENEVA-LEGAL-TECH-ACCELERATOR-2026).
+- ITC, [publication institutionnelle annonçant le lancement avec le HCR et l’OIM](https://www.linkedin.com/posts/international-trade-centre_itc-unhcr-the-un-refugee-agency-and-iom-activity-7470854234935160832-nXFG) (SOURCE-ITC-LINKEDIN-GLTA-LAUNCH-2026).
+- Lance Bartholomeusz, [communication sur la création du dispositif et le soutien de la FAGI](https://www.linkedin.com/posts/lance-bartholomeusz-034802ba_moreforrefugees-un80-publicprivatepartnerships-innovation-activity-7450929887663652864-0p0B) (SOURCE-UNHCR-LEGAL-TECH-ACCELERATOR-LAUNCH-POST-2026).
