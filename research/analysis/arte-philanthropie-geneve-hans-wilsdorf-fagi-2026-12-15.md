@@ -420,3 +420,42 @@ La question empirique devient double :
 - Cour des comptes de Genève, [synthèse du rapport n° 211](https://cdc-ge.ch/wp-content/uploads/2026/12/Synthese_CdC_GI-VF.pdf).
 - FAGI, [critères et procédure de suivi des projets](https://fagi.org/fr/).
 - Conseil d'État genevois, [Q 4149-A](https://ge.ch/grandconseil/data/texte/Q04149A.pdf), 28 octobre 2026, pour le nombre de projets ayant bénéficié des fonds.
+
+
+## 11. Premier suivi d'un projet financé : le Centre UNIDIR sur l'IA, la paix et la sécurité
+
+La liste publique de la FAGI attribue au projet *UNIDIR Centre of Excellence on AI, Peace and Security* un montant de **4 186 000 CHF**, pour une durée de 48 mois, avec une décision datée du 6 mars 2026. Le porteur indiqué est l'UNIDIR. Cette donnée décrit le montant affiché et la durée du projet ; elle ne renseigne pas sur les tranches déjà payées ni sur les dépenses engagées.
+
+### 11.1. Une trace publique de mise en œuvre
+
+L'UNIDIR indique avoir lancé son Centre d'excellence en juin 2026. La plateforme articule trois fonctions : production et synthèse de connaissances, dialogue multiacteurs et traduction de principes en pratiques par la formation, le renforcement des capacités et des outils opérationnels.
+
+Un événement public organisé le 20 novembre 2026, intitulé *Six months into UNIDIR’s Centre of Excellence on AI, Peace and Security*, annonce un point d'étape sur les activités en cours, les jalons de projets pluriannuels, les publications et les événements. La page décrit également le Forum du Centre comme un espace de dialogue ouvert aux États et à une communauté multiacteurs.
+
+Cela constitue une **trace vérifiable de lancement, d'activité et de structuration institutionnelle**. Ce n'est pas encore une évaluation des résultats du financement FAGI. Les pages publiques consultées ne ventilent pas les activités selon leur source de financement et ne donnent pas de comparaison entre objectifs initiaux, cibles, dépenses et résultats atteints.
+
+### 11.2. Grille d'évaluation à appliquer à ce cas
+
+| Niveau | Questions empiriques | Exemples d'indicateurs à rechercher — non attestés à ce stade |
+|---|---|---|
+| Réalisation | Le Centre et son Forum sont-ils opérationnels ? | Publications effectivement produites, événements tenus, organisations participantes, formations délivrées. |
+| Inclusion | La participation dépasse-t-elle les acteurs déjà dominants ? | Répartition géographique et institutionnelle des participants, représentation des pays à revenu faible ou intermédiaire, participation de la société civile et du monde académique. |
+| Qualité des productions | Les travaux sont-ils réutilisables et méthodologiquement solides ? | Revue externe, transparence des méthodes, accès aux ressources, diversité des perspectives et actualisation des analyses. |
+| Résultats institutionnels | Les échanges modifient-ils les pratiques ou les processus ? | Références aux travaux du Centre dans des documents officiels, adoption d'outils ou de recommandations, coopérations poursuivies au-delà des événements. |
+| Additionnalité | Le financement FAGI a-t-il permis une capacité qui n'aurait pas existé autrement ? | Budget contrefactuel, cofinancements, postes et activités additionnels, comparaison avec les ressources antérieures de l'UNIDIR. |
+| Pérennité | La capacité survivra-t-elle à la subvention ? | Plan de financement après 48 mois, contributions récurrentes, coûts de maintenance, gouvernance et engagements des partenaires. |
+
+### 11.3. Ce que ce cas permet déjà de conclure
+
+- Le projet a dépassé le stade de la seule annonce : le Centre a été lancé et des activités publiques sont organisées.
+- La création d'une plateforme durable et d'un Forum multiacteurs correspond à un investissement dans une capacité institutionnelle, et pas uniquement à une série d'événements.
+- Les informations publiques disponibles ne permettent pas encore de déterminer la part exacte de ces activités attribuable à la subvention FAGI.
+- Ni la tenue d'événements, ni la création d'une plateforme, ni le nombre de publications ne suffisent à démontrer une amélioration de la gouvernance internationale de l'IA ou une influence effective sur les pratiques des États.
+
+**Conclusion provisoire :** ce premier cas confirme qu'un suivi public de certaines réalisations est possible, mais aussi que la traçabilité entre financement, livrables et résultats demeure incomplète dans les informations consultées. Il fournit un protocole réutilisable pour examiner les autres projets FAGI sans confondre communication institutionnelle, réalisation et impact.
+
+### 11.4. Références
+
+- FAGI, [projets soutenus](https://fagi.org/fr/), fiche du Centre UNIDIR.
+- UNIDIR, [Centre of Excellence on AI, Peace and Security](https://unidir.org/unidir-centre-of-excellence-on-ai-peace-and-security/).
+- UNIDIR, [Six months into the Centre of Excellence](https://unidir.org/event/six-months-into-unidirs-centre-of-excellence-on-ai-peace-and-security/), 20 novembre 2026.
