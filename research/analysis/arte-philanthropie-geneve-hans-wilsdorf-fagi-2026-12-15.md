@@ -459,3 +459,66 @@ Cela constitue une **trace vérifiable de lancement, d'activité et de structura
 - FAGI, [projets soutenus](https://fagi.org/fr/), fiche du Centre UNIDIR.
 - UNIDIR, [Centre of Excellence on AI, Peace and Security](https://unidir.org/unidir-centre-of-excellence-on-ai-peace-and-security/) (`SOURCE-UNIDIR-AI-PEACE-SECURITY-CENTRE-2026`).
 - UNIDIR, [Six months into the Centre of Excellence](https://unidir.org/event/six-months-into-unidirs-centre-of-excellence-on-ai-peace-and-security/), 20 novembre 2026 (`SOURCE-UNIDIR-AI-PEACE-SECURITY-SIX-MONTHS-2026`).
+
+
+## 12. Deuxième et troisième traces de mise en œuvre : bourses pour la paix et apprentissage de l'IA
+
+Deux projets du portefeuille permettent désormais de documenter des réalisations à partir de sources publiées par les porteurs et d'un reportage indépendant. Les sources restent de nature différente : communication institutionnelle d'un côté, reportage journalistique de l'autre. Elles ne fournissent pas encore une évaluation indépendante de l'impact.
+
+### 12.1. International Geneva Peace Fellowship Programme
+
+La FAGI affiche un financement de **1 087 000 CHF**, sur douze mois, pour un programme porté conjointement par Interpeace et le Geneva Graduate Institute. Le projet prévoit dix bourses de neuf mois, des placements au sein d'institutions genevoises, du mentorat, des ateliers et des travaux collaboratifs.
+
+Interpeace indique que la première cohorte a été accueillie à Genève le 1er septembre 2026. Dix fellows ont été sélectionnés parmi **6 063 candidatures**. Les profils annoncés couvrent l'Afrique, l'Amérique latine, les Caraïbes, l'Amérique du Nord, l'Asie de l'Est et le Moyen-Orient. Les participants doivent travailler avec des partenaires de l'écosystème genevois, dont la Fédération internationale des Sociétés de la Croix-Rouge et du Croissant-Rouge, la Kofi Annan Foundation, le Conseil œcuménique des Églises et CIVIC.
+
+**Ce qui est vérifiable :** existence de la cohorte, nombre de fellows, volume de candidatures déclaré par Interpeace, calendrier résidentiel et partenariats annoncés.
+
+**Ce qui ne l'est pas encore :** qualité des travaux produits, trajectoires professionnelles après le programme, maintien des réseaux de coopération, contribution à des processus de paix ou effet durable sur la capacité de Genève à conduire une diplomatie de paix. Dix bénéficiaires et 6 063 candidatures sont des indicateurs de sélection et d'attractivité du programme, pas des indicateurs d'impact sur la paix.
+
+Il faudra également analyser la sélection : critères et pondérations, répartition géographique et de genre, profils socio-professionnels, coût complet par fellow, nature des placements et répartition des responsabilités entre partenaires. Les informations disponibles ne suffisent pas à évaluer la représentativité de la cohorte par rapport à l'ensemble des professionnels susceptibles de candidater.
+
+### 12.2. AI Apprenticeship de Diplo Geneva : un cas d'usage et une tension sur le travail
+
+La FAGI affiche un montant de **1 253 056 CHF**, sur 24 mois, pour le projet AI Apprenticeship porté par Diplo Geneva. Le projet vise à former 100 à 150 employés d'organisations internationales à l'IA et à développer des outils répondant à leurs besoins.
+
+Un reportage de Geneva Solutions, publié le 26 novembre et mis à jour le 7 décembre 2026, apporte des éléments concrets sur la première formation de dix semaines. Il décrit notamment :
+
+- un outil, TradeMap Navigator, développé par une analyste du Centre du commerce international (ITC), destiné à faciliter l'accès à des informations issues de la base statistique de l'organisation ; l'article indique que cette base compte environ deux millions d'utilisateurs potentiels, ce qui ne signifie pas que l'outil lui-même en compte déjà autant ;
+- un agent d'information RH conçu par un participant de la Fédération internationale des Sociétés de la Croix-Rouge et du Croissant-Rouge ;
+- un assistant linguistique construit par une participante travaillant à l'Organisation météorologique mondiale.
+
+Le reportage décrit également une tension institutionnelle : ces formations interviennent alors que plusieurs organisations réduisent leurs effectifs et demandent aux équipes restantes d'absorber une charge de travail accrue. Des représentants du personnel expriment des craintes concernant la substitution de tâches, la suppression de postes juniors et la protection des données. D'autres témoignages soulignent au contraire que les outils peuvent augmenter les capacités des salariés et réduire les tâches répétitives.
+
+Ces témoignages ne démontrent ni que le programme FAGI provoque des suppressions d'emplois, ni que les outils se substituent effectivement aux salariés. Ils montrent que l'adoption de l'IA s'inscrit dans un contexte de restructuration et que les effets distributifs du programme ne peuvent être évalués à partir du seul nombre de personnes formées.
+
+### 12.3. Questions d'évaluation spécifiques à l'AI Apprenticeship
+
+Pour chaque outil issu de la formation, il faudrait mesurer :
+
+- **Usage réel :** nombre d'utilisateurs actifs, fréquence, taux d'abandon, diversité des équipes utilisatrices.
+- **Qualité :** taux d'erreur, robustesse, vérification humaine, traçabilité des sources et conséquences des erreurs.
+- **Productivité nette :** temps économisé après prise en compte du contrôle, de la maintenance, des incidents et de la formation.
+- **Distribution des gains :** temps libéré pour les salariés, intensification des objectifs, modification des tâches, évolution des effectifs et des compétences.
+- **Sécurité et gouvernance :** classification des données, hébergement, contrôle d'accès, auditabilité, dépendance à des fournisseurs et respect des règles internes.
+- **Pérennité :** coût de maintenance, documentation, transfert de compétences, réversibilité et financement après le programme.
+
+Les évaluations devraient comparer, lorsque cela est possible, des équipes et tâches similaires avant et après l'introduction des outils, en tenant compte des restructurations concomitantes. Une simple comparaison du temps déclaré avant/après serait insuffisante si les volumes de travail, les effectifs et les types de tâches changent simultanément.
+
+### 12.4. Lecture transversale : l'innovation peut être additionnelle sans être neutre
+
+Les deux projets illustrent des mécanismes distincts :
+
+- le Fellowship investit dans du capital humain, des réseaux et des capacités relationnelles ;
+- l'AI Apprenticeship investit dans des compétences et des outils susceptibles de transformer les processus de travail.
+
+Dans les deux cas, la question de l'additionnalité ne se limite pas à savoir si une activité nouvelle a été créée. Il faut également demander qui capte les bénéfices, qui supporte les coûts et les risques, et si les capacités nouvelles deviennent accessibles à d'autres acteurs ou restent concentrées dans les organisations les mieux dotées.
+
+Le programme d'IA pose notamment une question distributive : si les outils augmentent la productivité, les gains se traduisent-ils par une amélioration des conditions de travail et de la qualité des services, ou principalement par des économies d'effectifs et une intensification du travail ? Les sources disponibles ne permettent pas encore de trancher.
+
+**Conclusion provisoire :** trois projets FAGI disposent désormais de traces publiques de réalisation (Centre UNIDIR, Peace Fellowship et AI Apprenticeship). Ces traces documentent des lancements, des cohortes, des activités et des prototypes. Elles ne constituent pas encore une preuve de résultats systémiques, d'additionnalité nette ou de pérennité financière.
+
+### 12.5. Références supplémentaires
+
+- Interpeace, [première cohorte du International Geneva Peace Fellowship](https://www.interpeace.org/2026/), 1er septembre 2026 (SOURCE-INTERPEACE-GENEVA-PEACE-FELLOWSHIP-2026).
+- Interpeace, [présentation du programme](https://www.interpeace.org/international-geneva-peace-fellowship-programme/).
+- Geneva Solutions, Paula Dupraz-Dobias, [An AI apprenticeship programme seeks to empower international agency staff amid job cuts](https://genevasolutions.news/science-tech/an-ai-apprenticeship-programme-seeks-to-empower-international-agency-staff-amid-job-cuts), 26 novembre 2026, mise à jour le 7 décembre (SOURCE-GENEVA-SOLUTIONS-DIPLO-AI-APPRENTICESHIP-2026).
