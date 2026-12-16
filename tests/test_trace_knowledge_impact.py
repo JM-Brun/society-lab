@@ -103,7 +103,8 @@ class SourceImpactTracingTests(unittest.TestCase):
             "DATASET": [{"id": "DATASET-A", "title": "Dataset A", "source_ids": ["SOURCE-A"]}],
             "CLAIM": [
                 {"id": "CLAIM-A", "statement": "Claim A", "source_verifications": [{"source_id": "SOURCE-A"}]},
-                {"id": "CLAIM-B", "statement": "Claim B", "study_ids": ["STUDY-A"], "dataset_ids": ["DATASET-A"]},
+                {"id": "CLAIM-B", "statement": "Claim B", "study_ids": ["STUDY-A"]},
+                {"id": "CLAIM-C", "statement": "Claim C", "hypothesis_ids": ["HYPOTHESIS-A"]},
             ],
             "HYPOTHESIS": [{"id": "HYPOTHESIS-A", "statement": "Hypothesis A", "supporting_study_ids": ["STUDY-A"]}],
             "DOSSIER": [{
@@ -125,10 +126,15 @@ class SourceImpactTracingTests(unittest.TestCase):
         report = build_impact_report(self.registries, self.graph, self.syntheses, "SOURCE-A")
         self.assertEqual({x["id"] for x in report["records"]["STUDY"]}, {"STUDY-A"})
         self.assertEqual({x["id"] for x in report["records"]["DATASET"]}, {"DATASET-A"})
-        self.assertEqual({x["id"] for x in report["records"]["CLAIM"]}, {"CLAIM-A", "CLAIM-B"})
+        self.assertEqual({x["id"] for x in report["records"]["CLAIM"]}, {"CLAIM-A", "CLAIM-B", "CLAIM-C"})
         self.assertEqual({x["id"] for x in report["records"]["HYPOTHESIS"]}, {"HYPOTHESIS-A"})
         self.assertEqual({x["id"] for x in report["records"]["DOSSIER"]}, {"DOSSIER-A"})
         self.assertEqual(report["syntheses"][0]["synthesis_id"], "SYNTHESIS-A")
+
+    def test_claims_linked_to_impacted_hypotheses_are_included(self):
+        report = build_impact_report(self.registries, self.graph, self.syntheses, "SOURCE-A")
+        claims = {item["id"] for item in report["records"]["CLAIM"]}
+        self.assertIn("CLAIM-C", claims)
 
     def test_source_verifications_are_only_source_dependencies_for_claims(self):
         registries = {
@@ -181,6 +187,22 @@ class SourceImpactTracingTests(unittest.TestCase):
         report = build_impact_report(self.registries, self.graph, self.syntheses, "SOURCE-A")
         self.assertEqual({x["id"] for x in report["graph_edges"]}, {"REL-A", "REL-DOMAIN"})
         self.assertNotIn("DOMAIN", report["records"])
+
+    def test_dossier_concept_associations_do_not_create_source_impact(self):
+        registries = {
+            **self.registries,
+            "DOSSIER": [{
+                "id": "DOSSIER-CONTEXT",
+                "title": "Context-only dossier",
+                "concept_ids": ["CONCEPT-A"],
+                "claim_ids": [],
+                "study_ids": [],
+                "hypothesis_ids": [],
+            }],
+            "CONCEPT": [{"id": "CONCEPT-A", "label": "Concept A"}],
+        }
+        report = build_impact_report(registries, self.graph, self.syntheses, "SOURCE-A")
+        self.assertNotIn("DOSSIER", report["records"])
 
     def test_unknown_source_fails_clearly(self):
         with self.assertRaisesRegex(ValueError, "Unknown source id"):
