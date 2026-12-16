@@ -82,6 +82,7 @@ Chaque sujet de recherche doit disposer d'une synthèse autonome, datée et rév
 ## Documents fondateurs
 
 - [Charte éditoriale et méthode de synthèse](docs/editorial-charter.md)
+- [Portefeuille des bilans de société — feuille de route éditoriale](docs/editorial-bilans-societe-roadmap.md) — sept bilans documentaires, leur maturité, les travaux existants, les dépendances et le contrat commun de synthèse.
 - [Plan de recherche et de consolidation — LFI et Jean-Luc Mélenchon](docs/lfi-melenchon-analysis-workplan.md) — neuf axes, niveaux de responsabilité et protocole documentaire. La [feuille de route de clôture et de synthèse](docs/lfi-melenchon-synthesis-roadmap.md) organise la suite sans recopier le corpus d'investigation conservé dans Wiki Knowledge.
 - [Audit transversal de l'état des connaissances et des synthèses](docs/audit-transversal-etat-des-connaissances.md) — bilan comparatif des dossiers, preuves, synthèses, graphes et priorités de consolidation.
 - [Charte fondatrice](CHARTER.md)
@@ -99,7 +100,7 @@ Chaque sujet de recherche doit disposer d'une synthèse autonome, datée et rév
 
 ## État du projet
 
-Les structures de métadonnées, taxonomie transversale, types de relations et registres sont initialisés. Un premier dossier pilote sur Parcoursup et l'égalité des chances dans l'éducation est en cours ; ses sources et affirmations restent à examiner. Le domaine énergie comprend désormais un dossier de cadrage comparatif et un premier volet quantitatif ; l'harmonisation des données, des coûts et des effets distributifs reste en cours.
+Les structures de métadonnées, taxonomie transversale, types de relations et registres sont initialisés. Les dossiers Parcoursup, SMIC, TIG, The Shift Project et LFI/Mélenchon disposent de bases documentaires à des degrés de maturité différents. Un Commun Accord reste explicitement au stade du suivi et du brouillon tant que l'initiative est en cours ; aucun bilan final n'est revendiqué. Les résultats et limites des autres dossiers restent à consolider selon la feuille de route éditoriale. Le domaine énergie comprend un dossier de cadrage comparatif et un premier volet quantitatif ; l'harmonisation des données, des coûts et des effets distributifs reste en cours.
 
 ## Langue et statut
 
