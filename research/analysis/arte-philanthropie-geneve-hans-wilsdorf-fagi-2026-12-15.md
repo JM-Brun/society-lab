@@ -416,7 +416,7 @@ La question empirique devient double :
 
 ### 10.6. Références
 
-- Cour des comptes de Genève, [Rapport n° 211 — rapport complet](https://cdc-ge.ch/wp-content/uploads/2026/12/Rapport_CdC_GI_VF.pdf), 10 décembre 2026.
+- Cour des comptes de Genève, [Rapport n° 211 — rapport complet](https://cdc-ge.ch/wp-content/uploads/2026/12/Rapport_CdC_GI_VF.pdf), 10 décembre 2026 (`SOURCE-GENEVA-COUR-DES-COMPTES-AUDIT-GI-2026`).
 - Cour des comptes de Genève, [synthèse du rapport n° 211](https://cdc-ge.ch/wp-content/uploads/2026/12/Synthese_CdC_GI-VF.pdf).
 - FAGI, [critères et procédure de suivi des projets](https://fagi.org/fr/).
 - Conseil d'État genevois, [Q 4149-A](https://ge.ch/grandconseil/data/texte/Q04149A.pdf), 28 octobre 2026, pour le nombre de projets ayant bénéficié des fonds.
@@ -457,5 +457,5 @@ Cela constitue une **trace vérifiable de lancement, d'activité et de structura
 ### 11.4. Références
 
 - FAGI, [projets soutenus](https://fagi.org/fr/), fiche du Centre UNIDIR.
-- UNIDIR, [Centre of Excellence on AI, Peace and Security](https://unidir.org/unidir-centre-of-excellence-on-ai-peace-and-security/).
-- UNIDIR, [Six months into the Centre of Excellence](https://unidir.org/event/six-months-into-unidirs-centre-of-excellence-on-ai-peace-and-security/), 20 novembre 2026.
+- UNIDIR, [Centre of Excellence on AI, Peace and Security](https://unidir.org/unidir-centre-of-excellence-on-ai-peace-and-security/) (`SOURCE-UNIDIR-AI-PEACE-SECURITY-CENTRE-2026`).
+- UNIDIR, [Six months into the Centre of Excellence](https://unidir.org/event/six-months-into-unidirs-centre-of-excellence-on-ai-peace-and-security/), 20 novembre 2026 (`SOURCE-UNIDIR-AI-PEACE-SECURITY-SIX-MONTHS-2026`).
