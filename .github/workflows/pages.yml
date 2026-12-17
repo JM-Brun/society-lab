@@ -12,6 +12,10 @@ on:
       - ".github/workflows/pages.yml"
   push:
     branches: [main]
+    paths:
+      - "site/**"
+      - "scripts/validate/validate_public_site.py"
+      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
