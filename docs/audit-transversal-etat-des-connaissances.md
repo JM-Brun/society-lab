@@ -16,6 +16,8 @@ scope:
 **Date de référence : 17 novembre 2026.**  
 **Nature : audit documentaire et éditorial de l'état du dépôt, pas nouvelle revue exhaustive des publications.**
 
+> **Statut documentaire.** Les sections 1 à 6 conservent les constats méthodologiques et transversaux de cette revue. Les sections 7 à 9 sont une photographie technique et opérationnelle datée du 17 novembre 2026 : leurs états de PR, priorités et tableaux ne décrivent pas la situation actuelle et ne doivent plus être maintenus comme un backlog. Pour l'état courant, consulter [la roadmap](roadmap.md) et les issues/PR propriétaires. Les conclusions historiques sont conservées pour leur provenance.
+
 ## 1. Objet et périmètre
 
 Cet audit fait le point sur les sujets déjà travaillés dans Society Lab, la maturité de leurs dossiers et synthèses, les acquis, les lacunes, les améliorations possibles et les priorités de consolidation.
@@ -223,7 +225,7 @@ Exemples de chaînes à développer :
 - Cordon politique → accès aux coalitions → accès à l'exécutif → décisions institutionnelles ; stratégies médiatiques → visibilité → exposition et normalisation éventuelle.
 - Parcoursup → origine sociale et acquis antérieurs → information et vœux → classement et affectation → inscription et trajectoire post-admission.
 
-## 7. État technique et maintenance
+## 7. État technique et maintenance — photographie historique du 17 novembre 2026
 
 L'audit du dépôt a identifié des entrées concaténées dans quatre registres YAML : claims/registry.yml, hypotheses/registry.yml, research/studies/registry.yml et sources/registry.yml. Les séparations ont été corrigées dans la branche de consolidation. Les corrections des registres claims et hypotheses étaient déjà présentes dans la branche de la PR #87 ; celle du registre des études y a également été portée. Les contrôles suivants doivent encore confirmer la cohérence sémantique de l'ensemble des registres et du graphe. Les contrôles suivants doivent encore confirmer la validité de l'ensemble des registres.
 
@@ -256,7 +258,7 @@ Autres points de maintenance :
 - Mettre à jour la feuille de route en fonction des travaux réellement accomplis.
 - Vérifier que les contrôles CI valident le YAML, les schémas, les références, les liens internes et le graphe.
 
-## 8. Plan de consolidation priorisé
+## 8. Plan de consolidation priorisé — photographie historique du 17 novembre 2026
 
 | Priorité | Chantier | Livrable attendu | Condition de clôture |
 |---|---|---|---|
@@ -271,9 +273,9 @@ Autres points de maintenance :
 | P2 | Graphe | Traçabilité des affirmations et contradictions | Relations vérifiées et mécanismes intermédiaires représentés |
 | P2 | Publication | Pages de synthèse lisibles et reliées aux preuves | Parcours lecteur synthèse → affirmation → étude → source fonctionnel |
 
-## 9. Tableau de suivi à maintenir
+## 9. Tableau de suivi historique au 17 novembre 2026
 
-Ce tableau est une photographie qualitative au 17 novembre 2026. Il doit être mis à jour lors de chaque révision substantielle ; il ne constitue pas un score automatique.
+Ce tableau est une photographie qualitative au 17 novembre 2026. Il est conservé comme trace de l'audit initial ; ne pas le mettre à jour comme tableau opérationnel. L'état courant appartient à la roadmap et aux issues propriétaires.
 
 | Sujet | Documentation | Vérification des preuves | Synthèse | Graphe | Prochaine étape |
 |---|---|---|---|---|---|
@@ -285,7 +287,7 @@ Ce tableau est une photographie qualitative au 17 novembre 2026. Il doit être m
 
 ## 10. Règles de mise à jour de cet audit
 
-- Ne modifier un statut qu'après vérification du livrable ou de la preuve correspondante.
+- Cet audit conserve les constats et décisions de sa revue datée ; ne pas y recopier les statuts courants des issues ou des PR.
 - Dater toute révision et indiquer les fichiers, registres ou affirmations concernés.
 - Distinguer les tâches terminées, en cours, bloquées et simplement envisagées.
 - Ne pas confondre « source ajoutée » et « preuve vérifiée ».
