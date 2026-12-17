@@ -8,6 +8,10 @@ Society Lab est un projet documentaire indépendant de compilation critique, de 
 
 Society Lab rassemble des études scientifiques, sociologiques et politiques, des expérimentations déjà publiées, des données, des évaluations, des travaux historiques, des rapports et des débats argumentés. Le but est d'en tirer des bilans compréhensibles, sourcés, non partisans et proportionnés au niveau réel des preuves. Non partisan ne signifie pas fausse équivalence : les arguments sont présentés loyalement, mais leur poids dépend de leur documentation et de leur robustesse. Voir la [charte éditoriale et méthode de synthèse](docs/editorial-charter.md).
 
+## Place dans l'écosystème
+
+Society Lab possède ses dossiers de recherche, registres de preuves, analyses et synthèses sur les enjeux de société. Il examine des travaux et données existants : il ne conduit pas d'expériences originales et ne remplace ni les projets scientifiques spécialisés comme [J-DriftX](https://github.com/JM-Brun/J-DriftX), ni le laboratoire d'apprentissage LLM ([LLM Lab](https://github.com/JM-Brun/llm-lab)). Les sujets retenus pour une publication pédagogique peuvent ensuite être adaptés dans [Knowledge Stories](https://github.com/JM-Brun/knowledge-stories), après vérification indépendante des sources, des droits et du contenu. Ce dépôt reste autonome et ne dépend d'aucune base privée.
+
 ## Trois approches complémentaires
 
 - **Knowledge** — structurer les concepts, institutions, mécanismes et connaissances.
