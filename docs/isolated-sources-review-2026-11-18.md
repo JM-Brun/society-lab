@@ -1,4 +1,6 @@
-# Revue des 25 sources sans relation structurée
+# Revue initiale des 25 sources sans relation structurée
+
+> **Statut documentaire — supersédé par la revue de suivi.** Cette première photographie concluait à zéro arête ajoutée. La revue ultérieure [source-isolation-review-2026-11-18.md](source-isolation-review-2026-11-18.md) a poursuivi le rapprochement, documenté les relations ajoutées et actualisé les sources restant isolées. Conserver ce fichier pour comprendre l'état initial et la méthode, mais ne pas utiliser ses tâches restantes ni son bilan « 0 arête ajoutée » comme état courant.
 
 Date : 18 novembre 2026  
 Périmètre : instantané `main` après la réconciliation #151.  
