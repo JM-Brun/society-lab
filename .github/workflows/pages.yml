@@ -2,8 +2,14 @@ name: Publish Society Lab syntheses
 
 on:
   pull_request:
-    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
+    types: [opened, synchronize, reopened, ready_for_review]
     branches: [main]
+    # A Quarto render is useful only when the public site or its publication
+    # validator changes. Documentation and analysis-code PRs skip this workflow.
+    paths:
+      - "site/**"
+      - "scripts/validate/validate_public_site.py"
+      - ".github/workflows/pages.yml"
   push:
     branches: [main]
   workflow_dispatch:
