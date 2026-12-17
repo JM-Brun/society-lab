@@ -25,7 +25,7 @@ Cette feuille de route organise un portefeuille éditorial. Elle ne crée ni sec
 - Analyse descriptive du millésime 2025 : `research/analysis/parcoursup-2025-results.md`.
 - Protocole reproductible : `research/analysis/parcoursup-2025-protocol.md`.
 - Analyse des rapports des commissions d'examen des vœux : `research/analysis/parcoursup-cev-2026-protocol.md`.
-- Issue #2 fermée après préparation du pipeline ; les résultats descriptifs sont désormais présents sur main. Ne pas reprendre son ancien état de blocage comme état courant.
+- Issue #2 clôturée après exécution de l'analyse descriptive le 20 novembre 2026 ; la [note de résultats](../research/analysis/parcoursup-2025-results.md) et son [manifeste](../data/derived/parcoursup-2025/manifest.json) sont versionnés sur `main`. Cette clôture couvre le livrable descriptif initial, pas les approfondissements du bilan (trajectoires, autocensure, inégalités et critères des commissions). Ne pas reprendre l'ancien état préparatoire de l'issue comme état courant.
 
 **À approfondir**
 1. Contrôler et interpréter les résultats descriptifs sans confondre comptes de vœux, candidats uniques, propositions, admissions et inscriptions.
