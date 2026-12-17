@@ -83,24 +83,20 @@ Chaque sujet de recherche doit disposer d'une synthèse autonome, datée et rév
 - [Synthèse documentaire des stratégies de réponse aux idées antidémocratiques](syntheses/protocole-comparatif-strategies-reponse-idees-antidemocratiques.md)
 - [Modèle réutilisable de synthèse](templates/subject-synthesis.md)
 
-## Documents fondateurs
+## Références de travail
 
-- [Charte éditoriale et méthode de synthèse](docs/editorial-charter.md)
-- [Portefeuille des bilans de société — feuille de route éditoriale](docs/editorial-bilans-societe-roadmap.md) — sept bilans documentaires, leur maturité, les travaux existants, les dépendances et le contrat commun de synthèse.
-- [Plan de recherche et de consolidation — LFI et Jean-Luc Mélenchon](docs/lfi-melenchon-analysis-workplan.md) — neuf axes, niveaux de responsabilité et protocole documentaire. La [feuille de route de clôture et de synthèse](docs/lfi-melenchon-synthesis-roadmap.md) organise la suite sans recopier le corpus d'investigation conservé dans Wiki Knowledge.
-- [Audit transversal de l'état des connaissances et des synthèses](docs/audit-transversal-etat-des-connaissances.md) — bilan comparatif des dossiers, preuves, synthèses, graphes et priorités de consolidation.
-- [Charte fondatrice](CHARTER.md)
-- [Méthodologie](METHODOLOGY.md)
-- [Architecture](docs/architecture.md)
-- [Audit initial du pipeline d'ingestion et de production des connaissances](docs/audit-ingestion-knowledge-pipeline-2026-11.md) — état des lieux des procédures, métadonnées, schémas, extractions, graphes, contrôles et priorités de fiabilisation.
-- [Feuille de route](docs/roadmap.md)
-- [Reprise de session et travail restant — 19 novembre 2026](docs/session-handoff-2026-11-19.md) — état vérifié du dépôt, priorités et séquence de reprise.
-- [Politique des sources](docs/source-policy.md)
-- [Politique de licences](docs/licensing.md)
-- [Prévisions probabilistes](docs/forecasting.md) et [registre des prévisions](forecasts/README.md)
-- [Incertitudes et révisions](docs/uncertainty-and-revisions.md)
-- [Guide de contribution](CONTRIBUTING.md)
-- [Contrat d'intégration inter-dépôts](docs/cross-repository-contract.md)
+| Besoin | Référence |
+|---|---|
+| Comprendre la mission et les principes | [Charte fondatrice](CHARTER.md) · [Méthodologie](METHODOLOGY.md) |
+| Contribuer au dépôt | [Guide de contribution](CONTRIBUTING.md) |
+| Comprendre l'architecture et les objets | [Architecture](docs/architecture.md) · [Métadonnées et nomenclature](docs/metadata-and-naming.md) |
+| Suivre les orientations du projet | [Feuille de route](docs/roadmap.md) · [Portefeuille des bilans de société](docs/editorial-bilans-societe-roadmap.md) |
+| Étudier LFI et Jean-Luc Mélenchon | [Plan de recherche](docs/lfi-melenchon-analysis-workplan.md) · [Plan de synthèse](docs/lfi-melenchon-synthesis-roadmap.md) |
+| Gérer les sources et les licences | [Politique des sources](docs/source-policy.md) · [Politique de licences](docs/licensing.md) |
+| Travailler sur les prévisions et incertitudes | [Prévisions probabilistes](docs/forecasting.md) · [Incertitudes et révisions](docs/uncertainty-and-revisions.md) |
+| Coopérer avec les autres dépôts | [Contrat d'intégration inter-dépôts](docs/cross-repository-contract.md) |
+
+Les audits, inventaires et handoffs datés restent conservés comme preuves historiques dans `docs/`. Ils ne constituent ni des points d'entrée obligatoires ni un état courant du projet : pour les tâches ouvertes, consulter les issues GitHub et leurs documents propriétaires.
 
 ## État du projet
 
