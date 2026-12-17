@@ -42,7 +42,7 @@
 - [x] Sources institutionnelles initiales et références comparatives.
 - [x] Premiers jeux de données identifiés.
 - [x] Premières affirmations et hypothèses enregistrées.
-- [ ] Télécharger et analyser le CSV Parcoursup 2025 ; contrôler les dénominateurs et publier les sorties reproductibles.
+- [x] Télécharger et analyser le CSV Parcoursup 2025 ; contrôler les dénominateurs et publier les sorties reproductibles ([résultats descriptifs](../research/analysis/parcoursup-2025-results.md), [manifeste d'exécution](../data/derived/parcoursup-2025/manifest.json), issue #2 clôturée).
 - [ ] Constituer un corpus stratifié et coder les rapports CEV 2026.
 - [ ] Études indépendantes et données de trajectoires post-admission.
 - [ ] Comparaisons européennes approfondies.
