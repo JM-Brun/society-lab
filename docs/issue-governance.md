@@ -2,7 +2,7 @@
 
 **Statut :** convention versionnée, audit mécanique en lecture seule et revue sémantique humaine documentée.  
 **Référence canonique des labels :** [governance/issue-labels.json](../governance/issue-labels.json).  
-**Issue de suivi :** [#123 — taxonomie et métadonnées de pilotage](https://github.com/JM-Brun/society-lab/issues/123).
+**Issue de mise en place (clôturée le 20 novembre 2026) :** [#123 — taxonomie et métadonnées de pilotage](https://github.com/JM-Brun/society-lab/issues/123).
 
 ## Finalité et axes
 
@@ -46,14 +46,18 @@ Le workflow issue-governance.yml lance un audit hebdomadaire, à la demande et l
 
 Il publie un rapport dans le résumé GitHub Actions. Il est volontairement non destructif : aucune attribution automatique de meta ou de priorité, aucune fermeture et aucune modification d'issue. Les issues de pull request ne sont pas traitées comme des issues ordinaires.
 
-## Revue sémantique périodique\n\nLa grille, les seuils et le format des comptes rendus sont définis dans [governance/backlog-review.md](../governance/backlog-review.md). La première revue datée est conservée dans [governance/backlog-reviews/2026-11-18.md](../governance/backlog-reviews/2026-11-18.md). La cadence proposée est une revue légère mensuelle et une revue complète trimestrielle. Les alertes ne modifient jamais seules les labels ou l'état des issues. Le champ GitHub `updated_at` n'est pas un indicateur fiable de progrès après un reclassement massif ; les événements substantiels et dates de revue doivent être utilisés.\n\n## Limites connues
+## Revue sémantique périodique
+
+La grille, les seuils et le format des comptes rendus sont définis dans [governance/backlog-review.md](../governance/backlog-review.md). La première revue datée est conservée dans [governance/backlog-reviews/2026-11-18.md](../governance/backlog-reviews/2026-11-18.md). La cadence proposée est une revue légère mensuelle et une revue complète trimestrielle. Les alertes ne modifient jamais seules les labels ou l'état des issues. Le champ GitHub `updated_at` n'est pas un indicateur fiable de progrès après un reclassement massif ; les événements substantiels et dates de revue doivent être utilisés.
+
+## Limites connues
 
 L'automatisation ne peut pas déterminer de façon fiable si meta est justifié, si une priorité est proportionnée, si une issue est obsolète ou si deux demandes sont des doublons. Ces points nécessitent une revue humaine contextualisée. Le contrôle actuel ne constitue pas une synchronisation des définitions de labels vers l'API GitHub ; la synchronisation contrôlée reste une étape distincte.
 
 
-## Feuille de route
+## Travaux complémentaires — clôturés en novembre 2026
 
-Les travaux qui dépassent le premier lot sont suivis séparément :
+Les trois chantiers complémentaires issus de #123 ont été clôturés :
 
 - [#125 — Synchroniser les labels GitHub depuis le référentiel canonique](https://github.com/JM-Brun/society-lab/issues/125) : inventaire, comparaison API, rapport de dérive, dry-run par défaut et application explicite sans suppression.
 - [#126 — Revue sémantique périodique du backlog](https://github.com/JM-Brun/society-lab/issues/126) : justification de meta et des priorités, qualité des objectifs/livrables/critères, fraîcheur, doublons et décisions humaines.
