@@ -3,7 +3,7 @@ title: "LFI et Jean-Luc Mélenchon : les pratiques à l'épreuve des principes"
 document_type: editorial_draft
 status: draft-for-contradictory-review
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-18
 lang: fr
 topics:
   - political-analysis
@@ -17,7 +17,7 @@ related:
 
 # LFI et Jean-Luc Mélenchon : les pratiques à l'épreuve des principes
 
-*Manuscrit de travail — état documentaire au 9 décembre 2026. Cette version est destinée à la relecture contradictoire ; elle n'est pas encore publiée.*
+*Manuscrit de travail — état documentaire au 18 décembre 2026. Cette version est destinée à la relecture contradictoire ; elle n'est pas encore publiée.*
 
 ## Introduction — juger des pratiques, pas coller une étiquette
 
