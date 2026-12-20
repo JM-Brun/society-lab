@@ -108,7 +108,7 @@ Variables d'équilibrage secondaires, à contrôler sans créer des cellules cro
 - apprentissage / voie scolaire ;
 - taille/capacité de la formation, si une variable fiable est disponible.
 
-Pour éviter la surreprésentation des grands établissements, contrôler le nombre de rapports retenus par établissement (UAI) et limiter à trois rapports par UAI dans le tirage initial lorsque le cadre le permet. Si ce plafond entraîne des exclusions disproportionnées ou des strates vides, le documenter et effectuer une analyse de sensibilité sans plafond.
+Pour limiter la concentration de l'échantillon dans quelques établissements sans introduire de plafond qui modifierait les probabilités d'inclusion, utiliser l'UAI comme variable d'équilibrage : dans chaque strate, trier les unités par UAI puis par identifiant de formation, appliquer une permutation aléatoire reproductible de l'ordre des UAI et des unités au sein de chaque UAI, puis effectuer le tirage probabiliste prévu. Cette procédure d'ordre aléatoire ne garantit pas une limite stricte par UAI ; elle permet de contrôler la dispersion sans exclure arbitrairement des unités. Publier le nombre et la part des rapports retenus par UAI et effectuer une analyse de sensibilité descriptive sur la concentration institutionnelle.
 
 ## 7. Tirage et traçabilité
 
@@ -117,14 +117,14 @@ Une fois le cadre et l'accessibilité vérifiés :
 2. définir l'allocation finale et les règles de redistribution ;
 3. tirer aléatoirement sans remise à l'intérieur des strates ;
 4. conserver le générateur, la graine, la date et la version du cadre ;
-5. enregistrer les probabilités d'inclusion `n_h/N_h` lorsque le tirage est probabiliste ;
+5. enregistrer les probabilités d'inclusion : pour un tirage aléatoire simple sans remise dans chaque strate, `pi_i = n_h/N_h` pour chaque unité de la strate ; si une procédure de sélection ou de contrainte supplémentaire est introduite, recalculer les probabilités selon ce plan et ne pas réutiliser automatiquement `n_h/N_h` ;
 6. constituer une liste de réserve ordonnée par strate ;
 7. documenter chaque remplacement et sa raison (rapport inaccessible, session incorrecte, doublon confirmé) ;
 8. ne jamais remplacer silencieusement une formation difficile d'accès par une formation plus commode.
 
 Un tirage aléatoire sur la seule liste des rapports accessibles estime des caractéristiques de cette population accessible, pas nécessairement de l'ensemble des formations. Les formations sans rapport accessible restent indispensables pour décrire le biais de couverture.
 
-Les pondérations ne sont envisageables que si le cadre est suffisamment complet, les probabilités d'inclusion connues et la non-réponse documentée. Elles ne corrigent pas automatiquement un biais de publication non aléatoire.
+Les pondérations de sondage ne sont envisageables que si le cadre est suffisamment complet, les probabilités d'inclusion connues et la non-réponse documentée. La formule `N_h/n_h` est l'inverse de la probabilité d'inclusion uniquement dans le cas du tirage aléatoire simple sans remise au sein de la strate. Elles ne corrigent pas automatiquement un biais de publication non aléatoire.
 
 ## 8. Fiabilité du codage
 
