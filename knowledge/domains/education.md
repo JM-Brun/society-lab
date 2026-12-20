@@ -1,7 +1,7 @@
 # Éducation — thème de recherche
 
 > **Périmètre :** système éducatif, formation des compétences, orientation, enseignement supérieur, recherche et égalité des chances.  
-> **État au 20 décembre 2026 :** base documentaire structurée ; analyse descriptive Parcoursup 2025 exécutée et documentée ; revue empirique et audit des rapports CEV 2026 encore incomplets.
+> **État au 20 décembre 2026 :** base documentaire structurée ; analyse descriptive Parcoursup 2025 exécutée et documentée ; revue empirique actualisée ; pilote documentaire de 13 rapports CEV 2026 réalisé, sans prétention de représentativité.
 
 Cette page est le point d'entrée thématique du domaine `DOMAIN-EDUCATION`. Elle rassemble les objets du dépôt, explicite les relations principales et identifie les lacunes à combler. Elle ne constitue pas une synthèse de résultats validés.
 
@@ -51,8 +51,9 @@ Les sources institutionnelles sont primaires pour leurs propres données et desc
 - `STUDY-OECD-INTERGEN-EDUCATION-ATTAINMENT-2025` — transmission intergénérationnelle du niveau de diplôme.
 - `STUDY-PARCOURSUP-FORMATION-OPEN-DATA-2025` — analyse descriptive exécutée le 20 novembre 2026 ; résultats, contrôles et limites dans `research/analysis/parcoursup-2025-results.md`.
 - `STUDY-HCSP-PARCOURSUP-2026` — synthèse institutionnelle sur les mécanismes de sélection et les inégalités ; revue ciblée dans `research/analysis/parcoursup-hcsp-2026-review.md`.
+- `STUDY-PARCOURSUP-CEV-PILOT-2026` — audit documentaire pilote de 13 rapports publics ; grille affinée et limites d'inférence dans `research/analysis/parcoursup-cev-2026-pilot.md`.
 
-Les objets sont actuellement au statut de présélection documentaire (`screened`) : cela n'équivaut pas à une revue méthodologique complète.
+Les objets sont actuellement au statut de présélection documentaire (`screened`) : cela n'équivaut pas à une revue méthodologique complète. Le pilote CEV est un test de faisabilité sur échantillon raisonné ; le cadre national des rapports n'a pas encore été inventorié.
 
 ## Jeux de données indexés
 
