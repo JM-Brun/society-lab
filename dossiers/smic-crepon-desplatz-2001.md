@@ -30,7 +30,9 @@ Le traitement n'est donc pas une hausse du SMIC : c'est une réduction de coût 
 - Après nettoyage et appariement BRN-DADS, l'échantillon final compte **87 720 entreprises**, soit environ 30 % du fichier initial.
 - Il comprend 34 371 entreprises industrielles et 53 349 entreprises tertiaires, représentant environ **3,77 millions de salariés**.
 - Les BRN concernent les entreprises dépassant le seuil de chiffre d'affaires de 3,5 millions de francs (seuil 1992) et relevant des bénéfices industriels et commerciaux.
+- Les secteurs agricole, énergétique et financier sont exclus du champ retenu.
 - Les DADS couvrent les employeurs et salariés, hors salariés agricoles et agents de l'État ; leur exploitation statistique est exhaustive à partir de 1993.
+- Le passage de 295 118 entreprises présentes dans les BRN à 87 720 entreprises finales tient aux restrictions de champ, à l'appariement et aux nettoyages statistiques ; l'échantillon final n'est donc pas une couverture exhaustive de l'économie, malgré sa taille.
 
 Les auteurs indiquent que le panel final reflète assez bien l'évolution globale des effectifs, mais avec des écarts sectoriels : dans l'échantillon, l'emploi industriel recule moins que dans les comptes nationaux (−1,2 % contre −2,6 %) et l'emploi tertiaire progresse moins (+2,5 % contre +5,7 %). Le BTP est mieux représenté.
 
@@ -44,7 +46,7 @@ Les entreprises doivent être présentes aux dates nécessaires, en particulier 
 
 Pour chaque entreprise, les auteurs calculent la réduction ex ante du coût moyen du travail qui résulterait de l'application de la législation de 1997 à sa structure de rémunérations de 1994. L'exposition varie de zéro à environ 9,5 % selon la part de salariés à bas salaire ; la moyenne citée dans le commentaire de Sterdyniak est d'environ 1,68 %.
 
-Il n'existe pas un groupe témoin expérimental unique. L'identification repose sur la comparaison des évolutions 1994–1997 entre entreprises bénéficiant ex ante d'intensités différentes d'allègement.
+Il n'existe pas un groupe témoin expérimental unique. Selon le commentaire de L'Horty, 92,8 % des entreprises de l'échantillon, représentant 99 % de l'emploi, bénéficient d'un allègement : l'identification ne repose donc pas sur la comparaison d'entreprises traitées et non traitées, mais sur la variation continue de l'intensité de traitement. Elle repose sur la comparaison des évolutions 1994–1997 entre entreprises bénéficiant ex ante d'intensités différentes d'allègement.
 
 ### Hypothèse centrale
 
@@ -122,7 +124,7 @@ Ils reconnaissent que les prix d'entreprise ne sont pas observés directement ; 
 
 ### 6.1 Yannick L'Horty (commentaire dans le même numéro)
 
-L'Horty souligne la contribution méthodologique de l'étude et la richesse des données employeurs-salariés. Il insiste néanmoins sur la difficulté d'interpréter l'effet global lorsque les entreprises bénéficiaires gagnent des parts de marché au détriment d'entreprises moins bénéficiaires.
+L'Horty souligne la contribution méthodologique de l'étude et la richesse des données employeurs-salariés. Il rappelle toutefois que 92,8 % des entreprises, représentant 99 % de l'emploi de l'échantillon, bénéficient des allègements : il n'existe pratiquement pas de groupe non traité. L'exposition dépend de la part des bas salaires, elle-même liée à la taille et au secteur ; les entreprises davantage exposées ne sont donc pas comparables spontanément aux autres. Il insiste aussi sur la difficulté d'interpréter l'effet global lorsque les entreprises bénéficiaires gagnent des parts de marché au détriment d'entreprises moins bénéficiaires.
 
 Il met en évidence plusieurs problèmes :
 - le panel cylindré 1993–1997 exclut les créations et destructions d'entreprises, qui constituent pourtant un canal important d'ajustement ;

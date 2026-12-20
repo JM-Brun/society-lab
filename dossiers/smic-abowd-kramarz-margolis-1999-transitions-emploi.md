@@ -39,6 +39,8 @@ Le tableau récapitulatif 5 du document fournit aussi des élasticités dites «
 
 La différence d'ordre de grandeur est essentielle : le risque estimé est concentré sur les personnes directement exposées, alors que l'effet moyen rapporté sur la probabilité d'emploi agrégée est beaucoup plus faible dans cette spécification.
 
+**Réserve importante sur l'estimation dite inconditionnelle :** l'équation (4) décompose l'élasticité en deux termes. Comme le SMIC réel augmente pendant toute la période française, les auteurs ne peuvent estimer que le premier terme pour la France ; ils supposent le second égal à zéro (absence d'effet de la hausse du SMIC sur le taux de retour à l'emploi des personnes initialement non employées). Les valeurs de −0,015 pour les hommes et −0,022 pour les femmes dans le tableau 5 sont donc des estimations inconditionnelles construites sous cette hypothèse, et non des effets entièrement identifiés par les données françaises.
+
 L'introduction indique également que les effets sont plus importants chez les jeunes hommes concernés ; les élasticités conditionnelles rapportées pour certains groupes d'âge sont de −3,2 pour les 26–30 ans et −4,3 pour les 31–35 ans. Ces estimations par âge ne doivent pas être généralisées à l'ensemble des jeunes ni interprétées sans leurs erreurs-types et la définition précise des sous-échantillons.
 
 ## 4. Ce que l'identification permet — et ne permet pas
