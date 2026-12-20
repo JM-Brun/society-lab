@@ -3,7 +3,7 @@ id: "SYNTHESIS-SECURITY-TIG-FRANCE"
 title: "Travaux d’intérêt général en France : efficacité, sous-recours et conditions de déploiement"
 domain: "security-justice"
 status: "provisional"
-last_reviewed: "2026-11-18"
+last_reviewed: "2026-12-20"
 related_dossiers:
   - "dossiers/tig-peines-alternatives-incarceration.md"
   - "analysis/tig-research-next-steps.md"
@@ -20,7 +20,7 @@ confidence: "moderate"
 
 Le sous-recours au TIG ne peut pas être expliqué par une cause unique. Le dossier distingue correctement quatre questions souvent confondues : efficacité sur les nouvelles infractions, fonctions de la peine, capacité opérationnelle à exécuter la mesure et efficience économique.
 
-Les données de la Cour des comptes indiquent un coût administratif moyen de 1 862 € par mesure en 2022, inférieur à l'estimation de 2 788 € pour une DDSE. Ce chiffre ne constitue pas un coût complet : les coûts de nombreux organismes d'accueil, des juridictions et partenaires ne sont pas intégrés. Il ne prouve donc ni une économie nette, ni l'absence de charge pour les structures.
+Les données de la Cour des comptes indiquent un coût moyen estimé de 1 862 € par mesure nouvelle suivie en 2022, contre 2 788 € pour une DDSE. Le dénominateur TIG retenu (22 701 mesures) inclut aussi les travaux non rémunérés (TNR) : ce montant n'est donc pas calculé sur les seuls TIG. Il ne constitue pas un coût complet, car les coûts de nombreux organismes d'accueil, des juridictions et partenaires ne sont pas intégrés. Il ne prouve donc ni une économie nette, ni l'absence de charge pour les structures.
 
 Les résultats de récidive disponibles sont nuancés. Les taux bruts à cinq ans sont proches entre TIG, sursis-TIG et courte peine ferme, mais les groupes ne sont pas spontanément comparables. Après ajustement des caractéristiques observables, les écarts à cinq ans sont proches de zéro et non significatifs ; cela ne démontre pas l'équivalence des peines. À dix ans, certains indicateurs ajustés sont plus favorables au TIG, sans constituer une preuve expérimentale d'un effet causal.
 
