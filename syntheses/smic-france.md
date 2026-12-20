@@ -3,7 +3,7 @@ id: "SYNTHESIS-ECONOMY-SMIC-FRANCE"
 title: "Augmenter le SMIC en France : effets, arbitrages et scénarios"
 domain: "economy-employment"
 status: "provisional"
-last_reviewed: "2026-12-15"
+last_reviewed: "2026-12-20"
 related_dossiers:
   - "dossiers/smic-facteurs-mecanismes-transmission-2026.md"
   - "dossiers/smic-france-tradeoffs.md"
@@ -154,6 +154,7 @@ Le SMIC reste national, mais l'exposition varie selon les secteurs, le temps par
 | Date | Modification |
 |---|---|
 | 2026-11-14 | Première synthèse transversale ; statut provisoire dans l'attente des validations des modules et des preuves. |
+| 2026-12-20 | Correction de l’attribution de l’étude de 1981 (Bazen & Skourias, 1997) et actualisation du taux légal au 1er décembre 2026 (12,51 € brut/heure). |
 
 
 ## 13. Historique des revalorisations et épisodes défavorables ou mixtes
@@ -161,7 +162,7 @@ Le SMIC reste national, mais l'exposition varie selon les secteurs, le temps par
 Une synthèse historique dédiée a été créée : [Historique des revalorisations du SMIC en France](../dossiers/smic-historical-episodes.md). Elle distingue les gains directs, les effets de diffusion, la compression salariale et les effets sur l'emploi.
 
 Les premiers résultats ne permettent pas de qualifier globalement les hausses de bonnes ou mauvaises :
-- Neumark et Wascher (1997) identifient un signal négatif sur l'emploi des jeunes après la hausse de juin 1981 ;
+- Bazen et Skourias (1997) identifient un signal négatif sur la part de l'emploi des jeunes dans les secteurs les plus exposés après la hausse de juin 1981 ;
 - Abowd, Kramarz et Margolis (1999) trouvent une détérioration des trajectoires d'emploi des salariés français rémunérés au minimum dans leur dispositif longitudinal ;
 - Aeberhardt, Givord et Marbot (2012) documentent des effets de diffusion de la convergence des minima de 2003–2005 ;
 - la DARES documente en 2021–2023 la protection du plancher et le retard temporaire de minima conventionnels ;
@@ -182,7 +183,7 @@ Les premiers résultats ne permettent pas de qualifier globalement les hausses d
 
 Le dossier historique est désormais complété par une actualisation quantitative des séries INSEE et DARES couvrant 2014–2026 : [dossier des épisodes historiques](../dossiers/smic-historical-episodes.md) et [actualisation quantitative 2014–2026](../dossiers/smic-quantitative-update-2026.md).
 
-Les séries officielles indiquent que le pouvoir d'achat annuel moyen du SMIC horaire brut a évolué de -0,1 % en 2021, 0,0 % en 2022, +0,5 % en 2023, +0,2 % en 2024 et +0,7 % en 2025. La hausse nominale répétée de 2022 a donc essentiellement compensé l'inflation sur l'année moyenne. Au 1er janvier 2026, 2,1 millions de salariés du privé non agricole (11,8 %) ont bénéficié directement de la revalorisation. Le taux horaire brut est ensuite passé à 12,31 € au 1er juin 2026.
+Les séries officielles indiquent que le pouvoir d'achat annuel moyen du SMIC horaire brut a évolué de -0,1 % en 2021, 0,0 % en 2022, +0,5 % en 2023, +0,2 % en 2024 et +0,7 % en 2025. La hausse nominale répétée de 2022 a donc essentiellement compensé l'inflation sur l'année moyenne. Au 1er janvier 2026, 2,1 millions de salariés du privé non agricole (11,8 %) ont bénéficié directement de la revalorisation. Le taux horaire brut est ensuite passé à 12,31 € au 1er juin 2026, puis à 12,51 € au 1er décembre 2026. Cette dernière valeur est le taux légal en vigueur à la date de la présente revue ; elle ne permet pas de déduire le pouvoir d'achat moyen annuel 2026.
 
 Ces constats documentent le pouvoir d'achat du plancher et l'exposition directe ; ils ne démontrent pas un effet causal sur l'emploi, les heures, les prix ou les marges. La synthèse générale reste provisoire tant que les séries longues, les trajectoires individuelles et les évaluations causales ne sont pas rapprochées.
 
