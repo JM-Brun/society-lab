@@ -53,7 +53,7 @@ Le rapport de l'Autoriteit Persoonsgegevens teste quatre chatbots sur 3 000 prof
 
 ### Personnalisation dans l'audit Princeton
 
-L'audit de terrain du Princeton CITP porte sur 160 utilisateurs américains de ChatGPT dans cinq États. Les mêmes questions étaient posées avec la personnalisation/mémoire activée et désactivée. Les auteurs rapportent un déplacement moyen de 0,10 écart-type vers le parti de l'utilisateur lorsque la mémoire est activée. La différence entre réponses personnalisées et non personnalisées dépasse de 0,12 écart-type la variabilité entre deux réponses non personnalisées. Les résultats sont préliminaires et spécifiques au protocole. Les évaluations reposent sur deux juges LLM ; leur validité doit être prise en compte.
+L'audit de terrain du Princeton CITP porte sur 160 utilisateurs américains de ChatGPT dans cinq États. Les mêmes questions étaient posées avec la personnalisation/mémoire activée et désactivée. Les auteurs rapportent un déplacement moyen de 0,10 écart-type vers le parti de l'utilisateur lorsque la mémoire est activée. L'écart entre réponses personnalisées et non personnalisées dépasse de 0,12 écart-type la variabilité observée entre deux réponses dans une même condition. Les résultats sont préliminaires et spécifiques au protocole. Les évaluations reposent sur deux juges LLM ; leur validité doit être prise en compte.
 
 ### Convergence limitée
 
