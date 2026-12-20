@@ -25,9 +25,7 @@ La vérification directe du rapport de la Cour des comptes de mars 2025 confirme
 - coût moyen estimé par la Cour : 1 862 € par mesure TIG contre 2 788 € par mesure DDSE en 2022 ; le dénominateur TIG de 22 701 inclut les travaux non rémunérés (TNR) (annexe 7, pp. 160-161) ;
 - l’enquête de la Cour auprès de 4 824 tuteurs estime à 9,6 heures l’encadrement d’un TIG classique de 100 heures ; 14,4 heures en association et 9,3 heures en structure publique (p. 51).
 
-**Correction requise :** la synthèse indique « -11,3 points » et « -0,268 » pour les résultats à dix ans. Le texte du rapport consulté formule les ordres de grandeur arrondis « -11 points » et « environ -0,3 ». Il faut reprendre la formulation publiée par la Cour, sauf à citer précisément le graphique ou les coefficients détaillés qui justifieraient les décimales.
-
-**Autre précision requise :** le coût de 1 862 € est calculé par mesure nouvelle suivie, avec un dénominateur de 22 701 qui inclut les TNR. Le résumé exécutif doit rendre cette particularité visible dès la première présentation du chiffre, pour éviter de faire croire qu’il s’agit d’un coût strictement calculé sur les seuls TIG.
+**Corrections appliquées dans cette PR :** les valeurs économétriques à dix ans ont été harmonisées avec les ordres de grandeur publiés dans le texte de la Cour (« -11 points » et « environ -0,3 »). Le résumé exécutif précise désormais que le coût de 1 862 € est calculé par mesure nouvelle suivie, avec un dénominateur de 22 701 incluant les TNR ; il ne s’agit pas d’un coût calculé sur les seuls TIG.
 
 La partie « actualisation statistique — novembre 2026 » n’a pas été entièrement revérifiée dans les publications ministérielles originales au cours de cette revue. Les valeurs 2024/2026 doivent donc rester qualifiées comme données citées dans la synthèse, non comme données contrôlées par cette revue.
 
@@ -68,11 +66,11 @@ La partie « actualisation statistique — novembre 2026 » n’a pas été enti
 
 ### Corrections documentaires prioritaires
 
-1. Remplacer « -11,3 points » et « -0,268 » par les ordres de grandeur publiés dans le texte de la Cour (« -11 points » et « environ -0,3 »), ou ajouter une référence précise au graphique/aux coefficients qui justifierait les décimales.
-2. Présenter systématiquement les 1 862 € comme un coût moyen par mesure nouvelle suivie, calculé sur un dénominateur de 22 701 incluant les TNR. Ne pas le qualifier de coût complet ni de coût strictement TIG.
+1. **Effectué :** harmoniser les ordres de grandeur économétriques à dix ans avec la formulation du rapport.
+2. **Effectué :** préciser le dénominateur du coût moyen de 1 862 € et l’inclusion des TNR dans le résumé exécutif.
 3. Vérifier la baisse de 34 % entre 2015 et 2022 dans la source ministérielle primaire et distinguer cette série de la baisse de 21 % entre 2014 et 2023 citée dans l’actualisation.
-4. Ajouter une entrée d’historique pour l’actualisation de novembre 2026 et pour cette revue.
-5. Supprimer le doublon de la section « Liens avec les autres domaines ».
+4. **Effectué :** dater la dernière revue de la synthèse au 20 décembre 2026 et ajouter une entrée à l’historique.
+5. **Effectué :** supprimer le doublon de la section « Liens avec les autres domaines ».
 
 ### Vérifications scientifiques et statistiques restantes
 
