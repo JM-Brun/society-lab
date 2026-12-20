@@ -1,6 +1,15 @@
 # Parcoursup et l'égalité des chances dans le système éducatif français
 
-> **Statut :** recherche en cours — cadrage initial et inventaire documentaire, 13 novembre 2026.
+---
+id: "DOSSIER-PARCOURSUP-EDUCATION-EQUITY"
+title: "Parcoursup et l'égalité des chances dans le système éducatif français"
+domain: "education"
+status: "provisional"
+last_reviewed: "2026-12-20"
+confidence: "moderate"
+---
+
+> **Statut :** recherche en cours — cadrage initial, analyse descriptive Parcoursup 2025 exécutée, revue documentaire actualisée au 20 décembre 2026 ; corpus des rapports CEV 2026 non encore constitué.
 
 ## Question centrale
 Dans quelle mesure le système éducatif français permet-il une égalité réelle des chances, de la formation des acquis jusqu'à l'accès à l'enseignement supérieur et à la réussite dans les études ?
@@ -46,6 +55,38 @@ Le jeu de données ouvert Parcoursup 2025 constitue une première base exploitab
 Au 13 novembre 2026, la page officielle indique que les données de synthèse 2026 par formation doivent encore être publiées ; l'analyse détaillée s'appuie sur le millésime 2025. [Page Parcoursup sur les données de formation](https://www.parcoursup.gouv.fr/trouver-une-formation/quelles-formations-sont-accessibles-sur-parcoursup-1318).
 
 Il faut également distinguer la plateforme nationale des décisions des formations : les commissions d'examen des vœux (CEV) définissent et appliquent les critères de classement ; Parcoursup assure la mise en relation et le processus d'appel. Près de 19 000 rapports d'analyse des candidatures 2026 sont annoncés comme accessibles depuis les fiches des formations. Cela ouvre une piste concrète d'analyse des critères réellement déclarés et de leur hétérogénéité, sans confondre transparence documentaire et audit indépendant des pratiques. [Explication officielle des modalités d'examen](https://www.parcoursup.gouv.fr/candidater-sur-parcoursup/comment-les-formations-examinent-les-candidatures-1357).
+
+## Actualisation — Note Flash du HCSP, décembre 2026
+
+La Note Flash n° 5 du Haut-commissariat à la Stratégie et au Plan, publiée le 14 décembre 2026, replace les tensions autour de Parcoursup dans l'ensemble du système d'enseignement supérieur : massification, calendrier d'orientation, capacités par filière, critères de classement, mobilité, réussite, financement et qualité de l'offre privée.
+
+**Résultats rapportés à conserver avec leurs dénominateurs :**
+- L'OCDE estime que 95 % des candidats français à une première inscription dans le supérieur en 2024 ont été acceptés dans au moins une formation demandée (Regards sur l'éducation 2025, tableau D6.4). Ce taux ne doit pas être comparé directement aux 91,5 % des lycéens ayant formulé des vœux ou aux 93,7 % des néo-bacheliers inscrits ayant reçu une proposition en 2026 : populations, années et définitions diffèrent.
+- En 2025, 57,2 % des places proposées sur Parcoursup relèvent de formations sélectives. Les licences non sélectives en tension classent aussi les candidatures ; « non sélectif » ne signifie donc pas absence de classement dans toutes les situations.
+- Les boursiers représentent 30 % des néo-bacheliers admis en BTS, 10 % en CPGE et 5 % en école de commerce. Ce sont des parts dans les populations admises par filière, pas des taux d'admission des boursiers.
+- Le HCSP estime qu'environ 17 000 propositions supplémentaires de boursiers auraient été permises par les quotas en 2025. Il s'agit d'une estimation contrefactuelle rapportée par la note, pas d'un décompte d'inscriptions supplémentaires. Les quotas portent sur les propositions ; selon la note, ils ne sont atteints qu'aux deux tiers en moyenne après désistements.
+- La mobilité hors académie atteint 30 % des nouveaux bacheliers admis en 2025, contre 25 % en 2018, avec de fortes différences selon les filières et des contraintes de logement et de transport.
+- Quatre ans après leur entrée en licence en 2019, 59 % des bacheliers généraux, 29 % des technologiques et 12 % des professionnels ont obtenu un diplôme du supérieur, y compris après réorientation. Les taux BTS et BUT cités dans la même note concernent d'autres cohortes et délais ; ils ne sont pas directement comparables.
+
+### Confrontation avec l'évaluation APB–Parcoursup
+
+L'étude de Bechichi, Grenet et Thebault, publiée par l'Insee en février 2022, exploite les données administratives APB 2015–2017 et Parcoursup 2018–2019. Elle décompose les écarts de composition des formations entre les choix des candidats et les classements des formations.
+
+En 2017, l'indice de ségrégation scolaire est de 29 points après admission et de 24 points dans le scénario où chaque candidat serait admis dans son premier vœu APB. Pour l'origine sociale, les indices sont de 12 et 13 points ; pour le genre, 27 et 28 points. Les vœux expliquent donc une part importante de la ségrégation observée, tandis que les classements contribuent plus faiblement aux écarts sociaux et de genre.
+
+Le passage à Parcoursup modifie fortement le classement dans les licences : la part des mentions bien ou très bien parmi les candidats les mieux classés passe d'environ 29 % sous APB à 59 % après application des quotas en 2018 (65 % avant quotas). Pourtant, les niveaux globaux de ségrégation scolaire, sociale et de genre restent globalement stables entre 2017 et 2019. Les quotas de boursiers ont eu un effet limité sur la ségrégation globale ; dans les licences en tension, ils ont notamment compensé une partie de l'effet de la prise en compte des notes.
+
+**Limite d'identification :** cette comparaison administrative avant/après ne constitue pas une expérience randomisée. Plusieurs règles ont changé simultanément : hiérarchisation des vœux, classement scolaire dans les licences, quotas et modalités d'affectation. Elle ne permet pas d'isoler un effet causal unique de la plateforme.
+
+### Discriminations liées à l'origine
+
+Le rapport 2026 du Défenseur des droits, *Jeunesses et discriminations fondées sur l'origine*, examine les risques de traitements différenciés à l'entrée dans le supérieur, la transparence des critères, l'anonymisation partielle des candidatures et la prise en compte du lycée d'origine. Il élargit utilement l'analyse au-delà de l'origine sociale et du statut de boursier.
+
+Il faut néanmoins distinguer les constats juridiques, les expériences déclarées, les travaux empiriques cités et les hypothèses de mécanismes. Le rapport ne démontre pas à lui seul une discrimination causale dans toutes les formations Parcoursup.
+
+**Lecture d'ensemble :** la sélection ne se réduit ni à l'algorithme national ni à la plateforme. Elle se distribue entre les acquis scolaires, les aspirations et les vœux, les capacités et la répartition des places, les classements locaux, les propositions, les contraintes matérielles et les trajectoires après l'admission. Les données disponibles étayent la stratification des parcours, mais ne permettent pas d'attribuer cette stratification à un mécanisme unique.
+
+Voir la [revue ciblée de la Note Flash HCSP et de ses sources](../research/analysis/parcoursup-hcsp-2026-review.md).
 
 ## Hypothèses de travail — non établies
 - Les écarts d'accès et de réussite dans le supérieur résultent en partie de mécanismes cumulatifs qui se forment avant la terminale.
@@ -121,3 +162,17 @@ Ces pistes sont des améliorations du programme de recherche, pas des recommanda
 
 ## Registre de preuve
 Les sources, études, jeux de données, affirmations et hypothèses associés sont indexés dans les registres du dépôt. La page thématique [Éducation](../knowledge/domains/education.md) rassemble la carte des connaissances, les principaux manques et les priorités d’amélioration. Les statuts `screened` et `under_review` indiquent un examen initial, pas une validation méthodologique finale.
+
+
+## Sources complémentaires vérifiées le 20 décembre 2026
+
+- Haut-commissariat à la Stratégie et au Plan, [*Parcoursup, un coupable trop idéal ?*, Note Flash n° 5, 14 décembre 2026](https://www.strategie-plan.gouv.fr/publications/parcoursup-un-coupable-trop-ideal) ; [PDF intégral](https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-12-14%20-%20NF%205%20-%20Parcoursup/HCSP-2026-NOTE%20FLASH%2005-Parcoursup-17decembre11h-FINAL.pdf).
+- Bechichi, N., Grenet, J. & Thebault, G. (2022), [*D'Admission post-bac à Parcoursup : quels effets sur la répartition des néo-bacheliers dans les formations d'enseignement supérieur ?*](https://www.insee.fr/fr/statistiques/5432519), Insee, *France, portrait social*.
+- Cour des comptes, [fiche d'évaluation de la transition APB–Parcoursup](https://www.ccomptes.fr/fr/plateformes-citoyennes/plateforme-evaluations-politique-publique/explorer-evaluations/dadmission), 2021.
+- Défenseur des droits (2026), [*Jeunesses et discriminations fondées sur l'origine : répondre à l'impératif d'égalité*](https://www.defenseurdesdroits.fr/sites/default/files/2026-02/Rapport%20-%20Jeunesses%20et%20discriminations%20fond%C3%A9es%20sur%20l%27origine.pdf), section enseignement supérieur, pp. 21–29.
+
+## Historique des révisions
+
+| Date | Modification |
+|---|---|
+| 2026-12-20 | Actualisation HCSP, confrontation à l'étude Insee APB–Parcoursup et ajout des limites sur quotas, mobilité, réussite et discriminations ; corpus CEV 2026 toujours non constitué. |
