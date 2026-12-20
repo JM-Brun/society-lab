@@ -108,7 +108,7 @@ Variables d'équilibrage secondaires, à contrôler sans créer des cellules cro
 - apprentissage / voie scolaire ;
 - taille/capacité de la formation, si une variable fiable est disponible.
 
-Pour limiter la concentration de l'échantillon dans quelques établissements sans introduire de plafond qui modifierait les probabilités d'inclusion, utiliser l'UAI comme variable d'équilibrage : dans chaque strate, trier les unités par UAI puis par identifiant de formation, appliquer une permutation aléatoire reproductible de l'ordre des UAI et des unités au sein de chaque UAI, puis effectuer le tirage probabiliste prévu. Cette procédure d'ordre aléatoire ne garantit pas une limite stricte par UAI ; elle permet de contrôler la dispersion sans exclure arbitrairement des unités. Publier le nombre et la part des rapports retenus par UAI et effectuer une analyse de sensibilité descriptive sur la concentration institutionnelle.
+Ne pas imposer de plafond par UAI dans le tirage principal : une telle contrainte modifierait le plan et les probabilités d'inclusion. Effectuer un tirage aléatoire simple sans remise dans chaque strate, puis publier la distribution des rapports retenus par UAI (nombre d'établissements, concentration et part des unités issues des UAI les plus représentés). Si la concentration observée compromet l'interprétation, présenter une analyse de sensibilité descriptive distincte ; ne pas la substituer à l'échantillon probabiliste principal.
 
 ## 7. Tirage et traçabilité
 
