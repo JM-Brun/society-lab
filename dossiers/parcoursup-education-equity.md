@@ -137,7 +137,7 @@ Ces pistes sont des améliorations du programme de recherche, pas des recommanda
 
 ## Programme de recherche
 1. Audit des données Parcoursup 2026 : télécharger les fichiers ouverts, reconstruire les dénominateurs et identifier les croisements disponibles.
-2. Revue des mécanismes d'admission : commissions d'examen des vœux, algorithmes locaux, quotas, transparence et contrôle.
+2. Étendre l'audit pilote des rapports CEV à un corpus documenté et plus diversifié ; approfondir les algorithmes locaux, les quotas, la transparence et les contrôles.
 3. Inégalités en amont : exploiter DEPP, Insee, PISA et données territoriales.
 4. Trajectoires post-admission : mobiliser SIES et données de suivi des cohortes.
 5. Comparaison européenne : indicateurs harmonisés Eurostat, OCDE et Commission européenne.
@@ -155,6 +155,16 @@ Ces pistes sont des améliorations du programme de recherche, pas des recommanda
 Les sources, études, jeux de données, affirmations et hypothèses associés sont indexés dans les registres du dépôt. La page thématique [Éducation](../knowledge/domains/education.md) rassemble la carte des connaissances, les principaux manques et les priorités d’amélioration. Les statuts `screened` et `under_review` indiquent un examen initial, pas une validation méthodologique finale.
 
 
+## Audit pilote des rapports CEV 2026
+
+Un premier pilote documentaire a été réalisé sur 13 rapports accessibles couvrant licences, DEUST, IEP, BTS, CPGE, école de commerce et BUT, dans plusieurs établissements publics et privés et plusieurs territoires. Il décrit les critères déclarés, les niveaux d'importance, les usages algorithmiques et les modalités de contrôle humain. L'échantillon est raisonné et ne permet aucune extrapolation nationale.
+
+Le pilote montre que les libellés « essentiel », « très important » ou « complémentaire » ne sont pas des pondérations numériques. Les rapports décrivent des usages algorithmiques hétérogènes (calcul de moyennes, moyennes pondérées, préclassement, départage) et des contrôles humains variés. Le détail publié ne permet pas de vérifier les décisions individuelles ni l'application effective des critères.
+
+Le décompte national reste incertain : la page Parcoursup mise à jour le 20 octobre annonce près de 19 000 rapports, tandis qu'un communiqué ministériel du 16 décembre mentionne 10 000 rapports pour la session précédente. Les périmètres ne sont pas réconciliés ; aucun de ces nombres n'est utilisé comme dénominateur de couverture.
+
+Voir la [revue du pilote CEV 2026](../research/analysis/parcoursup-cev-2026-pilot.md) et le [protocole d'audit](../research/analysis/parcoursup-cev-2026-protocol.md).
+
 ## Sources complémentaires vérifiées le 20 décembre 2026
 
 - Haut-commissariat à la Stratégie et au Plan, [*Parcoursup, un coupable trop idéal ?*, Note Flash n° 5, 14 décembre 2026](https://www.strategie-plan.gouv.fr/publications/parcoursup-un-coupable-trop-ideal) ; [PDF intégral](https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-12-14%20-%20NF%205%20-%20Parcoursup/HCSP-2026-NOTE%20FLASH%2005-Parcoursup-17decembre11h-FINAL.pdf).
@@ -166,4 +176,5 @@ Les sources, études, jeux de données, affirmations et hypothèses associés so
 
 | Date | Modification |
 |---|---|
-| 2026-12-20 | Actualisation HCSP, confrontation à l'étude Insee APB–Parcoursup et ajout des limites sur quotas, mobilité, réussite et discriminations ; corpus CEV 2026 toujours non constitué. |
+| 2026-12-20 | Actualisation HCSP, confrontation à l'étude Insee APB–Parcoursup et ajout des limites sur quotas, mobilité, réussite et discriminations. |
+| 2026-12-20 | Ajout d'un pilote documentaire sur 13 rapports CEV 2026 ; grille affinée et limites d'extrapolation explicitées. |
