@@ -112,7 +112,7 @@ Trois distinctions sont indispensables :
 - la déclaration d'un traitement algorithmique ne décrit pas à elle seule sa fonction exacte (calcul, pondération, préclassement, classement ou départage) ;
 - la mention d'une intervention humaine ne mesure ni son intensité ni son influence sur le classement final.
 
-Le pilote identifie des pratiques déclarées variées : calcul de moyennes et préclassement, moyennes pondérées, vérification des erreurs, traitement des ex æquo, double lecture, commission plénière et entretiens. Un rapport déclare ne pas avoir utilisé de traitement algorithmique. Ces informations sont des déclarations institutionnelles ; elles ne vérifient pas l'application effective des critères à chaque candidature.
+Le pilote identifie des pratiques déclarées variées : calcul de moyennes et préclassement, moyennes pondérées, vérification des erreurs, traitement des ex æquo, double lecture, commission plénière et entretiens. Dans ce corpus raisonné, 12 rapports sur 13 déclarent un traitement algorithmique et un (ORT BTS MCO) indique explicitement ne pas en avoir utilisé. Ce décompte ne doit pas être extrapolé. Ces informations sont des déclarations institutionnelles ; elles ne vérifient pas l'application effective des critères à chaque candidature.
 
 Le nombre national de rapports n'est pas encore réconcilié : la page Parcoursup annonce près de 19 000 rapports pour la session 2026, tandis qu'un communiqué ministériel du 16 décembre 2026 mentionne 10 000 rapports pour la session précédente. Les périmètres possibles ne sont pas documentés de façon suffisante pour retenir un dénominateur.
 
