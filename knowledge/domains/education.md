@@ -95,7 +95,7 @@ Les relations sont orientées et justifiées. Les relations inverses sont dédui
 4. Documenter les données 2026 par formation lorsqu'elles sont publiées, avec le même contrôle de schéma, de provenance et de dénominateurs.
 
 ### Priorité 2 — examiner les décisions locales
-1. Clarifier la divergence entre les annonces de près de 19 000 rapports d'analyse 2026 et 10 000 rapports publics pour la session précédente (2026) ; les près de 14 000 rapports annoncés en 2025 concernent une autre session.
+1. Clarifier la divergence entre les annonces de près de 19 000 rapports d'analyse pour la campagne 2026 et de 10 000 rapports publics pour la session 2026 ; les près de 14 000 rapports annoncés en décembre 2025 concernent la session 2025.
 2. Extraire et filtrer la cartographie ministérielle sur la session 2026 ; contrôler les doublons et inventorier l'accessibilité des rapports à partir des fiches officielles.
 3. Produire les effectifs et taux d'accessibilité par famille, secteur, sélectivité et région avant tout tirage.
 4. Appliquer le [protocole CEV 2026](../../research/analysis/parcoursup-cev-2026-protocol.md), le [plan d'échantillonnage](../../research/analysis/parcoursup-cev-2026-sampling-frame.md) et le [manuel de codage](../../research/analysis/parcoursup-cev-2026-codebook.md), puis tester la fiabilité du codage.
