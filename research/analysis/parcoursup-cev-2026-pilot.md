@@ -72,6 +72,8 @@ Le libellé standard du rapport présente généralement l'outil comme une aide 
 - étape où intervient l'humain ;
 - rôle des entretiens ou épreuves complémentaires.
 
+Dans ce corpus raisonné, 12 rapports sur 13 déclarent un traitement algorithmique et un (ORT BTS MCO) indique explicitement ne pas en avoir utilisé. Ce décompte décrit uniquement le pilote, qui surreprésente certaines institutions et filières ; il ne constitue pas une estimation nationale.
+
 Le simple indicateur oui/non ne suffit pas à caractériser le système de décision.
 
 ### 3.3 Intervention humaine
