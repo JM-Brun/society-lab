@@ -3,7 +3,7 @@ id: "SYNTHESIS-ECONOMY-SMIC-FRANCE"
 title: "Augmenter le SMIC en France : effets, arbitrages et scénarios"
 domain: "economy-employment"
 status: "provisional"
-last_reviewed: "2026-12-15"
+last_reviewed: "2026-12-20"
 related_dossiers:
   - "dossiers/smic-facteurs-mecanismes-transmission-2026.md"
   - "dossiers/smic-france-tradeoffs.md"
@@ -40,7 +40,7 @@ Le gain de salaire brut pour les salariés directement concernés est mécanique
 
 Les effets sur l'emploi et les heures ne peuvent être déduits d'une théorie générale ou d'une déclaration d'acteur. Ils doivent être appréciés à partir d'études dont les traitements, périodes, populations et méthodes sont explicités. Le dossier distingue notamment une étude empirique sur une baisse de cotisations (Cottet, 2024) d'un modèle structurel simulant une hausse du SMIC (Albertini, Poirier et Terriau, 2025) : ces travaux ne répondent pas à la même question et ne doivent pas être assimilés.
 
-Les estimations de dépenses d'allègements citées dans le débat ont des périmètres différents : environ 75 Md€ dans le rapport des experts SMIC 2025, 78 Md€ pour l'ensemble des exonérations et 66 Md€ pour les dispositifs généraux selon le HCREP / PLFSS. Elles ne constituent pas une série homogène et ne doivent pas être comparées sans réconciliation comptable.
+Les montants publiés sur les allègements dépendent du champ et de la comptabilité retenus. Le rapport du Groupe d'experts SMIC 2025 présente environ 75 Md€ d'allègements généraux en 2024. La note d'orientation du HCREP de décembre 2024 mentionne 78 Md€ pour l'ensemble des dispositifs d'exonération en 2024, dont 66 Md€ pour les dispositifs généraux. Le tableau de l'annexe 4 du PLFSS 2025, en droits constatés pour les régimes obligatoires de base, présente pour 2024 75,4 Md€ au total, dont 65,9 Md€ d'allègements généraux. Ces chiffres sont proches mais ne décrivent pas exactement le même périmètre : ils ne doivent pas être additionnés ni présentés comme une série homogène.
 
 **Conclusion provisoire :** aucune recommandation robuste ne peut être formulée sans comparer les scénarios à objectif explicite, avec une même année de législation, un horizon cohérent, des modules ménages et employeurs validés et des analyses de sensibilité. Les arbitrages entre pouvoir d'achat, emploi, carrières, prix, finances publiques et inégalités restent en partie normatifs.
 
@@ -59,7 +59,7 @@ Les estimations de dépenses d'allègements citées dans le débat ont des péri
 | Une hausse du salaire minimum relève directement le salaire brut des personnes au minimum légal à emploi et durée constants | Mécanisme comptable | Effet direct sur les rémunérations concernées | Ne détermine pas le revenu disponible ni les réactions d'emploi |
 | Le revenu disponible dépend de l'ensemble socio-fiscal | Établi conceptuellement ; chiffrage en cours | Cotisations, impôt, prime d'activité et prestations | Dépend du ménage et de la législation datée |
 | Le coût employeur n'est pas égal à la hausse du salaire brut | Établi conceptuellement | Dépend des cotisations et allègements | Barèmes et simulations à valider |
-| Les allègements ont des montants publiés de périmètres distincts | Documenté, réconciliation en cours | 75 / 78 / 66 Md€ selon sources et champs | Ne pas les agréger ou les présenter comme une même série |
+| Les allègements ont des montants publiés de périmètres distincts | Documenté, réconciliation en cours | Environ 75 Md€ dans le rapport du Groupe d'experts ; 78 Md€ au total dont 66 Md€ généraux dans la note HCREP ; 75,4 Md€ au total dont 65,9 Md€ généraux dans l'annexe 4 du PLFSS 2025 pour 2024 | Champs et conventions comptables distincts ; ne pas agréger |
 | Les études économiques disponibles ne répondent pas toutes à la même question | Documenté | Études empiriques, modèles structurels et simulations | Validité externe et hypothèses à examiner étude par étude |
 | Les effets territoriaux sont hétérogènes | Hypothèse de travail solide | Structure sectorielle, temps partiel, logement, transport et tissu productif | Pas de causalité locale à inférer de simples écarts descriptifs |
 
@@ -139,6 +139,8 @@ Le SMIC reste national, mais l'exposition varie selon les secteurs, le temps par
 ## 11. Sources et traçabilité
 
 - Rapport du groupe d'experts SMIC 2025 : source centrale pour le diagnostic et les agrégats du débat.
+- HCREP, note d'orientation du 16 décembre 2024 : périmètre total des exonérations et part des dispositifs généraux : https://www.strategie.gouv.fr/files/2024-12/hcrep_2024_note_orientation_16_decembre_0.pdf
+- PLFSS 2025, annexe 4, tableau des exonérations par nature (présentation au Sénat) : https://www.senat.fr/rap/l24-138-2/l24-138-20.html
 - HCREP / PLFSS : sources à rapprocher pour les périmètres d'exonérations.
 - Cottet (2024) : étude empirique sur des baisses de cotisations, à ne pas assimiler à une hausse du SMIC.
 - Albertini, Poirier et Terriau (2025) : modèle structurel et simulations, à interpréter selon les hypothèses.
@@ -154,6 +156,7 @@ Le SMIC reste national, mais l'exposition varie selon les secteurs, le temps par
 | Date | Modification |
 |---|---|
 | 2026-11-14 | Première synthèse transversale ; statut provisoire dans l'attente des validations des modules et des preuves. |
+| 2026-12-20 | Correction de l’attribution de l’étude de 1981 (Bazen & Skourias, 1997) et actualisation du taux légal au 1er décembre 2026 (12,51 € brut/heure). |
 
 
 ## 13. Historique des revalorisations et épisodes défavorables ou mixtes
@@ -161,7 +164,7 @@ Le SMIC reste national, mais l'exposition varie selon les secteurs, le temps par
 Une synthèse historique dédiée a été créée : [Historique des revalorisations du SMIC en France](../dossiers/smic-historical-episodes.md). Elle distingue les gains directs, les effets de diffusion, la compression salariale et les effets sur l'emploi.
 
 Les premiers résultats ne permettent pas de qualifier globalement les hausses de bonnes ou mauvaises :
-- Neumark et Wascher (1997) identifient un signal négatif sur l'emploi des jeunes après la hausse de juin 1981 ;
+- Bazen et Skourias (1997) identifient un signal négatif sur la part de l'emploi des jeunes dans les secteurs les plus exposés après la hausse de juin 1981 ;
 - Abowd, Kramarz et Margolis (1999) trouvent une détérioration des trajectoires d'emploi des salariés français rémunérés au minimum dans leur dispositif longitudinal ;
 - Aeberhardt, Givord et Marbot (2012) documentent des effets de diffusion de la convergence des minima de 2003–2005 ;
 - la DARES documente en 2021–2023 la protection du plancher et le retard temporaire de minima conventionnels ;
@@ -182,7 +185,7 @@ Les premiers résultats ne permettent pas de qualifier globalement les hausses d
 
 Le dossier historique est désormais complété par une actualisation quantitative des séries INSEE et DARES couvrant 2014–2026 : [dossier des épisodes historiques](../dossiers/smic-historical-episodes.md) et [actualisation quantitative 2014–2026](../dossiers/smic-quantitative-update-2026.md).
 
-Les séries officielles indiquent que le pouvoir d'achat annuel moyen du SMIC horaire brut a évolué de -0,1 % en 2021, 0,0 % en 2022, +0,5 % en 2023, +0,2 % en 2024 et +0,7 % en 2025. La hausse nominale répétée de 2022 a donc essentiellement compensé l'inflation sur l'année moyenne. Au 1er janvier 2026, 2,1 millions de salariés du privé non agricole (11,8 %) ont bénéficié directement de la revalorisation. Le taux horaire brut est ensuite passé à 12,31 € au 1er juin 2026.
+Les séries officielles indiquent que le pouvoir d'achat annuel moyen du SMIC horaire brut a évolué de -0,1 % en 2021, 0,0 % en 2022, +0,5 % en 2023, +0,2 % en 2024 et +0,7 % en 2025. La hausse nominale répétée de 2022 a donc essentiellement compensé l'inflation sur l'année moyenne. Au 1er janvier 2026, 2,1 millions de salariés du privé non agricole (11,8 %) ont bénéficié directement de la revalorisation. Le taux horaire brut est ensuite passé à 12,31 € au 1er juin 2026, puis à 12,51 € au 1er décembre 2026. Cette dernière valeur est le taux légal en vigueur à la date de la présente revue ; elle ne permet pas de déduire le pouvoir d'achat moyen annuel 2026.
 
 Ces constats documentent le pouvoir d'achat du plancher et l'exposition directe ; ils ne démontrent pas un effet causal sur l'emploi, les heures, les prix ou les marges. La synthèse générale reste provisoire tant que les séries longues, les trajectoires individuelles et les évaluations causales ne sont pas rapprochées.
 

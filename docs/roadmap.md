@@ -71,13 +71,15 @@ Le bilan transversal et les lacunes à traiter sont suivis dans [l'audit de l'é
 **Sortie :** modèles réutilisables entre domaines.
 
 ## M6 — Publication
-- [ ] Configuration Quarto.
-- [ ] Navigation par domaines.
-- [ ] Pages de méthode et dossiers.
-- [ ] Bibliographies et visualisations pertinentes.
-- [ ] Workflow GitHub Pages.
+- [x] Configuration Quarto initiale : projet isolé dans `site/`, sortie `site/_site/`, cinq pages explicitement rendues dans `site/_quarto.yml`.
+- [ ] Navigation par domaines : la navigation actuelle ne comporte encore qu'un accès « Synthèses » ; structuration par domaines à réaliser.
+- [ ] Pages de méthode et dossiers : les cinq synthèses de lecture sont publiées dans le périmètre Quarto ; les pages de méthode et les dossiers de recherche ne sont pas encore intégrés au site.
+- [x] Bibliographies et visualisations pertinentes dans les pages de synthèse pilotes ; leur harmonisation et leur revue éditoriale restent à poursuivre.
+- [x] Workflow GitHub Pages présent dans `.github/workflows/pages.yml` : rendu Quarto, validation du périmètre/liens et déploiement depuis `main`. L'exécution effective et le statut des permissions Pages doivent être vérifiés dans GitHub avant de considérer la publication opérationnelle comme validée.
 
 **Sortie :** site accessible, compréhensible et aligné sur les contenus validés.
+
+**État vérifié le 20 décembre 2026 :** la configuration et le workflow existent ; la navigation par domaines et les pages de méthode/dossiers restent à construire. La présence du workflow ne prouve pas qu'une exécution récente a réussi.
 
 ## M7 — Automatisation
 - [ ] Ingestion assistée.

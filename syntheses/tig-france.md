@@ -3,7 +3,7 @@ id: "SYNTHESIS-SECURITY-TIG-FRANCE"
 title: "Travaux d’intérêt général en France : efficacité, sous-recours et conditions de déploiement"
 domain: "security-justice"
 status: "provisional"
-last_reviewed: "2026-11-18"
+last_reviewed: "2026-12-20"
 related_dossiers:
   - "dossiers/tig-peines-alternatives-incarceration.md"
   - "analysis/tig-research-next-steps.md"
@@ -20,7 +20,7 @@ confidence: "moderate"
 
 Le sous-recours au TIG ne peut pas être expliqué par une cause unique. Le dossier distingue correctement quatre questions souvent confondues : efficacité sur les nouvelles infractions, fonctions de la peine, capacité opérationnelle à exécuter la mesure et efficience économique.
 
-Les données de la Cour des comptes indiquent un coût administratif moyen de 1 862 € par mesure en 2022, inférieur à l'estimation de 2 788 € pour une DDSE. Ce chiffre ne constitue pas un coût complet : les coûts de nombreux organismes d'accueil, des juridictions et partenaires ne sont pas intégrés. Il ne prouve donc ni une économie nette, ni l'absence de charge pour les structures.
+Les données de la Cour des comptes indiquent un coût moyen estimé de 1 862 € par mesure nouvelle suivie en 2022, contre 2 788 € pour une DDSE. Le dénominateur TIG retenu (22 701 mesures) inclut aussi les travaux non rémunérés (TNR) : ce montant n'est donc pas calculé sur les seuls TIG. Il ne constitue pas un coût complet, car les coûts de nombreux organismes d'accueil, des juridictions et partenaires ne sont pas intégrés. Il ne prouve donc ni une économie nette, ni l'absence de charge pour les structures.
 
 Les résultats de récidive disponibles sont nuancés. Les taux bruts à cinq ans sont proches entre TIG, sursis-TIG et courte peine ferme, mais les groupes ne sont pas spontanément comparables. Après ajustement des caractéristiques observables, les écarts à cinq ans sont proches de zéro et non significatifs ; cela ne démontre pas l'équivalence des peines. À dix ans, certains indicateurs ajustés sont plus favorables au TIG, sans constituer une preuve expérimentale d'un effet causal.
 
@@ -43,7 +43,7 @@ Les difficultés d'exécution et de délai sont un signal opérationnel importan
 | Le nombre de TIG prononcés a baissé | Documenté | Baisse de 34 % entre 2015 et 2022 selon les données citées dans le dossier | Ne suffit pas à identifier la cause |
 | Les taux bruts de nouvelle condamnation à cinq ans sont proches | Descriptif | 58 % après TIG, 61 % après sursis-TIG, 64 % après emprisonnement ferme de deux ans ou moins, cohorte 2010 | Sélection des publics et non-exécution d'une partie des TIG |
 | Les écarts ajustés à cinq ans sont non significatifs | Résultat observationnel | Les contrôles des caractéristiques observables rapprochent les groupes | Facteurs non observés possibles ; pas de preuve d'équivalence |
-| Certains résultats ajustés à dix ans sont plus favorables au TIG | Résultat observationnel | -11,3 points pour la recondamnation à une peine ferme et environ -0,268 nouvelle condamnation cumulée | Indicateurs distincts ; causalité non établie |
+| Certains résultats ajustés à dix ans sont plus favorables au TIG | Résultat observationnel | environ -11 points pour la recondamnation à une peine ferme et environ -0,3 nouvelle condamnation cumulée | Indicateurs distincts ; causalité non établie |
 | Les délais et la chaîne d'exécution posent question | Signal documenté, à préciser | Plusieurs horloges et étapes doivent être distinguées | Définitions, cohortes et dénominateurs à harmoniser |
 | Les coûts des organismes d'accueil sont incomplets | Documenté | Temps de tutorat, équipements, coordination et autres apports ne sont pas entièrement comptabilisés | Coût complet encore à mesurer |
 
@@ -63,7 +63,7 @@ Les indicateurs français doivent rester distincts : délai saisine SPIP–affec
 
 ### Coût et efficience
 
-Le coût administratif moyen de 1 862 € est une estimation comptable, pas un coût complet ni une économie nette. Le bilan dépend du contrefactuel : substitution réelle à une incarcération, substitution à une autre mesure de milieu ouvert, ou extension de la réponse pénale. Il faut valoriser le travail des structures d'accueil et éviter le double comptage des coûts.
+Le coût moyen de 1 862 € est une estimation comptable par mesure nouvelle suivie, avec un dénominateur incluant les TNR ; ce n'est pas un coût complet ni une économie nette. Le bilan dépend du contrefactuel : substitution réelle à une incarcération, substitution à une autre mesure de milieu ouvert, ou extension de la réponse pénale. Il faut valoriser le travail des structures d'accueil et éviter le double comptage des coûts.
 
 ## 5. Débat contradictoire
 
@@ -128,6 +128,7 @@ L'enquête pilote doit couvrir la Loire-Atlantique en distinguant Nantes Métrop
 | Date | Modification |
 |---|---|
 | 2026-11-14 | Première synthèse transversale ; statut provisoire dans l'attente des validations empiriques et territoriales. |
+| 2026-12-20 | Précision du périmètre du coût moyen (dénominateur incluant les TNR) et harmonisation des ordres de grandeur économétriques à dix ans avec la formulation du rapport de la Cour des comptes. |
 
 
 ## Actualisation statistique — novembre 2026
@@ -141,13 +142,6 @@ Les Pays de la Loire comptaient 8 666 personnes suivies en milieu ouvert au 1er 
 **Conclusion actualisée :** le sous-recours est documenté au niveau national ; les mécanismes locaux qui le produisent restent à établir. Les statistiques de prononcé, de suivi en milieu ouvert et de capacité d'accueil doivent rester séparées jusqu'à obtention de définitions et d'unités compatibles.
 
 Sources principales : [RSJ 2025, chapitre 11](https://www.justice.gouv.fr/sites/default/files/2026-01/RSJ2025%20chapitre%2011.pdf) ; [Indicateurs transitoires de milieu ouvert, T4 2025](https://www.justice.gouv.fr/sites/default/files/2026-04/STMO_transitoire_20260101.pdf) ; [Cour des comptes, rapport TIG/DDSE, mars 2025](https://www.ccomptes.fr/sites/default/files/2025-03/20250304-Evaluation-2-peines-alternatives-a-l-incarceration.pdf).
-
-
-## Liens avec les autres domaines
-
-Le TIG est aussi un cas d'étude de capacité institutionnelle et de coûts transférés. Son coût ne se limite pas aux dépenses comptabilisées par l'administration pénitentiaire : les organismes d'accueil mobilisent du temps de tutorat, des équipements et de la coordination. Ces ressources doivent être intégrées à une analyse de coût complet, sans les confondre avec un coût social net.
-
-Le lien avec l'emploi et l'insertion demande de distinguer l'activité effectuée pendant la mesure, l'acquisition éventuelle de compétences et la situation professionnelle ultérieure. Il faut aussi examiner le risque de substitution à un emploi rémunéré sans le présumer. L'[inventaire transversal](../docs/cross-domain-knowledge-inventory.md) précise les questions et les limites à conserver.
 
 
 ## Liens avec les autres domaines

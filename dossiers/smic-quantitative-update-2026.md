@@ -411,3 +411,16 @@ La série annuelle permet de distinguer deux grandeurs qui sont souvent confondu
 4. Ces épisodes ne permettent pas d'isoler l'effet causal d'une hausse discrétionnaire du SMIC : ils décrivent la combinaison des règles, des dates d'effet et de l'inflation observée.
 
 Références pour les dates et taux de revalorisation : série historique `data/smic-revaluations-1994-2026.csv`, source INSEE `SOURCE-INSEE-SMIC-ANNUAL-TABLE` (https://www.insee.fr/fr/statistiques/1375188), historique ministériel `SOURCE-MINISTRY-SMIC-HISTORY` (https://travail-emploi.gouv.fr/le-smic-salaire-minimum-de-croissance) et rapport du groupe d'experts 2017 `SOURCE-EXPERT-GROUP-2017` (https://www.vie-publique.fr/files/rapport/pdf/174000842.pdf).
+
+
+## 11. Actualisation réglementaire — taux applicable au 1er décembre 2026 (20 décembre 2026)
+
+La page annuelle de l'INSEE, actualisée le 3 décembre 2026, ajoute un taux horaire brut de **12,51 €** applicable au 1er décembre 2026, soit **1 897,35 € brut mensuels** pour 151,67 heures, en France hors Mayotte. Le taux précédent était de 12,31 € au 1er juin 2026.
+
+Cette mise à jour complète la chronologie des taux légaux ; elle ne modifie pas la série annuelle de pouvoir d'achat, qui s'arrête à 2025 dans le tableau INSEE consulté. Le taux en vigueur en décembre ne doit pas être utilisé comme moyenne annuelle 2026 ni comme mesure du revenu disponible des salariés.
+
+La DARES indique séparément que 2,1 millions de salariés du privé non agricole (11,8 %) ont bénéficié directement de la revalorisation du 1er janvier 2026. Ce chiffre ne décrit pas les bénéficiaires spécifiques de la hausse du 1er décembre et ne permet pas de mesurer ses effets sur l'emploi.
+
+**Source primaire actualisée :** INSEE, « Salaire minimum interprofessionnel de croissance (Smic) », publication du 3 décembre 2026, https://www.insee.fr/fr/statistiques/1375188 (tableau des taux horaires et mensuels, France hors Mayotte).
+
+**Statut :** taux légal et date d'effet vérifiés ; pouvoir d'achat annuel 2026 non disponible dans le tableau annuel ; effets emploi et revenu disponible non déduits.
