@@ -20,7 +20,7 @@ La vérification directe des sources primaires confirme plusieurs éléments imp
 - La série INSEE publiée le 3 décembre 2026 indique un SMIC horaire brut de **12,51 € à compter du 1er décembre 2026** en France hors Mayotte. Le taux était de 12,31 € depuis le 1er juin 2026. La synthèse a été actualisée en conséquence.
 - Le tableau INSEE du pouvoir d’achat annuel indique, pour le SMIC horaire brut moyen, +0,7 % en 2025, après +0,2 % en 2024, +0,5 % en 2023, 0,0 % en 2022 et −0,1 % en 2021. L’indicateur de pouvoir d’achat net est défini avant déduction de la CSG et de la CRDS : il ne correspond pas au salaire net effectivement versé après tous prélèvements.
 - La DARES indique que 2,1 millions de salariés du privé non agricole, soit 11,8 %, ont bénéficié directement de la revalorisation du 1er janvier 2026. Il s’agit d’un indicateur d’exposition à la hausse, pas d’un décompte de personnes dont la rémunération totale est exactement égale au SMIC, ni d’une estimation d’effet sur l’emploi.
-- Le rapport du Groupe d’experts SMIC 2025 chiffre à environ 75 Md€ les allègements généraux en 2024 dans ses principaux résultats. Le même rapport utilise ailleurs une enveloppe proche de 80 Md€ pour un périmètre plus large d’exonérations et dispositifs assimilés. Les montants ne doivent pas être comparés sans préciser leur champ.
+- Le rapport du Groupe d’experts SMIC 2025 présente environ 75 Md€ d’allègements généraux en 2024. La note d’orientation du HCREP du 16 décembre 2024 mentionne 78 Md€ pour l’ensemble des dispositifs d’exonération, dont 66 Md€ pour les dispositifs généraux. Le tableau de l’annexe 4 du PLFSS 2025 présenté au Sénat donne, pour 2024 et en droits constatés dans le champ des régimes obligatoires de base, 75,4 Md€ au total, dont 65,9 Md€ d’allègements généraux. Ces écarts s’expliquent au moins en partie par les périmètres et conventions comptables ; les montants ne doivent pas être additionnés ni lus comme une série homogène.
 - Les microsimulations du rapport 2025 sont réalisées pour un cas-type célibataire sans enfant rémunéré exactement au SMIC, selon la législation au 1er avril 2025. Dans ce cas précis, une hausse de 100 € du salaire net s’accompagne d’une hausse de 242 € du salaire superbrut et d’une hausse de 60 € du revenu disponible. Ces chiffres ne sont pas des moyennes représentatives de tous les ménages.
 - Le rapport décrit des taux marginaux effectifs élevés entre 1,2 et 2 SMIC et une progression salariale ralentie pour certains salariés. Il souligne aussi que l’identification empirique des « trappes à bas salaire » reste difficile.
 - L’étude de la DG Trésor sur les trajectoires salariales 2013–2019 porte sur les salariés dont le salaire horaire brut annuel moyen est inférieur à 1,1 SMIC. Elle décrit des mobilités ascendantes et des situations de stagnation hétérogènes ; elle ne mesure pas l’effet causal des revalorisations du SMIC.
@@ -65,13 +65,14 @@ La vérification directe des sources primaires confirme plusieurs éléments imp
 
 ### Corrections effectuées dans cette PR
 
-1. **Attribution de l’étude de 1981 :** remplacer Neumark et Wascher (1997) par Bazen et Skourias (1997) pour le résultat sectoriel négatif sur la part de l’emploi des jeunes ; conserver Neumark et Wascher (2007) comme revue critique.
-2. **Actualisation du taux légal :** ajouter le taux de 12,51 € brut/heure applicable au 1er décembre 2026, confirmé par l’INSEE le 3 décembre 2026.
-3. **Historique :** dater la dernière revue au 20 décembre 2026 et tracer les corrections.
+1. **Effectué :** corriger l’attribution de l’étude de 1981 vers Bazen et Skourias (1997), en conservant Neumark et Wascher (2007) comme revue critique.
+2. **Effectué :** actualiser le taux légal à 12,51 € brut/heure au 1er décembre 2026.
+3. **Effectué :** dater la dernière revue au 20 décembre 2026 et tracer les corrections.
+4. **Effectué en première passe :** préciser les périmètres 75 / 78 / 66 Md€ et ajouter les références HCREP et PLFSS 2025.
 
 ### Vérifications prioritaires restantes
 
-1. **Réconcilier 75 / 78 / 66 Md€ :** construire un tableau indiquant pour chaque montant l’année, le périmètre (allègements généraux, exonérations totales, dispositifs assimilés), le traitement des compensations et la source primaire exacte. Le rapport du Groupe d’experts emploie lui-même des périmètres de présentation différents (environ 75 Md€ pour les allègements généraux et près de 80 Md€ pour un périmètre plus large).
+1. **Effectué en première passe :** les sources primaires identifient désormais 75 Md€ environ dans le rapport du Groupe d’experts, 78 Md€ au total dont 66 Md€ généraux dans la note HCREP, et 75,4 Md€ au total dont 65,9 Md€ généraux dans l’annexe 4 du PLFSS 2025 pour 2024. Il reste à documenter complètement les différences de champ institutionnel, de comptabilité et de traitement des compensations.
 2. **Vérifier le chiffre de 76,8 Md€ dans les simulations :** le rapport l’emploie comme enveloppe de référence dans le tableau de simulation fondé sur la distribution des salaires 2023. Ne pas l’assimiler sans explication au montant comptable 2024.
 3. **Auditer les études causales françaises :** obtenir et contrôler les articles intégraux, spécifications, pré-tendances, erreurs-types et estimands pour Bazen & Skourias, Abowd et al., Aeberhardt et al., Cottet, Crépon & Desplatz et les travaux sur les GMR. Les fiches qui reposent sur résumés éditeurs ou revues secondaires doivent le dire explicitement.
 4. **Auditer les simulations du Groupe d’experts :** conserver les hypothèses d’élasticité, la base salariale 2023, le millésime de législation et les scénarios exacts ; ne pas présenter les résultats comme des prévisions.
@@ -105,6 +106,13 @@ Page actualisée le 3 décembre 2026. Elle confirme le taux de 12,51 € à comp
 https://dares.travail-emploi.gouv.fr/publication/combien-de-salaries-sont-remuneres-au-smic
 
 La publication indique 2,1 millions de salariés du privé non agricole, soit 11,8 %, directement concernés au 1er janvier 2026. La page a opposé un contrôle anti-robot lors de l’ouverture ; le résultat de recherche DARES a été utilisé pour identifier la définition et le chiffre. Une vérification par téléchargement du document source reste souhaitable.
+
+### HCREP et PLFSS — périmètres des exonérations
+
+- HCREP, note d’orientation du 16 décembre 2024 : https://www.strategie.gouv.fr/files/2024-12/hcrep_2024_note_orientation_16_decembre_0.pdf. Le document mentionne 78 Md€ en 2024 pour l’ensemble des dispositifs, dont 66 Md€ pour les dispositifs généraux.
+- PLFSS 2025, annexe 4 présentée dans le rapport du Sénat : https://www.senat.fr/rap/l24-138-2/l24-138-20.html. Le tableau en droits constatés dans le champ ROBSS donne pour 2024 65,9 Md€ d’allègements généraux, 6,7 Md€ d’exonérations compensées et 2,9 Md€ d’exonérations non compensées, soit 75,4 Md€ au total.
+
+Ces chiffres ne sont pas strictement interchangeables : le champ du financement social, les organismes couverts, les conventions comptables et le traitement des compensations doivent rester explicites.
 
 ### DG Trésor — trajectoires salariales
 
