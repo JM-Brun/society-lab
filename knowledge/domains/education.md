@@ -1,7 +1,7 @@
 # Éducation — thème de recherche
 
 > **Périmètre :** système éducatif, formation des compétences, orientation, enseignement supérieur, recherche et égalité des chances.  
-> **État au 18 novembre 2026 :** base documentaire initiale structurée ; revue des preuves et analyses empiriques encore incomplètes.
+> **État au 20 décembre 2026 :** base documentaire structurée ; analyse descriptive Parcoursup 2025 exécutée et documentée ; revue empirique et audit des rapports CEV 2026 encore incomplets.
 
 Cette page est le point d'entrée thématique du domaine `DOMAIN-EDUCATION`. Elle rassemble les objets du dépôt, explicite les relations principales et identifie les lacunes à combler. Elle ne constitue pas une synthèse de résultats validés.
 
@@ -39,6 +39,7 @@ Parcoursup est un sous-système d'affectation et d'appariement dans cette chaîn
 | `SOURCE-OECD-EAG-2025-FRANCE` | [Regards sur l'éducation 2025 — France](https://www.oecd.org/content/dam/oecd/fr/publications/reports/2025/09/education-at-a-glance-2025-country-notes_9749f4ff/france_0639c7fb/aca6dceb-fr.pdf) | Diplômes, accès et transmission intergénérationnelle |
 | `SOURCE-EU-EDUCATION-MONITOR-2025-FRANCE` | [Education and Training Monitor 2025 — France](https://op.europa.eu/webpub/eac/education-and-training-monitor/en/country-reports/france.html) | Comparaison européenne et suivi des politiques |
 | `SOURCE-DEFENSEUR-DROITS-JEUNESSES-ORIGINE-2026` | [Jeunesses et discriminations fondées sur l'origine](https://www.defenseurdesdroits.fr/sites/default/files/2026-02/Rapport%20-%20Jeunesses%20et%20discriminations%20fond%C3%A9es%20sur%20l%27origine.pdf) | Discriminations, expériences et enjeux d'égalité |
+| `SOURCE-HCSP-PARCOURSUP-2026` | [Parcoursup, un coupable trop idéal ? — Note Flash n° 5](https://www.strategie-plan.gouv.fr/publications/parcoursup-un-coupable-trop-ideal) | Synthèse des capacités, classements, quotas, mobilité, réussite et moyens du supérieur ; chiffres à lire selon leurs cohortes et dénominateurs |
 
 Les sources institutionnelles sont primaires pour leurs propres données et descriptions, mais leurs interprétations doivent être examinées au même titre que celles d'autres producteurs. Le statut d'une source dans le registre n'est pas une note de qualité.
 
@@ -48,17 +49,18 @@ Les sources institutionnelles sont primaires pour leurs propres données et desc
 - `STUDY-SOCIAL-INEQUALITIES-SCHOOL-2025` — inégalités sociales d'acquis et de parcours scolaires.
 - `STUDY-OECD-PISA-2022-FRANCE` — gradient socio-économique des performances à 15 ans.
 - `STUDY-OECD-INTERGEN-EDUCATION-ATTAINMENT-2025` — transmission intergénérationnelle du niveau de diplôme.
-- `STUDY-PARCOURSUP-FORMATION-OPEN-DATA-2025` — structure de l'offre, profils et résultats par formation ; protocole défini, données brutes non encore analysées.
+- `STUDY-PARCOURSUP-FORMATION-OPEN-DATA-2025` — analyse descriptive exécutée le 20 novembre 2026 ; résultats, contrôles et limites dans `research/analysis/parcoursup-2025-results.md`.
+- `STUDY-HCSP-PARCOURSUP-2026` — synthèse institutionnelle sur les mécanismes de sélection et les inégalités ; revue ciblée dans `research/analysis/parcoursup-hcsp-2026-review.md`.
 
 Les objets sont actuellement au statut de présélection documentaire (`screened`) : cela n'équivaut pas à une revue méthodologique complète.
 
 ## Jeux de données indexés
 
-- `DATASET-PARCOURSUP-2025-FORMATION-OPEN-DATA` — 14 252 formations, 115 variables, unité d'observation formation/établissement, hors apprentissage ; Licence Ouverte. Les agrégats de candidatures par formation ne sont pas des individus uniques.
+- `DATASET-PARCOURSUP-2025-FORMATION-OPEN-DATA` — 14 252 formations, export téléchargé le 20 novembre 2026 avec 118 colonnes (la notice méthodologique annonce 115 variables) ; unité formation/établissement, hors apprentissage ; Licence Ouverte. Les agrégats de candidatures par formation ne sont pas des individus uniques. Voir le manifeste et la note de résultats.
 - `DATASET-PARCOURSUP-2026-INDICATORS` — indicateurs agrégés de campagne ; les croisements disponibles et les licences des fichiers doivent être vérifiés.
 - `DATASET-PISA-2022-FRANCE` — données d'enquête échantillonnée ; pondérations et erreurs d'échantillonnage à prendre en compte pour toute analyse microdonnées.
 
-Aucun jeu de microdonnées individuelles Parcoursup n'est actuellement intégré. Les fichiers bruts Parcoursup 2025 n'ont pas encore été importés ni analysés dans ce dépôt.
+Aucun jeu de microdonnées individuelles Parcoursup n'est actuellement intégré. Le CSV public Parcoursup 2025 a été téléchargé, contrôlé et analysé au niveau agrégé par formation ; les données brutes restent séparées des tableaux dérivés versionnés. L'analyse ne permet pas de reconstruire les trajectoires individuelles ni des probabilités d'admission.
 
 ## Affirmations et hypothèses
 
@@ -84,22 +86,23 @@ Les relations sont orientées et justifiées. Les relations inverses sont dédui
 
 ## Priorités d'amélioration
 
-### Priorité 1 — fiabiliser la base empirique
-1. Télécharger le CSV officiel Parcoursup 2025, enregistrer sa version, sa date d'extraction, son empreinte et le dictionnaire des variables.
-2. Exécuter le script reproductible et ses tests sur le fichier complet ; vérifier les en-têtes, valeurs manquantes, distributions et totaux contre la documentation officielle.
-3. Produire des résultats descriptifs par filière, région, sélectivité et profils, sans transformer les comptes par formation en effectifs de personnes uniques.
-4. Documenter séparément les dénominateurs de chaque indicateur et ne pas reconstruire les taux d'accès que la documentation déclare non recalculables.
+### Priorité 1 — approfondir la base empirique existante
+1. Vérifier les notes SIES citées par le HCSP sur la réussite en licence, BTS et IUT, en relevant cohortes, délais, populations et définitions.
+2. Vérifier le tableau OCDE D6.4 et les définitions de la comparaison internationale des taux d'accès.
+3. Reprendre les résultats de l'analyse Parcoursup 2025 à partir des fichiers dérivés et tester la robustesse des regroupements, sans transformer les comptes par formation en personnes uniques.
+4. Documenter les données 2026 par formation lorsqu'elles sont publiées, avec le même contrôle de schéma, de provenance et de dénominateurs.
 
 ### Priorité 2 — examiner les décisions locales
-1. Collecter un inventaire du corpus réellement accessible de rapports CEV 2026.
+1. Collecter un inventaire du corpus réellement accessible de rapports CEV 2026 ; le volume annoncé ne constitue pas un décompte vérifié.
 2. Appliquer le [protocole d'audit documentaire CEV 2026](../../research/analysis/parcoursup-cev-2026-protocol.md) : échantillonnage stratifié, grille de codage, contrôle de fiabilité et limites d'inférence.
-3. Mesurer la comparabilité et l'hétérogénéité des rapports, puis confronter les critères publiés aux recherches indépendantes sur les admissions.
+3. Distinguer critères déclarés, pondérations, algorithmes locaux, classements transmis et décisions finales ; ne pas assimiler le rapport public à une observation des pratiques individuelles.
+4. Mesurer la comparabilité et l'hétérogénéité des rapports, puis confronter les critères publiés aux recherches indépendantes sur les admissions.
 
 ### Priorité 3 — suivre les trajectoires avant et après Parcoursup
-1. Compléter les sources sur petite enfance, école, collège, lycée, orientation et ségrégation scolaire.
-2. Ajouter les données SIES sur inscriptions, réussite en licence, réorientation et diplomation.
+1. Relier les acquis en amont, les choix de vœux, les propositions, les inscriptions et les trajectoires post-admission, sans supposer que les données publiques agrégées permettent ce chaînage.
+2. Exploiter les données SIES sur réussite, réorientation et diplomation avec des cohortes comparables.
 3. Documenter les contraintes matérielles : logement, mobilité, bourses, emploi étudiant et offre territoriale.
-4. Distinguer les inégalités d'accès, de traitement, de conditions d'études et de résultats.
+4. Distinguer les inégalités d'accès, de traitement, de conditions d'études et de résultats ; intégrer les risques de discrimination liée à l'origine réelle ou supposée.
 
 ### Priorité 4 — renforcer la qualité scientifique
 1. Ajouter des études indépendantes, évaluations de politiques publiques et travaux contradictoires.
@@ -134,11 +137,3 @@ L'éducation se relie aux autres domaines par les compétences, les trajectoires
 Parcoursup n'est qu'une étape de la chaîne éducative. Voir l'[inventaire transversal](../../docs/cross-domain-knowledge-inventory.md) pour les questions à instruire et les limites des rapprochements.
 
 
-## Liens transversaux
-
-L'éducation se relie aux autres domaines par les compétences, les trajectoires et les capacités collectives :
-- **Économie et emploi** : qualification, segmentation, mobilité, progression salariale et productivité ; distinguer effet du diplôme, compétences effectivement mobilisées et sélection sociale.
-- **Transition énergétique** : besoins de formation initiale et continue, reconversions, géographie des emplois et délais d'ajustement.
-- **Générations et finances publiques** : investissement éducatif, transmission des ressources et bénéfices à long terme.
-
-Parcoursup n'est qu'une étape de la chaîne éducative. Voir l'[inventaire transversal](../../docs/cross-domain-knowledge-inventory.md) pour les questions à instruire et les limites des rapprochements.
