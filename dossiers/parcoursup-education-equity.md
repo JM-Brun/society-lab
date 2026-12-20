@@ -1,6 +1,6 @@
 # Parcoursup et l'égalité des chances dans le système éducatif français
 
-> **Statut :** recherche en cours — cadrage initial, analyse descriptive Parcoursup 2025 exécutée, revue documentaire actualisée au 20 décembre 2026 ; corpus des rapports CEV 2026 non encore constitué.
+> **Statut :** recherche en cours — analyse descriptive Parcoursup 2025 exécutée, revue documentaire actualisée au 20 décembre 2026 et pilote documentaire de 13 rapports CEV 2026 réalisé ; inventaire national et codage élargi non réalisés.
 
 ## Question centrale
 Dans quelle mesure le système éducatif français permet-il une égalité réelle des chances, de la formation des acquis jusqu'à l'accès à l'enseignement supérieur et à la réussite dans les études ?
@@ -45,7 +45,7 @@ Le jeu de données ouvert Parcoursup 2025 constitue une première base exploitab
 
 Au 13 novembre 2026, la page officielle indique que les données de synthèse 2026 par formation doivent encore être publiées ; l'analyse détaillée s'appuie sur le millésime 2025. [Page Parcoursup sur les données de formation](https://www.parcoursup.gouv.fr/trouver-une-formation/quelles-formations-sont-accessibles-sur-parcoursup-1318).
 
-Il faut également distinguer la plateforme nationale des décisions des formations : les commissions d'examen des vœux (CEV) définissent et appliquent les critères de classement ; Parcoursup assure la mise en relation et le processus d'appel. Près de 19 000 rapports d'analyse des candidatures 2026 sont annoncés comme accessibles depuis les fiches des formations. Cela ouvre une piste concrète d'analyse des critères réellement déclarés et de leur hétérogénéité, sans confondre transparence documentaire et audit indépendant des pratiques. [Explication officielle des modalités d'examen](https://www.parcoursup.gouv.fr/candidater-sur-parcoursup/comment-les-formations-examinent-les-candidatures-1357).
+Il faut également distinguer la plateforme nationale des décisions des formations : les commissions d'examen des vœux (CEV) définissent et appliquent les critères de classement ; Parcoursup assure la mise en relation et le processus d'appel. Près de 19 000 rapports d'analyse des candidatures 2026 sont annoncés comme accessibles depuis les fiches des formations. Un communiqué ministériel du 16 décembre mentionne toutefois 10 000 rapports publics pour la session précédente ; les périmètres ne sont pas réconciliés. Le pilote de 13 rapports accessibles teste la grille sans constituer un inventaire national ni un échantillon représentatif. [Explication officielle des modalités d'examen](https://www.parcoursup.gouv.fr/candidater-sur-parcoursup/comment-les-formations-examinent-les-candidatures-1357).
 
 ## Actualisation — Note Flash du HCSP, décembre 2026
 
