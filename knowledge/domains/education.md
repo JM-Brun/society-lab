@@ -33,6 +33,7 @@ Parcoursup est un sous-système d'affectation et d'appariement dans cette chaîn
 | `SOURCE-SIES-PARCOURSUP-2026-ADMISSIONS` | [Note SIES sur les propositions 2026](https://www.enseignementsup-recherche.gouv.fr/fr/parcoursup-2026-les-propositions-d-admission-dans-l-enseignement-superieur-104448) | Résultats statistiques et dénominateurs par population |
 | `SOURCE-PARCOURSUP-OPEN-DATA-2025` | [Open data Parcoursup 2025](https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-parcoursup/?flg=fr) | Données administratives agrégées par formation |
 | `SOURCE-PARCOURSUP-ADMISSION-REVIEW-2026` | [Examen des candidatures et rapports CEV](https://www.parcoursup.gouv.fr/candidater-sur-parcoursup/comment-les-formations-examinent-les-candidatures-1357) | Critères locaux, commissions et transparence documentaire |
+| `SOURCE-MESR-PARCOURSUP-2025-REPORTS` | [Annonce des rapports publics de la session 2025](https://www.enseignementsup-recherche.gouv.fr/fr/parcoursup-2026-les-candidats-peuvent-consulter-loffre-de-formation-2026-100586) | Volume annoncé de près de 14 000 rapports 2025 ; ne résout pas la divergence sur la session 2026 |
 | `SOURCE-DEPP-ETAT-ECOLE-2025` | [L'état de l'École 2025](https://www.education.gouv.fr/depp/l-etat-de-l-ecole-2025-468872) | Indicateurs scolaires et parcours |
 | `SOURCE-INSEE-INEGALITES-SCOLAIRES-2025` | [Inégalités sociales dans l'enseignement scolaire](https://www.insee.fr/fr/statistiques/8612522) | Écarts sociaux d'acquis précoces et scolaires |
 | `SOURCE-OECD-PISA-2022-FRANCE` | [PISA 2022 — France](https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/france_8008535b-en.html) | Compétences à 15 ans et gradient socio-économique |
@@ -51,7 +52,7 @@ Les sources institutionnelles sont primaires pour leurs propres données et desc
 - `STUDY-OECD-INTERGEN-EDUCATION-ATTAINMENT-2025` — transmission intergénérationnelle du niveau de diplôme.
 - `STUDY-PARCOURSUP-FORMATION-OPEN-DATA-2025` — analyse descriptive exécutée le 20 novembre 2026 ; résultats, contrôles et limites dans `research/analysis/parcoursup-2025-results.md`.
 - `STUDY-HCSP-PARCOURSUP-2026` — synthèse institutionnelle sur les mécanismes de sélection et les inégalités ; revue ciblée dans `research/analysis/parcoursup-hcsp-2026-review.md`.
-- `STUDY-PARCOURSUP-CEV-PILOT-2026` — audit documentaire pilote de 13 rapports publics ; grille affinée et limites d'inférence dans `research/analysis/parcoursup-cev-2026-pilot.md`.
+- `STUDY-PARCOURSUP-CEV-PILOT-2026` — audit documentaire pilote de 13 rapports publics ; résultats et limites dans `research/analysis/parcoursup-cev-2026-pilot.md`. Manuel opérationnel : `research/analysis/parcoursup-cev-2026-codebook.md`.
 
 Les objets sont actuellement au statut de présélection documentaire (`screened`) : cela n'équivaut pas à une revue méthodologique complète. Le pilote CEV est un test de faisabilité sur échantillon raisonné ; le cadre national des rapports n'a pas encore été inventorié.
 
@@ -94,8 +95,9 @@ Les relations sont orientées et justifiées. Les relations inverses sont dédui
 4. Documenter les données 2026 par formation lorsqu'elles sont publiées, avec le même contrôle de schéma, de provenance et de dénominateurs.
 
 ### Priorité 2 — examiner les décisions locales
-1. Collecter un inventaire du corpus réellement accessible de rapports CEV 2026 ; le volume annoncé ne constitue pas un décompte vérifié.
-2. Appliquer le [protocole d'audit documentaire CEV 2026](../../research/analysis/parcoursup-cev-2026-protocol.md) : échantillonnage stratifié, grille de codage, contrôle de fiabilité et limites d'inférence.
+1. Clarifier la divergence entre les annonces de près de 19 000 rapports d'analyse 2026 et 10 000 rapports publics pour la session précédente (2026) ; les près de 14 000 rapports annoncés en 2025 concernent une autre session.
+2. Inventorier le corpus réellement accessible avant de calculer une couverture ou de tirer un échantillon.
+3. Appliquer le [protocole d'audit documentaire CEV 2026](../../research/analysis/parcoursup-cev-2026-protocol.md) et le [manuel de codage](../../research/analysis/parcoursup-cev-2026-codebook.md), puis tester la fiabilité du codage.
 3. Distinguer critères déclarés, pondérations, algorithmes locaux, classements transmis et décisions finales ; ne pas assimiler le rapport public à une observation des pratiques individuelles.
 4. Mesurer la comparabilité et l'hétérogénéité des rapports, puis confronter les critères publiés aux recherches indépendantes sur les admissions.
 
