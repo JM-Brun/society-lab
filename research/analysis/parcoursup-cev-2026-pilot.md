@@ -124,9 +124,9 @@ Ces valeurs sont un ajustement de la grille documentaire, pas une mesure de conf
 
 ## 6. Problème de dénominateur national
 
-La page Parcoursup mise à jour le 20 octobre 2026 annonce près de **19 000 rapports** accessibles via les fiches de formation. Un communiqué ministériel du 16 décembre 2026 mentionne **10 000 rapports publics** pour la session précédente. Les documents consultés ne permettent pas de déterminer si ces chiffres couvrent des périmètres, formats ou catégories de rapports différents.
+La page Parcoursup mise à jour le 20 octobre 2026 annonce près de **19 000 rapports d'analyse des candidatures pour la session 2026**. Le communiqué ministériel du 16 décembre 2026 évoque **10 000 rapports publics** pour la session précédente, soit la session 2026 dans le calendrier 2027. À titre historique, le ministère avait annoncé près de **14 000 rapports publics pour la session 2025** en décembre 2025. Le chiffre de 14 000 concerne une autre session ; il ne résout donc pas l'écart entre les deux annonces concernant 2026. Les deux annonces 2026 emploient des formulations différentes et ne détaillent pas suffisamment leurs périmètres respectifs.
 
-Il serait incorrect de choisir l'un de ces nombres comme dénominateur national sans clarification. Le corpus effectivement accessible doit être inventorié ou le périmètre des deux annonces réconcilié avant tout calcul de couverture.
+Il serait incorrect de choisir l'un de ces nombres comme dénominateur national sans clarification. Le corpus effectivement accessible doit être inventorié ou le périmètre des deux annonces 2026 réconcilié avant tout calcul de couverture. Le changement de présentation annoncé pour la campagne 2027 (publication des poids respectifs des critères et de données sur les doublettes de spécialités) devra être traité comme une possible rupture de série documentaire.
 
 ## 7. Conclusion du pilote
 
@@ -140,4 +140,6 @@ Le principal enseignement méthodologique est que la transparence documentaire e
 
 - [Parcoursup — modalités d'examen et rapports 2026](https://www.parcoursup.gouv.fr/candidater-sur-parcoursup/comment-les-formations-examinent-les-candidatures-1357) (mise à jour du 20 octobre 2026).
 - [Ministère de l'Enseignement supérieur — Parcoursup 2027 : session plus transparente et plus lisible](https://www.enseignementsup-recherche.gouv.fr/fr/parcoursup-2027-une-session-plus-transparente-et-plus-lisible-s-ouvre-le-17-decembre-104856) (16 décembre 2026).
+- [Ministère de l'Enseignement supérieur — annonce des près de 14 000 rapports publics 2025](https://www.enseignementsup-recherche.gouv.fr/fr/parcoursup-2026-les-candidats-peuvent-consulter-loffre-de-formation-2026-100586) (16 décembre 2025).
+- [Manuel de codage CEV](parcoursup-cev-2026-codebook.md), version 1.0.
 - [Note de cadrage DGESIP sur l'examen des vœux](https://services.dgesip.fr/fichiers/note_cadrage_examen_voeux_2024_vdef.pdf).
