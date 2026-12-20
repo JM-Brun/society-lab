@@ -1,7 +1,7 @@
 # Parcoursup 2026 — protocole d'audit documentaire des rapports CEV
 
-**Statut :** protocole préparatoire ; aucun rapport CEV 2026 n'a encore été collecté ou codé.  
-**Version :** 1.0 — 13 novembre 2026.
+**Statut :** protocole testé sur un pilote raisonné de 13 rapports accessibles ; inventaire national et codage principal non réalisés.  
+**Version :** 1.1 — 20 décembre 2026.
 
 ## 1. Objet et limites de l'audit
 
@@ -16,8 +16,8 @@ L'objectif est de décrire :
 
 **Ce protocole ne permet pas**, à lui seul, de reconstituer les décisions individuelles, d'évaluer la qualité prédictive du classement, d'établir une discrimination ou de mesurer un effet causal. Un rapport public est une déclaration institutionnelle sur un processus, pas un échantillon des dossiers candidats ni une observation directe de toutes les délibérations.
 
-La page officielle annonçait près de 19 000 rapports d'analyse pour la session 2026. Une communication antérieure indiquait près de 14 000 rapports publics pour la session 2025, enrichis de nouvelles informations. Ces volumes sont des annonces institutionnelles ; ils ne constituent ni un décompte vérifié du corpus effectivement accessible, ni une preuve d'exhaustivité ou de qualité.  
-Sources : [modalités d'examen et rapports CEV](https://www.parcoursup.gouv.fr/candidater-sur-parcoursup/comment-les-formations-examinent-les-candidatures-1357) ; [présentation de l'offre 2026 et enrichissement des rapports 2025](https://www.enseignementsup-recherche.gouv.fr/fr/parcoursup-2026-les-candidats-peuvent-consulter-l-offre-de-formation-2026-100586).
+La page officielle Parcoursup mise à jour le 20 octobre 2026 annonce près de 19 000 rapports pour la session 2026. Un communiqué ministériel du 16 décembre 2026 mentionne 10 000 rapports publics pour la session précédente. Les périmètres ne sont pas réconciliés dans les documents consultés : aucun de ces nombres ne doit être utilisé comme dénominateur de couverture avant clarification ou inventaire effectif. Le pilote de 13 rapports accessibles, décrit dans [l'audit pilote](parcoursup-cev-2026-pilot.md), est un test de faisabilité et non un inventaire national.  
+Sources : [modalités d'examen et rapports CEV](https://www.parcoursup.gouv.fr/candidater-sur-parcoursup/comment-les-formations-examinent-les-candidatures-1357) ; [communiqué ministériel du 16 décembre 2026](https://www.enseignementsup-recherche.gouv.fr/fr/parcoursup-2027-une-session-plus-transparente-et-plus-lisible-s-ouvre-le-17-decembre-104856).
 
 ## 2. Unités et périmètre
 
@@ -86,6 +86,8 @@ Chaque champ doit distinguer trois états : **explicite**, **implicite / ambigu*
 Ne pas déduire qu'un critère est pondéré parce qu'il est mentionné. Distinguer pondération chiffrée, ordre de priorité, seuil éliminatoire et simple description. Distinguer également outil d'aide, classement automatisé et décision finale.
 
 ## 5. Fiabilité du codage
+
+Le pilote de 13 rapports a testé la grille et conduit à distinguer explicitement pondération numérique, hiérarchie qualitative, seuil, critère éliminatoire, fonction algorithmique et contrôle humain. Les définitions opérationnelles et les observations sont consignées dans [l'audit pilote](parcoursup-cev-2026-pilot.md). Le pilote a été réalisé par un seul codeur ; aucun accord inter-codeurs n'a été calculé. Il ne valide donc pas encore la fiabilité du codage pour une analyse élargie.
 
 - Rédiger un manuel de codage avec définitions, exemples positifs/négatifs et règles de décision.
 - Piloter la grille sur 10 à 15 rapports diversifiés, puis réviser le manuel avant codage principal.
