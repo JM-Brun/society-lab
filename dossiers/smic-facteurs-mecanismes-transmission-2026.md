@@ -179,3 +179,54 @@ Sources officielles :
 - Insee, calendrier de la prochaine publication définitive (15 janvier 2027) : https://www.insee.fr/fr/statistiques/9189458
 - Décret n° 2026-1082 du 25 novembre 2026 : https://www.legifrance.gouv.fr/eli/decret/2026/11/25/TRSX2630843D/jo/texte
 - Compte rendu du Conseil des ministres du 25 novembre 2026 : https://www.info.gouv.fr/conseil-des-ministres/compte-rendu-du-conseil-des-ministres-du-25-11-2026
+
+
+## Addendum — contrôle ex post avec IPC Q1 définitif et SHBOE T3 définitif (20 décembre 2026)
+
+### 1. IPC du premier quintile : mise à jour après le rapport des experts
+
+Le rapport du Groupe d'experts publié le 27 novembre 2026 utilisait l'IPC Q1 provisoire disponible à cette date. Il estimait à environ **0,54 point** la contribution de l'inflation entre avril et novembre et à **1,06 point** le résidu implicite, pour un total graphique de 1,6 point. Ces valeurs décrivent l'estimation datée du rapport ; elles ne doivent pas être réécrites à partir des données publiées ultérieurement.
+
+Les avis mensuels définitifs du Journal officiel donnent, en base 2025, un indice IPC hors tabac du premier quintile de **102,40 en avril 2026** et de **102,86 en novembre 2026**. Le calcul sur ces deux observations est :
+
+`(102,86 / 102,40 - 1) × 100 = 0,4492 %`, soit **0,45 %**.
+
+Il s'agit d'un contrôle ex post sur indices définitifs comparables, distinct de l'estimation provisoire de 0,54 % publiée le 27 novembre.
+
+### 2. SHBOE : résultats définitifs disponibles, reproduction de la formule toujours incomplète
+
+La Dares a publié le 11 décembre les résultats définitifs du troisième trimestre 2026. Le SHBOE augmente de **0,2 % au T3** et de **2,1 % sur un an à fin septembre 2026**. Le glissement annuel définitif est identique, à la précision publiée d'une décimale, au résultat provisoire utilisé dans le rapport du Groupe d'experts.
+
+Cette concordance à une décimale ne suffit toutefois pas à reproduire la contribution juridique du SHBOE : il faut les niveaux d'indice non arrondis, la fenêtre de comparaison prévue par la formule et le déflateur pertinent. Le rapport du 27 novembre retenait une contribution nulle sur ses données provisoires ; faute de reproduction sur les séries définitives détaillées, **ne pas présenter cette contribution comme recalculée ou définitivement confirmée**.
+
+La Dares définit le SHBOE comme un salaire horaire brut de base, hors primes et heures supplémentaires, calculé à structure d'emploi constante à partir de l'enquête Acemo. Il ne faut donc pas lui substituer le SMB, le SMPT ou un glissement salarial agrégé.
+
+### 3. Résidus arithmétiques indicatifs — pas une estimation officielle du coup de pouce
+
+À partir de l'inflation IPC Q1 définitive avril–novembre (0,4492 %) :
+- sur le total graphique arrondi de **1,6 point**, le résidu arithmétique est d'environ **1,15 point** ;
+- sur le ratio des montants légaux affichés, **12,51 / 12,31 − 1 = 1,6247 %**, le résidu est d'environ **1,18 point**.
+
+Ces résidus ne sont ni une nouvelle décomposition réglementaire ni une mesure officielle du coup de pouce. Ils combinent un total arrondi ou un ratio de montants arrondis avec une variation d'indice ; ils ne reconstituent pas à eux seuls les paramètres, fenêtres et règles d'arrondi de la formule légale.
+
+### 4. Synthèse à conserver
+
+| Objet | Valeur | Statut |
+|---|---:|---|
+| Communication gouvernementale du 9 novembre | 1,0 point d'anticipation + 0,6 point de coup de pouce | Décomposition annoncée ex ante ; pas une réplication indépendante |
+| Groupe d'experts, rapport du 27 novembre | 0,54 point IPC + 1,06 point de résidu implicite | Estimation ex post datée, construite avec IPC et SHBOE provisoires |
+| IPC Q1 définitif, avril–novembre | +0,4492 %, soit +0,45 % | Contrôle ex post sur indices définitifs |
+| SHBOE définitif T3 2026 | +0,2 % sur le trimestre ; +2,1 % sur un an | Donnée définitive publiée ; contribution juridique non reproduite ici |
+| Résidu indicatif actualisé | 1,15 ou 1,18 point selon le total retenu | Sensibilité arithmétique uniquement ; ne pas appeler « coup de pouce officiel » |
+
+### Sources primaires et méthodologiques
+
+- Groupe d'experts SMIC, rapport 2026, chap. 2, §V, pp. 69–70 : https://www.tresor.economie.gouv.fr/Articles/284b121f-b187-4280-b327-05f18064c3fa/files/ee3c91c1-64fb-49b3-9a03-133b8449a461
+- Dares, résultats définitifs du T3 2026, publication du 11 décembre 2026 : https://dares.travail-emploi.gouv.fr/publication/evolution-des-salaires-de-base-dans-le-secteur-prive-resultats-definitifs-du-2026T3
+- Dares, séries trimestrielles SMB et SHBOE depuis 1945 et éléments méthodologiques : https://dares.travail-emploi.gouv.fr/donnees/les-indices-de-salaire-de-base
+- Dares, définition du SHBOE : https://dares.travail-emploi.gouv.fr/definitions-et-concepts/salaire-horaire-de-base-des-ouvriers-et-des-employes-shboe
+- Avis JO d'avril 2026, indice IPC Q1 hors tabac : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054104605
+- Avis JO de novembre 2026, indice IPC Q1 hors tabac : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273888
+- Décret n° 2026-1082 du 25 novembre 2026 : https://www.legifrance.gouv.fr/eli/decret/2026/11/25/TRSX2630843D/jo/texte
+
+**Limite de cette actualisation :** les séries mensuelles détaillées n'ont pas été téléchargées et la formule juridique complète n'a pas été recalculée à partir des niveaux non arrondis. L'actualisation consolide les résultats publiés et explicite ce qui reste à reproduire ; elle ne prétend pas résoudre cette dernière étape.
