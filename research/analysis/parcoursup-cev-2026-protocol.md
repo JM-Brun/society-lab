@@ -1,7 +1,7 @@
 # Parcoursup 2026 — protocole d'audit documentaire des rapports CEV
 
-**Statut :** protocole préparatoire ; aucun rapport CEV 2026 n'a encore été collecté ou codé.  
-**Version :** 1.0 — 13 novembre 2026.
+**Statut :** protocole testé sur un pilote raisonné de 13 rapports accessibles ; manuel de codage opérationnel ajouté ; inventaire national et codage principal non réalisés.  
+**Version :** 1.2 — 20 décembre 2026.
 
 ## 1. Objet et limites de l'audit
 
@@ -16,8 +16,8 @@ L'objectif est de décrire :
 
 **Ce protocole ne permet pas**, à lui seul, de reconstituer les décisions individuelles, d'évaluer la qualité prédictive du classement, d'établir une discrimination ou de mesurer un effet causal. Un rapport public est une déclaration institutionnelle sur un processus, pas un échantillon des dossiers candidats ni une observation directe de toutes les délibérations.
 
-La page officielle annonçait près de 19 000 rapports d'analyse pour la session 2026. Une communication antérieure indiquait près de 14 000 rapports publics pour la session 2025, enrichis de nouvelles informations. Ces volumes sont des annonces institutionnelles ; ils ne constituent ni un décompte vérifié du corpus effectivement accessible, ni une preuve d'exhaustivité ou de qualité.  
-Sources : [modalités d'examen et rapports CEV](https://www.parcoursup.gouv.fr/candidater-sur-parcoursup/comment-les-formations-examinent-les-candidatures-1357) ; [présentation de l'offre 2026 et enrichissement des rapports 2025](https://www.enseignementsup-recherche.gouv.fr/fr/parcoursup-2026-les-candidats-peuvent-consulter-l-offre-de-formation-2026-100586).
+La page Parcoursup mise à jour le 20 octobre 2026 annonce près de 19 000 rapports d'analyse des candidatures de la session 2026. Le communiqué ministériel du 16 décembre 2026 évoque 10 000 rapports publics d'examen des vœux de la session précédente, donc 2026 dans le calendrier de la campagne 2027. À titre historique, le ministère avait annoncé près de 14 000 rapports publics pour la session 2025 en décembre 2025. Les annonces de 19 000 et 10 000 portent apparemment sur la session 2026 mais emploient des formulations et périmètres qui ne sont pas explicités de manière identique ; leur divergence n'est pas résolue. Le chiffre de 14 000 concerne la session 2025 et ne doit pas être utilisé pour expliquer mécaniquement l'écart de 2026. Aucun chiffre annoncé ne constitue le dénominateur du pilote. Le corpus effectivement accessible doit être inventorié ou le périmètre des annonces réconcilié avant tout calcul de couverture.  
+Sources : [modalités d'examen et rapports CEV 2026](https://www.parcoursup.gouv.fr/candidater-sur-parcoursup/comment-les-formations-examinent-les-candidatures-1357) ; [communiqué ministériel du 16 décembre 2026](https://www.enseignementsup-recherche.gouv.fr/fr/parcoursup-2027-une-session-plus-transparente-et-plus-lisible-s-ouvre-le-17-decembre-104856) ; [annonce des près de 14 000 rapports 2025](https://www.enseignementsup-recherche.gouv.fr/fr/parcoursup-2026-les-candidats-peuvent-consulter-loffre-de-formation-2026-100586).
 
 ## 2. Unités et périmètre
 
@@ -61,7 +61,7 @@ Procédure recommandée :
 5. conserver la graine, la liste des unités sélectionnées et les remplacements ;
 6. constituer une réserve de rapports de remplacement dans chaque strate.
 
-Un échantillon raisonné ou stratifié non proportionnel sert à comparer des pratiques documentaires ; il ne produit pas automatiquement des estimations représentatives de l'ensemble des formations. Toute pondération descriptive exige des probabilités d'inclusion connues et un cadre suffisamment complet.
+Un échantillon raisonné ou stratifié non proportionnel sert à comparer des pratiques documentaires ; il ne produit pas automatiquement des estimations représentatives de l'ensemble des formations. Le nouveau format annoncé pour la campagne 2027 prévoit notamment la publication du poids des critères et des doublettes de spécialités les plus représentées parmi les admis sur trois ans ; cette évolution constitue une rupture documentaire potentielle à isoler dans toute comparaison temporelle. Toute pondération descriptive exige des probabilités d'inclusion connues et un cadre suffisamment complet.
 
 ## 4. Grille de codage
 
@@ -87,7 +87,7 @@ Ne pas déduire qu'un critère est pondéré parce qu'il est mentionné. Disting
 
 ## 5. Fiabilité du codage
 
-- Rédiger un manuel de codage avec définitions, exemples positifs/négatifs et règles de décision.
+Le pilote de 13 rapports a testé la grille et conduit à distinguer explicitement pondération numérique, hiérarchie qualitative, seuil, critère éliminatoire, fonction algorithmique et contrôle humain. Le [manuel de codage opérationnel](parcoursup-cev-2026-codebook.md) fixe les états communs, les variables, les règles de décision, les localisateurs et les contrôles de fiabilité. Il reste provisoire : il doit être testé par un second codeur ou par recodage différé avant le codage principal. Le pilote initial a été réalisé par un seul codeur ; aucun accord inter-codeurs n'a été calculé.
 - Piloter la grille sur 10 à 15 rapports diversifiés, puis réviser le manuel avant codage principal.
 - Faire coder indépendamment au moins 20 % du corpus par deux personnes lorsque les ressources le permettent.
 - Calculer l'accord brut ; utiliser un coefficient adapté (par exemple kappa de Cohen pour des catégories nominales à deux codeurs) lorsque les hypothèses et distributions le permettent.
@@ -135,7 +135,7 @@ Pour étudier les effets sur les candidats, il faudrait des données adaptées s
 
 1. Inventaire documenté du cadre de rapports accessibles.
 2. Plan d'échantillonnage reproductible et liste des unités sélectionnées.
-3. Manuel de codage versionné.
+3. [Manuel de codage versionné](parcoursup-cev-2026-codebook.md), testé et révisé après les désaccords du pilote.
 4. Corpus codé avec provenance, états de complétude et journal des arbitrages.
 5. Rapport descriptif avec dénominateurs, incertitudes et limites.
 6. Liste des questions non résolues nécessitant des données ou entretiens complémentaires.
