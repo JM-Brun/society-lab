@@ -140,7 +140,7 @@ Cette passe améliore la traçabilité des estimands, mais ne constitue pas enco
 - Une partie des études académiques citées n’a pas été relue intégralement ; Bazen & Skourias reste sans texte intégral. Crépon & Desplatz a été lu avec ses commentaires, mais ses estimations n'ont pas été reproduites.
 - La lecture de Cottet (2024) est ciblée ; l'articulation entre le résumé (+13 points) et les résultats détaillés par tranche doit être réconciliée avant de reprendre un chiffre unique.
 - Les modèles et microsimulations du Groupe d’experts n’ont pas été reproduits.
-- Les montants HCREP/PLFSS de 78 et 66 Md€ ne sont pas encore vérifiés dans leurs sources primaires respectives.
+- Les montants HCREP/PLFSS ont été rapprochés à partir des sources institutionnelles consultées ; la réconciliation complète des champs, conventions comptables, compensations et années de référence reste à terminer.
 - La page Quarto et les visualisations n’ont pas été rendues ni contrôlées.
 - Les données récentes ne permettent pas, à elles seules, d’identifier l’effet causal des revalorisations 2021–2026 sur l’emploi ou les heures.
 
