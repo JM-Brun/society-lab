@@ -1,14 +1,5 @@
 # Parcoursup et l'égalité des chances dans le système éducatif français
 
----
-id: "DOSSIER-PARCOURSUP-EDUCATION-EQUITY"
-title: "Parcoursup et l'égalité des chances dans le système éducatif français"
-domain: "education"
-status: "provisional"
-last_reviewed: "2026-12-20"
-confidence: "moderate"
----
-
 > **Statut :** recherche en cours — cadrage initial, analyse descriptive Parcoursup 2025 exécutée, revue documentaire actualisée au 20 décembre 2026 ; corpus des rapports CEV 2026 non encore constitué.
 
 ## Question centrale
