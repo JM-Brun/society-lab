@@ -103,16 +103,33 @@ Ces propositions restent des hypothèses de recherche, pas des conclusions causa
 
 **Niveau de confiance : modéré** sur le cadrage général et l'existence d'inégalités en amont ; faible sur la contribution causale propre de Parcoursup tant que les analyses quantitatives et documentaires ne sont pas achevées.
 
-## 8. Questions ouvertes prioritaires
+## 8. Rapports publics des CEV : résultats du pilote documentaire
+
+Un pilote de 13 rapports accessibles a été conduit sur plusieurs familles de formation (licences, DEUST, IEP, BTS, CPGE, école de commerce et BUT), dans des établissements publics et privés et plusieurs territoires. Il confirme que les rapports rendent visibles les critères déclarés et certaines modalités de classement, mais avec des niveaux de détail hétérogènes.
+
+Trois distinctions sont indispensables :
+- les niveaux qualitatifs (« essentiel », « très important », « complémentaire ») ne sont pas des coefficients numériques ;
+- la déclaration d'un traitement algorithmique ne décrit pas à elle seule sa fonction exacte (calcul, pondération, préclassement, classement ou départage) ;
+- la mention d'une intervention humaine ne mesure ni son intensité ni son influence sur le classement final.
+
+Le pilote identifie des pratiques déclarées variées : calcul de moyennes et préclassement, moyennes pondérées, vérification des erreurs, traitement des ex æquo, double lecture, commission plénière et entretiens. Un rapport déclare ne pas avoir utilisé de traitement algorithmique. Ces informations sont des déclarations institutionnelles ; elles ne vérifient pas l'application effective des critères à chaque candidature.
+
+Le nombre national de rapports n'est pas encore réconcilié : la page Parcoursup annonce près de 19 000 rapports pour la session 2026, tandis qu'un communiqué ministériel du 16 décembre 2026 mentionne 10 000 rapports pour la session précédente. Les périmètres possibles ne sont pas documentés de façon suffisante pour retenir un dénominateur.
+
+**Portée :** pilote de faisabilité, échantillon raisonné non représentatif, un seul codeur, aucun accord inter-codeurs calculé. Aucune conclusion sur l'équité, la discrimination ou l'effet causal des algorithmes n'en découle.
+
+Détails, tableau des 13 rapports et limites : [audit pilote CEV 2026](../research/analysis/parcoursup-cev-2026-pilot.md) ; [protocole](../research/analysis/parcoursup-cev-2026-protocol.md).
+
+## 9. Questions ouvertes prioritaires
 
 1. Comparer les distributions par filière et territoire entre millésimes dès que les champs et les populations sont suffisamment harmonisés.
-2. Constituer un corpus stratifié de rapports CEV 2026 par filière, sélectivité, territoire et statut public/privé.
+2. Étendre le pilote de 13 rapports CEV 2026 à un corpus stratifié plus large, après clarification du dénominateur national et stabilisation du manuel de codage.
 3. Distinguer accès à toute formation, accès aux formations demandées, rang de vœu, inscription et réussite.
 4. Relier les données d'admission aux acquis scolaires en amont et aux trajectoires après admission.
 5. Examiner les mécanismes de compensation : quotas boursiers, accompagnement, aides matérielles et mobilité.
 6. Développer des comparaisons européennes avec indicateurs harmonisés.
 
-## 9. Sources et traçabilité
+## 10. Sources et traçabilité
 
 - Ministère de l'Enseignement supérieur, [bilan Parcoursup 2026](https://www.enseignementsup-recherche.gouv.fr/fr/parcoursup-2026-des-resultats-stables-dans-un-contexte-de-progression-historique-des-candidatures-104400).
 - SIES, [note Flash 2026-26 sur les propositions d'admission](https://www.enseignementsup-recherche.gouv.fr/fr/parcoursup-2026-les-propositions-d-admission-dans-l-enseignement-superieur-104448).
@@ -124,13 +141,14 @@ Ces propositions restent des hypothèses de recherche, pas des conclusions causa
 - Défenseur des droits (2026), [*Jeunesses et discriminations fondées sur l'origine*](https://www.defenseurdesdroits.fr/sites/default/files/2026-02/Rapport%20-%20Jeunesses%20et%20discriminations%20fond%C3%A9es%20sur%20l%27origine.pdf).
 - [Dossier complet et protocole de recherche](../dossiers/parcoursup-education-equity.md).
 
-## 10. Historique des révisions
+## 11. Historique des révisions
 
 | Date | Modification |
 |---|---|
 | 2026-11-14 | Première synthèse de cadrage ; aucun résultat quantitatif non exécuté n'est présenté comme acquis. |
 | 2026-11-20 | Ajout du résultat descriptif après import et vérification de l'export ministériel 2025. |
 | 2026-12-20 | Actualisation avec la Note Flash HCSP, l'évaluation Insee APB–Parcoursup et le rapport du Défenseur des droits ; distinction explicite des populations, années et dénominateurs. |
+| 2026-12-20 | Intégration du pilote de 13 rapports CEV 2026 et des limites de comparabilité, de couverture et d'inférence. |
 
 
 ## Liens avec les autres domaines
