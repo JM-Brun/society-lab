@@ -103,3 +103,8 @@ dossiers:
     dossier_path: "dossiers/comparaison-quantitative-scenarios-energie-2026.md"
     synthesis_id: "SYNTHESIS-ENERGY-SCENARIOS-QUANTITATIVE-2026"
     synthesis_path: "syntheses/comparaison-quantitative-scenarios-energie-2026.md"
+
+  - dossier_id: "DOSSIER-CONVERSATIONAL-AI-ELECTORAL-INTERMEDIATION-2027"
+    dossier_path: "dossiers/ia-conversationnelles-intermediation-politique-presidentielle-2027.md"
+    synthesis_id: "SYNTHESIS-POLITICS-CONVERSATIONAL-AI-ELECTORAL-CHOICE-2027"
+    synthesis_path: "syntheses/ia-conversationnelles-choix-electoral-2027.md"
