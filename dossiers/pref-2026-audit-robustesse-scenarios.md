@@ -244,6 +244,8 @@ Il est donc raisonnable de considérer le « 45 % » comme un arrondi d'un ordre
 
 Sources de contrôle : Insee, recensement 2022 (SOURCE-INSEE-LOGEMENTS-CHAUFFAGE-2022) ; SDES, données 2024 (SOURCE-SDES-CHAUFFAGE-RESIDENTIEL-2024).
 
+Cette statistique mérite aussi une lecture distributive. L'Insee observe que le fioul est davantage présent dans les logements ruraux et les maisons anciennes ; 46 % des ménages vivant dans une maison chauffée au fioul sont en situation de vulnérabilité énergétique, contre 17 % des autres ménages vivant en maison. Les dépenses énergétiques conventionnelles moyennes estimées pour ces maisons atteignent 2 900 € par an, contre 1 700 € pour les autres maisons. La sortie du fioul ne peut donc pas être évaluée uniquement en nombre de chaudières remplacées : solvabilité des ménages, reste à charge, qualité du bâti, accès aux installateurs et solutions adaptées aux zones rurales sont des conditions de réussite. Ces résultats portent sur le fioul et ne doivent pas être extrapolés aux ménages chauffés au gaz.
+
 #### Usages numériques hébergés à l'étranger : plus de 50 %
 
 L'étude ADEME sur l'impact environnemental du numérique, actualisée en janvier 2025 et portant sur les usages de 2022, indique que 53 % des usages numériques français sont hébergés à l'étranger. Le chiffre de la page du Shift est donc corroboré par une source publique identifiable.
