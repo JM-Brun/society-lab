@@ -362,3 +362,71 @@ Pour chaque sous-secteur, le suivi futur doit relever : (1) investissement initi
 - Ministère chargé des transports, rapport *Ambition France Transports*, juillet 2025 : https://www.ecologie.gouv.fr/sites/default/files/documents/20250709_Rapport_AFT.pdf
 - Direction générale des entreprises, diagnostic sur l'électrification du transport routier de marchandises, janvier 2026 : https://www.entreprises.gouv.fr/files/files/Publications/2026/rapports/Diagnostic%20-%20%C3%89lectrification%20du%20transport%20routier%20de%20marchandises.pdf
 - Ministère de la Transition écologique, « Pompes à chaleur », mise à jour du 30 juin 2026 : https://www.ecologie.gouv.fr/politiques-publiques/pompes-chaleur
+
+
+## 13. Réseaux électriques et dépendances industrielles : les conditions matérielles de l'électrification
+
+### 13.1 Le réseau est un investissement structurant, pas un poste périphérique
+
+Le Schéma décennal de développement du réseau (SDDR) publié par RTE est une proposition de programmation à l'horizon 2040, encore soumise à concertation et avis au moment de la consultation documentaire. RTE estime son programme de transformation du réseau de transport à environ 100 Md€ sur quinze ans. Parmi les composantes explicitement détaillées figurent 24 Md€ pour renouveler et adapter 23 500 km de lignes, 85 000 pylônes et les systèmes de télécommunication et de contrôle-commande, ainsi que 53 Md€ pour raccorder de nouveaux consommateurs et de nouvelles installations de production bas-carbone mises en service avant 2040.
+
+Ces montants concernent le réseau de transport et ne constituent pas le coût total de l'électrification française. Ils ne doivent pas être assimilés aux investissements des réseaux de distribution, aux installations privées, aux moyens de production, aux bornes de recharge ni aux travaux de raccordement internes aux sites. Le chiffre global de 100 Md€ est une estimation de programmation de RTE, non une dépense déjà engagée ni un coût exclusivement imputable aux VE, PLE et PAC.
+
+Le SDDR met en évidence une dimension territoriale : les investissements de réseau sont priorisés selon la maturité des projets industriels et de production, avec des zones industrialo-portuaires et des bassins de développement identifiés. Le réseau est donc aussi un instrument d'aménagement et de localisation industrielle. Une capacité électrique nationale disponible ne garantit pas qu'une puissance suffisante soit immédiatement accessible sur chaque site.
+
+### 13.2 Le délai des équipements peut devenir un goulot d'étranglement
+
+L'Agence internationale de l'énergie (AIE) relève, dans son étude 2025 sur les réseaux de transport, des délais d'approvisionnement de deux à trois ans pour les câbles et pouvant atteindre quatre ans pour les grands transformateurs. Les délais moyens ont presque doublé depuis 2021 ; les câbles à courant continu spécialisés peuvent dépasser cinq ans. L'AIE estime que les prix des câbles ont presque doublé depuis 2019 et ceux des transformateurs augmenté d'environ 75 % en termes réels selon son enquête sectorielle.
+
+Ces valeurs sont des constats internationaux et ne mesurent pas directement les délais de chaque projet français. Elles signalent néanmoins un risque de calendrier et de coût pour les programmes qui supposent une montée en cadence simultanée des réseaux, des productions et des usages électrifiés. L'AIE identifie aussi les autorisations comme cause majeure de retard, ce qui interdit de réduire le problème aux seules capacités manufacturières.
+
+Le facteur humain est également contraignant : l'AIE estime que les effectifs mondiaux de construction, maintenance et exploitation des réseaux devraient augmenter de 1,5 million d'ici 2030 dans le scénario de politiques actuelles. Ce chiffre mondial ne constitue pas un besoin de recrutement français ; il justifie une analyse nationale des métiers, qualifications, formations et capacités des entreprises de travaux.
+
+### 13.3 Batteries : capacité annoncée, capacité installée et production compétitive sont trois choses différentes
+
+La Cour des comptes, dans son rapport d'avril 2026 sur le soutien de l'État à la filière automobile, recense près de 18 Md€ de soutiens publics à la filière entre 2018 et 2024, dont environ 2,5 Md€ consacrés à la filière batterie dans France 2030. Elle estime que l'émergence de cette industrie est réelle, mais que sa phase d'industrialisation est loin d'être achevée.
+
+La Cour indique que plusieurs projets de batteries ont été abandonnés ou retardés entre 2023 et 2025 ; elle décrit les projets Prologium et Verkor comme fragiles au moment de son rapport. Elle souligne le retard technologique persistant vis-à-vis des acteurs asiatiques, les surcoûts de production et le besoin de financements publics et privés suffisamment solides pour franchir la phase de montée en cadence. Le tableau de financement des projets de gigafactories distingue annonces d'investissement, subventions, prêts et fonds propres : ces catégories ne doivent pas être confondues avec des capacités industrielles effectivement opérationnelles.
+
+À l'échelle européenne, un document de travail de la Commission européenne indique qu'en 2024 l'Union a importé environ 28 Md€ de batteries, dont 22 Md€ en provenance de Chine ; il estime que la Chine détenait environ 83 % de la capacité mondiale de production de batteries cette année-là. Le même document recense des projets européens retardés ou annulés, ce qui montre que la capacité « en pipeline » n'est pas une production garantie. Ces chiffres sont des données de marché agrégées à l'échelle de l'UE ; ils ne décrivent pas directement la part importée par la France ni le contenu local des véhicules assemblés en France.
+
+### 13.4 Une vulnérabilité stratégique ne se réduit pas à l'extraction minière
+
+Les dépendances concernent plusieurs maillons : extraction, raffinage, matériaux actifs, composants, cellules, assemblage, logiciels, recyclage et équipements de réseau. Le pays d'extraction d'un minerai ne révèle donc pas nécessairement le pays dont dépend la transformation industrielle. Les restrictions commerciales, la concentration des fournisseurs, les écarts de coûts et les capacités de substitution doivent être suivis à chaque étape de la chaîne.
+
+Le règlement européen sur les matières premières critiques fixe notamment des objectifs 2030 de capacités européennes d'extraction, de transformation et de recyclage, ainsi qu'une limite de dépendance à un seul pays tiers pour une matière stratégique à une étape donnée. Ces objectifs sont des cibles réglementaires, pas la preuve que les capacités seront effectivement construites ou que les dépendances seront éliminées.
+
+### 13.5 La politique industrielle : le cas des batteries appelle une évaluation des résultats
+
+La Cour des comptes souligne que les aides publiques à la filière automobile ont poursuivi plusieurs objectifs parfois insuffisamment articulés : décarbonation, soutien à la demande, production nationale, emploi et rattrapage technologique. Elle relève aussi que les aides à l'achat ont partiellement bénéficié à des véhicules produits hors de France et que le marché de l'occasion, qui représente une part majeure des achats, est resté peu couvert par les dispositifs examinés.
+
+Le rapport recommande un pilotage interministériel plus cohérent, une meilleure conditionnalité des soutiens et une évaluation périodique de leurs effets. Pour Society Lab, la question n'est donc pas de juger a priori le soutien public légitime ou illégitime, mais de distinguer :
+- les montants annoncés, autorisés, engagés, versés et effectivement consommés ;
+- les capacités nominales, installées, en production et au rendement industriel stabilisé ;
+- les emplois annoncés, créés, maintenus et qualifiés ;
+- les retombées nationales et européennes, et les importations de composants ;
+- les coûts publics, les risques assumés par les contribuables et les retours industriels obtenus.
+
+### 13.6 Implications pour l'évaluation du PREF
+
+L'analyse de robustesse doit désormais intégrer explicitement des scénarios de retard ou de défaillance des infrastructures et des chaînes industrielles. Les tests à conduire sont notamment :
+
+1. Retard de deux à quatre ans dans la livraison de transformateurs, câbles ou raccordements.
+2. Coûts d'équipements de réseau durablement supérieurs aux hypothèses de référence.
+3. Déploiement plus lent des capacités européennes de batteries et dépendance prolongée aux importations.
+4. Écart entre capacité nominale annoncée et production réellement atteinte.
+5. Concurrence entre raccordement des transports, chauffage, industrie, data centers et nouveaux moyens de production.
+6. Manque de techniciens, d'ingénieurs, d'électriciens et de personnels de maintenance.
+7. Chocs géopolitiques ou restrictions commerciales sur certains composants et matériaux.
+
+Il ne s'agit pas d'affirmer que ces événements se produiront, mais d'examiner leurs conséquences sur les calendriers, les coûts, les émissions cumulées et la distribution territoriale des investissements. Un scénario robuste devrait préciser les marges de substitution, les stocks ou capacités de réserve, les priorités d'allocation et les conditions de révision.
+
+### 13.7 Limites et sources
+
+Les montants de RTE relèvent d'une proposition de programmation du réseau de transport à l'horizon 2040 ; les données AIE sont internationales ; les données de la Cour des comptes portent sur la politique française de soutien à la filière automobile ; les données de la Commission concernent l'Union européenne. Ces périmètres ne peuvent être agrégés en un coût national unique.
+
+Sources ajoutées au registre :
+- SOURCE-RTE-SDDR-2040-2025
+- SOURCE-IEA-TRANSMISSION-GRID-2025
+- SOURCE-COUR-COMPTES-FILIERE-AUTO-2026
+- SOURCE-EC-BATTERY-SUPPLY-CHAIN-2026
