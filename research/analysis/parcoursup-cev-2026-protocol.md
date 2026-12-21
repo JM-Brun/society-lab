@@ -31,7 +31,11 @@ Ne pas assimiler automatiquement une fiche formation, une formation multi-campus
 
 ## 3. Constitution du corpus
 
+Le [plan de constitution du cadre d'échantillonnage](parcoursup-cev-2026-sampling-frame.md) précise la source cartographique ministérielle, l'unité, le dédoublonnage, l'inventaire des rapports accessibles, les strates, l'allocation cible et les règles de tirage. Il s'agit d'un plan : aucun export 2026 complet ni taux de disponibilité n'a encore été calculé.
+
 ### 3.1 Inventaire préalable
+
+Le jeu ministériel [Cartographie des formations Parcoursup](https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-cartographie_formations_parcoursup/information/) constitue un cadre potentiel des formations, pas un registre de rapports CEV. Filtrer la session par le champ `annee` et vérifier chaque fiche et son rapport. Le volume de 157 497 enregistrements affiché sur une vue du portail agrège plusieurs sessions et ne doit pas être interprété comme un nombre de formations en 2026.
 
 Avant tout échantillonnage :
 1. relever les rapports accessibles et la date de collecte ;

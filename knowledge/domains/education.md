@@ -52,7 +52,7 @@ Les sources institutionnelles sont primaires pour leurs propres données et desc
 - `STUDY-OECD-INTERGEN-EDUCATION-ATTAINMENT-2025` — transmission intergénérationnelle du niveau de diplôme.
 - `STUDY-PARCOURSUP-FORMATION-OPEN-DATA-2025` — analyse descriptive exécutée le 20 novembre 2026 ; résultats, contrôles et limites dans `research/analysis/parcoursup-2025-results.md`.
 - `STUDY-HCSP-PARCOURSUP-2026` — synthèse institutionnelle sur les mécanismes de sélection et les inégalités ; revue ciblée dans `research/analysis/parcoursup-hcsp-2026-review.md`.
-- `STUDY-PARCOURSUP-CEV-PILOT-2026` — audit documentaire pilote de 13 rapports publics ; résultats et limites dans `research/analysis/parcoursup-cev-2026-pilot.md`. Manuel opérationnel : `research/analysis/parcoursup-cev-2026-codebook.md`.
+- `STUDY-PARCOURSUP-CEV-PILOT-2026` — audit documentaire pilote de 13 rapports publics ; résultats et limites dans `research/analysis/parcoursup-cev-2026-pilot.md`. Manuel opérationnel : `research/analysis/parcoursup-cev-2026-codebook.md`. Plan de constitution du cadre défini à partir de la cartographie ministérielle : `research/analysis/parcoursup-cev-2026-sampling-frame.md` ; extraction exhaustive, inventaire de disponibilité et tirage restent à réaliser.
 
 Les objets sont actuellement au statut de présélection documentaire (`screened`) : cela n'équivaut pas à une revue méthodologique complète. Le pilote CEV est un test de faisabilité sur échantillon raisonné ; le cadre national des rapports n'a pas encore été inventorié.
 
@@ -95,11 +95,12 @@ Les relations sont orientées et justifiées. Les relations inverses sont dédui
 4. Documenter les données 2026 par formation lorsqu'elles sont publiées, avec le même contrôle de schéma, de provenance et de dénominateurs.
 
 ### Priorité 2 — examiner les décisions locales
-1. Clarifier la divergence entre les annonces de près de 19 000 rapports d'analyse 2026 et 10 000 rapports publics pour la session précédente (2026) ; les près de 14 000 rapports annoncés en 2025 concernent une autre session.
-2. Inventorier le corpus réellement accessible avant de calculer une couverture ou de tirer un échantillon.
-3. Appliquer le [protocole d'audit documentaire CEV 2026](../../research/analysis/parcoursup-cev-2026-protocol.md) et le [manuel de codage](../../research/analysis/parcoursup-cev-2026-codebook.md), puis tester la fiabilité du codage.
-3. Distinguer critères déclarés, pondérations, algorithmes locaux, classements transmis et décisions finales ; ne pas assimiler le rapport public à une observation des pratiques individuelles.
-4. Mesurer la comparabilité et l'hétérogénéité des rapports, puis confronter les critères publiés aux recherches indépendantes sur les admissions.
+1. Clarifier la divergence entre les annonces de près de 19 000 rapports d'analyse pour la campagne 2026 et de 10 000 rapports publics pour la session 2026 ; les près de 14 000 rapports annoncés en décembre 2025 concernent la session 2025.
+2. Extraire et filtrer la cartographie ministérielle sur la session 2026 ; contrôler les doublons et inventorier l'accessibilité des rapports à partir des fiches officielles.
+3. Produire les effectifs et taux d'accessibilité par famille, secteur, sélectivité et région avant tout tirage.
+4. Appliquer le [protocole CEV 2026](../../research/analysis/parcoursup-cev-2026-protocol.md), le [plan d'échantillonnage](../../research/analysis/parcoursup-cev-2026-sampling-frame.md) et le [manuel de codage](../../research/analysis/parcoursup-cev-2026-codebook.md), puis tester la fiabilité du codage.
+5. Distinguer critères déclarés, pondérations, algorithmes locaux, classements transmis et décisions finales ; ne pas assimiler le rapport public à une observation des pratiques individuelles.
+6. Mesurer la comparabilité et l'hétérogénéité des rapports, puis confronter les critères publiés aux recherches indépendantes sur les admissions.
 
 ### Priorité 3 — suivre les trajectoires avant et après Parcoursup
 1. Relier les acquis en amont, les choix de vœux, les propositions, les inscriptions et les trajectoires post-admission, sans supposer que les données publiques agrégées permettent ce chaînage.
