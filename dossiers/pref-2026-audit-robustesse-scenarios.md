@@ -182,6 +182,27 @@ Pour chaque chantier :
 - Évaluer la distribution sociale et territoriale des coûts et bénéfices.
 - Suivre les publications sectorielles PREF annoncées jusqu'en 2027 et les confronter aux réalisations observées.
 
+## 9 bis. Le livre publié en octobre 2026 : une nouvelle couche éditoriale du PREF
+
+Le 14 octobre 2026, The Shift Project et Jean-Marc Jancovici ont publié chez Odile Jacob *Réussir à l’ère des crises : un plan robuste pour l’économie française* (288 pages, ISBN 9782415016722). L'éditeur présente l'ouvrage comme un plan collectif de transformation économique fondé sur des trajectoires chiffrées et des arbitrages, couvrant notamment l'énergie, le cuivre, les puits de carbone, l'agriculture et la pêche, l'industrie, les transports, le logement, l'emploi, la santé, l'enseignement et la formation, la défense, le numérique, le sport, les territoires et la culture.
+
+Il faut rattacher ce livre au dossier PREF, sans le confondre avec le rapport technique d'avril 2026 *Réussir la transition dans l'incertitude : la méthode Shift en 20 chantiers* (SOURCE-SHIFT-PREF-2026). Les deux publications s'inscrivent dans le même projet politique et intellectuel de « plan robuste », mais diffèrent par leur date, leur format, leur pagination, leur sommaire et leur fonction. Le livre constitue une nouvelle source documentaire à part entière ; il ne remplace ni le rapport technique ni son audit. Une comparaison chapitre par chapitre est nécessaire pour identifier les reprises, reformulations, compléments, arbitrages nouveaux et éventuelles divergences.
+
+La page de lancement et le communiqué mettent particulièrement en avant dix orientations : électrification des usages ; production d'électricité bas-carbone combinant nucléaire et renouvelables ; maîtrise de la consommation ; réduction des émissions agricoles ; préservation des puits de carbone ; renforcement industriel ; allocation prioritaire des ressources rares aux besoins essentiels ; anticipation des besoins en emplois et compétences ; adaptation territoriale ; préparation à l'incertitude par des marges et des plans alternatifs. Ce sont les priorités revendiquées par le Shift, pas des conclusions indépendamment validées par la seule page de lancement.
+
+Le support de lancement développe en particulier les transports, l'agriculture, les puits de carbone, le numérique et l'IA, l'emploi, la santé, la défense et les territoires. Il constitue un document de communication utile pour cartographier les thèmes et retrouver les références annoncées, mais ses chiffres ne doivent pas être repris sans contrôle des sources primaires, des périmètres, des dénominateurs et des hypothèses.
+
+### Questions d'audit ouvertes par le livre
+
+- Comparer le sommaire et les propositions du livre aux vingt chantiers du rapport technique : correspondances, chapitres ajoutés ou omis, niveaux de détail et changements de cadrage.
+- Vérifier les trajectoires chiffrées et les arbitrages annoncés à partir des rapports sectoriels, données et méthodes sous-jacents.
+- Examiner la cohérence entre les dix priorités de la page de lancement et le contenu détaillé de l'ouvrage.
+- Auditer les effets distributifs : coûts pour les ménages, accessibilité des solutions, emplois détruits et créés, reconversions, effets territoriaux et financement public.
+- Traiter spécifiquement les arbitrages du numérique et de l'IA : consommation électrique, infrastructures, cuivre, eau, foncier et concurrence avec les usages essentiels.
+- Confronter les propositions aux trajectoires ADEME, RTE, négaWatt et SNBC 3, à périmètres et années harmonisés.
+
+Sources ajoutées au registre : SOURCE-SHIFT-BOOK-PLAN-ROBUSTE-2026 ; SOURCE-SHIFT-BOOK-LAUNCH-PAGE-2026 ; SOURCE-SHIFT-BOOK-LAUNCH-PRESS-2026 ; SOURCE-SHIFT-BOOK-LAUNCH-PRESENTATION-2026.
+
 ## Sources
 
 - The Shift Project, *Réussir la transition dans l'incertitude : la méthode Shift en 20 chantiers*, rapport final, avril 2026 : https://theshiftproject.org/app/uploads/2026/04/Reussir-dans-lincertitude-Integral-14042026.pdf
