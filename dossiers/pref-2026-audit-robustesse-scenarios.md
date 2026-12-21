@@ -305,3 +305,60 @@ La prochaine étape documentaire est d'obtenir le texte intégral ou un accès c
 ## Limites de cette version
 
 Cette lecture s'appuie sur le rapport technique intégral et les documents de présentation du Shift. Elle ne constitue pas une réplication du modèle ni une vérification exhaustive des références et données de chaque chapitre. Les critiques formulées ici sont principalement des questions d'audit et des limites de portée, pas des réfutations empiriques du PREF.
+
+
+## 12. Faisabilité économique et distributive de l'électrification
+
+Cette section examine les conditions économiques des trois leviers mis en avant dans la communication du livre : véhicules légers électriques (VE), poids lourds électriques (PLE) et pompes à chaleur (PAC). Elle ne constitue pas encore une évaluation complète des coûts macroéconomiques du PREF. Les chiffres ci-dessous proviennent de publications publiques et portent sur des périmètres et millésimes différents.
+
+### 12.1 Véhicules légers : distinguer coût complet et contrainte de financement
+
+Le SDES indique que 205 000 voitures électriques neuves ont été acquises par les ménages en 2024 ; 83 % ont bénéficié d'au moins une aide. Le prix moyen avant aides des véhicules aidés était de 36 150 €, et les aides publiques associées ont représenté 1,25 Md€. Les ménages modestes ont reçu 67 % du montant total des aides, alors qu'ils représentaient 44 % des bénéficiaires. Le leasing social a concerné des ménages plus jeunes et plus souvent ruraux que la moyenne des acquéreurs aidés.
+
+Ces données décrivent la distribution des aides parmi les acquisitions réalisées, non l'ensemble des ménages qui auraient besoin d'un véhicule. Elles ne renseignent pas directement sur les ménages exclus du marché, les refus de crédit, les besoins de mobilité non satisfaits ni la capacité à renouveler le véhicule après la période de location.
+
+Le Haut-commissariat à la stratégie et au plan souligne que le prix d'un véhicule électrique neuf peut dépasser l'épargne immédiatement mobilisable jusqu'au neuvième décile dans son exercice de comparaison financière. Ce résultat invite à distinguer rentabilité en coût total de possession (TCO) et accessibilité au financement initial.
+
+**Conséquence pour l'audit :** mesurer séparément prix d'achat, coût d'usage, coût du crédit ou de la location, valeur résiduelle, disponibilité de l'occasion, aides nettes et profils des ménages non équipés. L'électrification du parc ne doit pas être confondue avec le remplacement individuel de chaque voiture thermique par une voiture neuve.
+
+### 12.2 Poids lourds : une coordination d'investissements à résoudre
+
+Le rapport public *Ambition France Transports* estime les besoins d'investissement à environ 450 M€ pour les bornes publiques poids lourds à horizon 2030, hors foncier et raccordement, et environ 3 Md€ pour les infrastructures situées dans les dépôts privés, sites logistiques et destinations. Il rapporte également une estimation SGPE de surcoût de TCO cumulé pour les transporteurs de 2 à 5 Md€ à horizon 2030 selon les hypothèses de prix des batteries.
+
+La Direction générale des entreprises rappelle que le prix d'achat des poids lourds électriques reste deux à trois fois supérieur à celui des modèles thermiques, malgré des coûts énergétiques potentiellement plus faibles. L'équilibre dépend du kilométrage annuel, de l'organisation des tournées, du temps de recharge, du prix et de la puissance disponible sur les sites, ainsi que des coûts de raccordement et d'immobilisation.
+
+Le problème est systémique : les transporteurs peuvent différer l'achat faute de bornes adaptées ; les opérateurs de recharge peuvent différer leurs investissements faute de demande garantie. Les petites entreprises sont particulièrement exposées à l'investissement initial et au risque d'exploitation.
+
+**Conséquence pour l'audit :** distinguer tracteurs et porteurs, longues distances et tournées régionales, recharge au dépôt et recharge publique, entreprises intégrées et sous-traitants. Les montants d'infrastructures ne sont pas directement comparables au surcoût de TCO et ne doivent pas être additionnés sans vérifier les périmètres et éventuels recouvrements.
+
+### 12.3 Pompes à chaleur : la performance dépend du logement
+
+Le ministère de la Transition écologique indique un coût moyen d'environ 14 700 € pour une PAC air-eau. Il estime les économies annuelles à environ 450 € en remplacement du gaz et 1 200 € en remplacement du fioul. Ces valeurs sont des ordres de grandeur institutionnels, pas une garantie applicable à chaque logement.
+
+Le rendement et le coût réel dépendent notamment de l'isolation, de la température de départ du circuit, du climat, du dimensionnement, de la qualité de pose, de la maintenance et des prix relatifs de l'électricité et du combustible remplacé. Dans certains logements, des travaux sur l'enveloppe ou les émetteurs sont nécessaires pour obtenir les performances attendues.
+
+Le remplacement d'une chaudière ne doit donc pas être traité comme une opération autonome et uniforme. Les ménages propriétaires, locataires, copropriétaires et bailleurs ne disposent pas des mêmes marges de décision ni des mêmes incitations à investir.
+
+**Conséquence pour l'audit :** comparer des bouquets de rénovation adaptés au bâti plutôt que le seul coût d'une PAC ; documenter le reste à charge, les aides effectivement perçues, les délais de travaux, les contraintes électriques et les économies observées après installation.
+
+### 12.4 Ce que ces données permettent — et ne permettent pas — de conclure
+
+| Chantier | Fait documenté | Limite de portée |
+|---|---|---|
+| VE | Prix moyen aidé de 36 150 € avant aides en 2024 ; 1,25 Md€ d'aides | Ne mesure ni les ménages exclus ni l'accessibilité du marché de l'occasion |
+| PLE | Besoins d'infrastructures estimés à 450 M€ + 3 Md€ ; surcoût TCO estimé à 2–5 Md€ | Estimations conditionnelles ; périmètres distincts et coûts de raccordement/foncier partiellement exclus |
+| PAC | Coût moyen annoncé de 14 700 € ; économies annuelles indicatives selon énergie remplacée | Forte hétérogénéité du bâti et des usages ; économies non garanties |
+
+Ces données ne suffisent pas à calculer le coût net national des trois chantiers. Il faudrait consolider, sans double compte, les investissements privés, les infrastructures, les coûts de réseau et de production, les aides publiques, les économies d'énergie, les coûts de financement, les importations, les effets sur l'emploi et les externalités. Il faudrait également distinguer coût pour la collectivité, coût pour les entreprises et reste à charge des ménages.
+
+### 12.5 Grille de suivi à compléter
+
+Pour chaque sous-secteur, le suivi futur doit relever : (1) investissement initial et durée de vie ; (2) TCO selon profils d'usage ; (3) coût du capital et accès au crédit ; (4) aides publiques et incidence distributive ; (5) coûts d'infrastructure et de raccordement ; (6) capacités industrielles et dépendances d'approvisionnement ; (7) économies énergétiques réellement observées ; (8) effets sur les prix et les services ; (9) différences territoriales ; (10) incertitudes et sensibilité aux hypothèses.
+
+### Sources ajoutées à l'audit
+
+- SDES, « En 2024, 67 % des aides de l'État à l'acquisition d'une voiture électrique ont bénéficié à des ménages modestes », 27 février 2026 : https://www.statistiques.developpement-durable.gouv.fr/en-2024-67-des-aides-de-letat-lacquisition-une-voiture-electrique-ont-beneficie-des-menages
+- Haut-commissariat à la stratégie et au plan, « Investissements bas carbone : comment les rendre rentables ? » : https://www.strategie-plan.gouv.fr/publications/investissements-bas-carbone-rendre-rentables
+- Ministère chargé des transports, rapport *Ambition France Transports*, juillet 2025 : https://www.ecologie.gouv.fr/sites/default/files/documents/20250709_Rapport_AFT.pdf
+- Direction générale des entreprises, diagnostic sur l'électrification du transport routier de marchandises, janvier 2026 : https://www.entreprises.gouv.fr/files/files/Publications/2026/rapports/Diagnostic%20-%20%C3%89lectrification%20du%20transport%20routier%20de%20marchandises.pdf
+- Ministère de la Transition écologique, « Pompes à chaleur », mise à jour du 30 juin 2026 : https://www.ecologie.gouv.fr/politiques-publiques/pompes-chaleur
