@@ -197,7 +197,7 @@ Cette lecture s'appuie sur le rapport technique intégral et les documents de pr
 
 ## 10. Actualité : présentation des choix énergétiques pour 2050 (27 janvier 2027)
 
-Une invitation diffusée par le Shift Project annonce un événement en ligne intitulé « La France aura-t-elle l'énergie de sa transition ? », prévu le mercredi 27 janvier 2027, de 18 h à 20 h, sur YouTube. La date de 2027 est cohérente avec le jour de la semaine indiqué et le contexte explicite de la présidentielle de 2027.
+La page événement officielle du Shift Project annonce un événement en ligne intitulé « La France aura-t-elle l'énergie de sa transition ? », prévu le mercredi 27 janvier 2027, de 18 h à 20 h, en direct sur YouTube. Elle publie le programme, les intervenants et les thèmes annoncés.
 
 ### Contenu annoncé
 
@@ -233,4 +233,4 @@ La discussion annoncée avec des acteurs de filières différentes constitue un 
 
 L'invitation est une source primaire sur le programme, les intentions éditoriales et les positions annoncées par le Shift. Elle n'est pas une source de résultats empiriques sur la faisabilité du mix énergétique. Les affirmations sur la dépendance fossile, les besoins futurs, les capacités des filières et les arbitrages devront être vérifiées dans les rapports et données sous-jacents, puis confrontées notamment aux travaux de RTE, de l'ADEME, de négaWatt et aux données publiques.
 
-Source : invitation du Shift Project, « La France aura-t-elle l'énergie de sa transition ? », lien de diffusion Brevo, consultée le 21 décembre 2026 : https://lvn41.r.a.d.sendibm1.com/mk/mr/sh/WCPxRrNLV1Ltuc5HvqW9IEydX5TI5x8z/LQTxpfdUVQ6V.
+Source canonique : SOURCE-SHIFT-EVENT-ENERGY-2050-2027 — page événement officielle du Shift Project, consultée le 21 décembre 2026 : https://theshiftproject.org/evenements/la-france-aura-t-elle-lenergie-de-sa-transition/.
