@@ -203,6 +203,68 @@ Le support de lancement développe en particulier les transports, l'agriculture,
 
 Sources ajoutées au registre : SOURCE-SHIFT-BOOK-PLAN-ROBUSTE-2026 ; SOURCE-SHIFT-BOOK-LAUNCH-PAGE-2026 ; SOURCE-SHIFT-BOOK-LAUNCH-PRESS-2026 ; SOURCE-SHIFT-BOOK-LAUNCH-PRESENTATION-2026.
 
+
+## 11. Audit conceptuel de la robustesse et des annonces du livre
+
+### 11.1 Une définition à rendre opératoire
+
+La page de lancement définit la robustesse par la capacité à mener la transformation malgré les chocs, avec des objectifs supérieurs au strict nécessaire, des plans B/C/D et une diversification des options. Cette formulation exprime une stratégie de précaution, mais elle ne suffit pas à démontrer qu'un plan est robuste.
+
+L'expression « fonctionner en toutes circonstances », reprise dans le communiqué à propos de la robustesse en ingénierie, est trop absolue pour servir telle quelle de critère empirique. Aucun système réel ne fonctionne sous toute perturbation imaginable. Il faut définir un domaine de validité : fonctions à maintenir, seuils minimaux de service, durée, populations concernées et ensemble de perturbations considérées.
+
+Une évaluation exploitable devrait préciser au minimum :
+- **Fonction** : quels services doivent rester assurés (mobilité, chauffage, alimentation, santé, énergie, etc.) ?
+- **Seuil** : quel niveau minimal de service est acceptable, pour qui et pendant combien de temps ?
+- **Perturbations** : prix, disponibilité, délais, événements climatiques, tensions géopolitiques, défaillances techniques, pénuries de compétences.
+- **Dépendances** : quels chocs peuvent être corrélés et se propager entre secteurs ?
+- **Coût de robustesse** : quelles capacités de réserve, redondances, stocks ou options alternatives sont financés, et au détriment de quels autres usages ?
+- **Révision** : quels indicateurs déclenchent un changement de trajectoire ?
+
+### 11.2 Ne pas réduire la robustesse à une optimisation minimax
+
+Une formulation de type minimax peut aider à formaliser la question, mais elle n'est pas neutre : elle peut conduire à surpondérer un scénario extrême peu plausible. Une analyse sérieuse devrait confronter plusieurs critères : performance moyenne, pertes dans les scénarios défavorables, probabilité ou plausibilité des chocs, regret par rapport à une décision adaptée au scénario, coût des marges de sécurité et réversibilité des investissements.
+
+La comparaison devra donc distinguer :
+1. analyse de sensibilité autour d'un scénario central ;
+2. scénarios de stress explicitement définis ;
+3. approche probabiliste lorsque des distributions défendables existent ;
+4. robustesse multi-critères lorsque les probabilités sont inconnues ou contestées.
+
+Les scénarios conditionnels du rapport technique ne doivent pas être interprétés comme des probabilités. La page du livre ne documente pas à elle seule une méthode quantitative nouvelle de robustesse.
+
+### 11.3 Les trois chiffres mis en avant sur la page de lancement
+
+La page institutionnelle affiche trois ordres de grandeur : 45 % des logements dépendraient encore du gaz ou du fioul ; plus de 50 % des usages numériques français seraient hébergés dans des centres de données à l'étranger ; trois chantiers (voitures et camions électriques, pompes à chaleur) pourraient éviter un tiers des émissions de CO2 actuelles.
+
+Ces chiffres doivent être conservés comme **affirmations du Shift à vérifier**, et non comme faits validés par la seule page de lancement. Pour chacun, l'audit doit retrouver :
+- l'année de référence et le périmètre géographique ;
+- le numérateur, le dénominateur et les catégories incluses ;
+- la différence entre stock de logements, usages énergétiques et émissions annuelles ;
+- le périmètre d'émissions (territoriales ou empreinte, directes ou cycle de vie) ;
+- le scénario contrefactuel, les hypothèses d'adoption et les effets indirects ;
+- la source statistique ou le modèle de calcul sous-jacent.
+
+Le chiffre « un tiers » est particulièrement important : il agrège trois leviers hétérogènes et dépend nécessairement d'un scénario de substitution, d'un calendrier et d'une hypothèse de renouvellement des équipements. Il ne doit pas être repris comme potentiel immédiatement disponible ni comme réduction garantie.
+
+### 11.4 Le cadrage politique de la publication
+
+Le Shift indique explicitement vouloir peser dans le débat présidentiel et confronter les programmes des candidats aux contraintes physiques. Le communiqué précise qu'il ne soutient aucun candidat. Il s'agit donc d'une intervention de plaidoyer et de cadrage du débat public, assumée par l'organisation.
+
+Cette caractéristique ne réfute pas les diagnostics techniques. Elle impose cependant de séparer, dans l'analyse :
+- les données et constats empiriques ;
+- les hypothèses de scénarios ;
+- les recommandations techniques ;
+- les arbitrages distributifs ;
+- les préférences politiques et les objectifs normatifs.
+
+La robustesse d'une trajectoire ne peut pas être jugée uniquement par sa capacité à atteindre un objectif carbone : il faut aussi expliciter les services protégés, les coûts supportés, les bénéficiaires, les perdants et les procédures de décision.
+
+### 11.5 Limite documentaire importante
+
+La page de lancement et la notice éditeur décrivent le projet, les priorités et les thèmes du livre ; elles ne donnent pas accès à l'ensemble des démonstrations, annexes, hypothèses et calculs de l'ouvrage. Le communiqué et le support de présentation restent des documents de communication institutionnelle. En conséquence, aucune comparaison chapitre par chapitre avec le rapport technique d'avril ne peut être déclarée achevée à partir de ces seules sources.
+
+La prochaine étape documentaire est d'obtenir le texte intégral ou un accès consultable au livre, puis de constituer une matrice de concordance avec les vingt chantiers du rapport technique. En attendant, l'analyse doit rester au niveau des cadrages, priorités et affirmations publiques effectivement accessibles.
+
 ## Sources
 
 - The Shift Project, *Réussir la transition dans l'incertitude : la méthode Shift en 20 chantiers*, rapport final, avril 2026 : https://theshiftproject.org/app/uploads/2026/04/Reussir-dans-lincertitude-Integral-14042026.pdf
