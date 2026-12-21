@@ -182,7 +182,7 @@ Pour chaque chantier :
 - Évaluer la distribution sociale et territoriale des coûts et bénéfices.
 - Suivre les publications sectorielles PREF annoncées jusqu'en 2027 et les confronter aux réalisations observées.
 
-## 9 bis. Le livre publié en octobre 2026 : une nouvelle couche éditoriale du PREF
+## 10. Le livre publié en octobre 2026 : une nouvelle couche éditoriale du PREF
 
 Le 14 octobre 2026, The Shift Project et Jean-Marc Jancovici ont publié chez Odile Jacob *Réussir à l’ère des crises : un plan robuste pour l’économie française* (288 pages, ISBN 9782415016722). L'éditeur présente l'ouvrage comme un plan collectif de transformation économique fondé sur des trajectoires chiffrées et des arbitrages, couvrant notamment l'énergie, le cuivre, les puits de carbone, l'agriculture et la pêche, l'industrie, les transports, le logement, l'emploi, la santé, l'enseignement et la formation, la défense, le numérique, le sport, les territoires et la culture.
 
