@@ -254,13 +254,15 @@ Source de contrôle : ADEME, actualisation des chiffres de l'impact du numériqu
 
 #### Trois chantiers d'électrification : un tiers des émissions
 
-Le rapport technique PREF d'avril 2026 contient un graphique explicitement consacré à la réduction des émissions de CO₂ énergétiques entre 2025 et 2050 due à trois chantiers : voitures électriques, poids lourds électriques et pompes à chaleur. Le texte associé affirme que leur électrification permettrait de réduire d'un tiers les émissions de CO₂ dues à la combustion d'énergies fossiles d'ici 2050.
+Le rapport technique PREF d'avril 2026 contient un graphique intitulé « Réduction des émissions de CO₂ énergétiques (MtCO₂) entre 2025 et 2050, due à 3 chantiers d'électrification majeurs : voitures électriques (VE), poids lourds électriques (PLE), pompes à chaleur (PAC) ». La synthèse donne les valeurs suivantes : niveau de référence 2025 = 301 MtCO₂ ; évolution tendancielle hors chantiers VE/PLE/PAC = −138 MtCO₂ ; évolution tendancielle associée aux VE/PLE/PAC = −68 MtCO₂ ; accélération des VE/PLE/PAC = −32 MtCO₂.
 
-Le périmètre est donc plus étroit que « les émissions de CO₂ actuelles » sans qualification : il s'agit des émissions liées à la combustion d'énergies fossiles dans le cadre du scénario du Shift, à l'horizon 2050. Le graphique décompose une évolution tendancielle et une accélération de ces chantiers ; ce résultat est un écart de scénario, non une réduction déjà observée. La communication de lancement simplifie cette formulation en parlant d'un tiers des émissions actuelles. Il faut conserver la formulation technique et éviter de la confondre avec un tiers de toutes les émissions nationales de gaz à effet de serre, de l'empreinte carbone ou des émissions mondiales.
+Le « tiers » est arithmétiquement reconstituable : (68 + 32) / 301 = 100 / 301 = 33,2 %. Il correspond à la somme de la baisse tendancielle attribuée à ces trois chantiers et de leur accélération supplémentaire, rapportée au niveau de référence 2025. Les −138 MtCO₂ hors chantiers ne sont pas inclus dans ce numérateur. Le graphique implique une baisse totale de 238 MtCO₂ dans cette décomposition (138 + 68 + 32), soit un niveau résiduel arithmétique de 63 MtCO₂ en 2050 ; cette dernière valeur est une lecture du graphique, pas une mesure observée.
 
-La vérification indépendante reste incomplète : il faut extraire les séries du graphique, les hypothèses d'adoption et de renouvellement des équipements, le mix électrique, les émissions amont et de cycle de vie, les effets rebond, le scénario tendanciel et le dénominateur exact. Le résultat ne doit pas être présenté comme un potentiel immédiatement disponible ni comme une réduction garantie.
+Le périmètre est plus étroit que « les émissions de CO₂ actuelles » sans qualification : il s'agit des émissions de CO₂ énergétiques associées à la combustion fossile dans le cadre du scénario du Shift, à l'horizon 2050. La synthèse technique parle des émissions dues à la combustion d'énergies fossiles ; la présentation du 14 avril emploie « émissions de CO₂ énergétiques actuelles » ; la communication du livre raccourcit en « émissions de CO₂ actuelles ». Ces formulations ne sont pas interchangeables avec toutes les émissions nationales de gaz à effet de serre, l'empreinte carbone ou les émissions mondiales.
 
-Source de contrôle : The Shift Project, rapport PREF, enseignement n° 4, avril 2026 (SOURCE-SHIFT-PREF-2026-INTEGRAL).
+La décomposition est maintenant retrouvée et son arithmétique reproduite, mais cela ne constitue pas une validation indépendante du modèle. Restent à auditer : la définition exacte du périmètre des 301 MtCO₂, la construction du scénario tendanciel, les hypothèses de parc et de renouvellement des véhicules, les volumes et types de poids lourds, le rythme d'installation et les performances des PAC, les substitutions énergétiques, le mix électrique, les émissions amont et de cycle de vie, les effets rebond et les incertitudes. Il faut aussi vérifier si les catégories « évolution tendancielle VE/PLE/PAC » et « accélération » reposent sur des hypothèses cohérentes et non redondantes. Le résultat ne doit pas être présenté comme un potentiel immédiatement disponible ni comme une réduction garantie.
+
+Sources de contrôle : The Shift Project, rapport PREF, synthèse, enseignement n° 4, p. 21 (SOURCE-SHIFT-PREF-2026-INTEGRAL) ; présentation du 14 avril 2026, diapositive « Électrifier c'est décarboner » (SOURCE-SHIFT-BOOK-LAUNCH-PRESENTATION-2026).
 
 #### Bilan probatoire
 
@@ -268,7 +270,7 @@ Source de contrôle : The Shift Project, rapport PREF, enseignement n° 4, avril
 |---|---|---|
 | 45 % des logements gaz/fioul | Ordre de grandeur corroboré : 43,5 % en 2022 et 42 % en 2024 | Année, arrondi et énergie principale ; ne mesure pas une dépendance exclusive |
 | Plus de 50 % des usages numériques hébergés à l'étranger | Corroboré par l'ADEME : 53 % pour les usages de 2022 | Définition de l'hébergement et année de référence |
-| Un tiers des émissions évitées par trois chantiers | Traçable au scénario PREF du Shift à horizon 2050 | Périmètre fossile, contrefactuel et hypothèses à auditer indépendamment |
+| Un tiers des émissions évitées par trois chantiers | Arithmétiquement reconstitué : (68 + 32) / 301 = 33,2 % | Décomposition du scénario retrouvée ; hypothèses du modèle non répliquées indépendamment |
 
 ### 11.4 Le cadrage politique de la publication
 
