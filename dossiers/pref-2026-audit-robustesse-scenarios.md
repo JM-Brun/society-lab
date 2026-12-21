@@ -232,19 +232,43 @@ La comparaison devra donc distinguer :
 
 Les scénarios conditionnels du rapport technique ne doivent pas être interprétés comme des probabilités. La page du livre ne documente pas à elle seule une méthode quantitative nouvelle de robustesse.
 
-### 11.3 Les trois chiffres mis en avant sur la page de lancement
+### 11.3 Vérification documentaire des trois chiffres de la page de lancement
 
-La page institutionnelle affiche trois ordres de grandeur : 45 % des logements dépendraient encore du gaz ou du fioul ; plus de 50 % des usages numériques français seraient hébergés dans des centres de données à l'étranger ; trois chantiers (voitures et camions électriques, pompes à chaleur) pourraient éviter un tiers des émissions de CO2 actuelles.
+Les trois chiffres ne présentent pas le même statut probatoire. Deux sont corroborés par des sources publiques, avec des précisions de périmètre ; le troisième est traçable à un scénario technique du Shift, mais demeure une projection conditionnelle.
 
-Ces chiffres doivent être conservés comme **affirmations du Shift à vérifier**, et non comme faits validés par la seule page de lancement. Pour chacun, l'audit doit retrouver :
-- l'année de référence et le périmètre géographique ;
-- le numérateur, le dénominateur et les catégories incluses ;
-- la différence entre stock de logements, usages énergétiques et émissions annuelles ;
-- le périmètre d'émissions (territoriales ou empreinte, directes ou cycle de vie) ;
-- le scénario contrefactuel, les hypothèses d'adoption et les effets indirects ;
-- la source statistique ou le modèle de calcul sous-jacent.
+#### Logements chauffés au gaz ou au fioul : environ 45 %
 
-Le chiffre « un tiers » est particulièrement important : il agrège trois leviers hétérogènes et dépend nécessairement d'un scénario de substitution, d'un calendrier et d'une hypothèse de renouvellement des équipements. Il ne doit pas être repris comme potentiel immédiatement disponible ni comme réduction garantie.
+Le chiffre de la page de lancement est compatible avec les ordres de grandeur statistiques, mais il dépend de l'année et de la définition retenue. L'Insee indique qu'en 2022, en France métropolitaine, 35 % des résidences principales ont le gaz comme énergie principale de chauffage et 8,5 % le fioul : leur somme atteint 43,5 %, soit environ 44 % et non exactement 45 %. Le SDES donne pour 2024 35 % pour le gaz naturel et 7 % pour le fioul, soit 42 %.
+
+Il est donc raisonnable de considérer le « 45 % » comme un arrondi d'un ordre de grandeur voisin, mais pas de le présenter comme une mesure précisément reproduite sans retrouver l'année et le tableau utilisés par le Shift. Le champ est celui des résidences principales de France métropolitaine et de leur énergie principale de chauffage. Il ne mesure pas une dépendance exclusive : certains logements peuvent disposer d'équipements secondaires ou d'autres usages énergétiques.
+
+Sources de contrôle : Insee, recensement 2022 (SOURCE-INSEE-LOGEMENTS-CHAUFFAGE-2022) ; SDES, données 2024 (SOURCE-SDES-CHAUFFAGE-RESIDENTIEL-2024).
+
+#### Usages numériques hébergés à l'étranger : plus de 50 %
+
+L'étude ADEME sur l'impact environnemental du numérique, actualisée en janvier 2025 et portant sur les usages de 2022, indique que 53 % des usages numériques français sont hébergés à l'étranger. Le chiffre de la page du Shift est donc corroboré par une source publique identifiable.
+
+La formulation doit toutefois rester précise : il s'agit d'une estimation de la localisation à l'étranger de l'hébergement associé aux usages numériques français, et non de la proportion de données personnelles françaises, de données juridiquement « françaises » ou de l'ensemble des données stockées. L'année de référence est 2022. L'étude signale aussi que les centres de données représentent 46 % de l'empreinte carbone du numérique français selon son périmètre actualisé ; ce chiffre porte sur l'empreinte, pas sur la localisation.
+
+Source de contrôle : ADEME, actualisation des chiffres de l'impact du numérique en France, janvier 2025 (SOURCE-ADEME-IMPACT-NUMERIQUE-2025).
+
+#### Trois chantiers d'électrification : un tiers des émissions
+
+Le rapport technique PREF d'avril 2026 contient un graphique explicitement consacré à la réduction des émissions de CO₂ énergétiques entre 2025 et 2050 due à trois chantiers : voitures électriques, poids lourds électriques et pompes à chaleur. Le texte associé affirme que leur électrification permettrait de réduire d'un tiers les émissions de CO₂ dues à la combustion d'énergies fossiles d'ici 2050.
+
+Le périmètre est donc plus étroit que « les émissions de CO₂ actuelles » sans qualification : il s'agit des émissions liées à la combustion d'énergies fossiles dans le cadre du scénario du Shift, à l'horizon 2050. Le graphique décompose une évolution tendancielle et une accélération de ces chantiers ; ce résultat est un écart de scénario, non une réduction déjà observée. La communication de lancement simplifie cette formulation en parlant d'un tiers des émissions actuelles. Il faut conserver la formulation technique et éviter de la confondre avec un tiers de toutes les émissions nationales de gaz à effet de serre, de l'empreinte carbone ou des émissions mondiales.
+
+La vérification indépendante reste incomplète : il faut extraire les séries du graphique, les hypothèses d'adoption et de renouvellement des équipements, le mix électrique, les émissions amont et de cycle de vie, les effets rebond, le scénario tendanciel et le dénominateur exact. Le résultat ne doit pas être présenté comme un potentiel immédiatement disponible ni comme une réduction garantie.
+
+Source de contrôle : The Shift Project, rapport PREF, enseignement n° 4, avril 2026 (SOURCE-SHIFT-PREF-2026-INTEGRAL).
+
+#### Bilan probatoire
+
+| Affirmation publique | État de vérification | Réserve principale |
+|---|---|---|
+| 45 % des logements gaz/fioul | Ordre de grandeur corroboré : 43,5 % en 2022 et 42 % en 2024 | Année, arrondi et énergie principale ; ne mesure pas une dépendance exclusive |
+| Plus de 50 % des usages numériques hébergés à l'étranger | Corroboré par l'ADEME : 53 % pour les usages de 2022 | Définition de l'hébergement et année de référence |
+| Un tiers des émissions évitées par trois chantiers | Traçable au scénario PREF du Shift à horizon 2050 | Périmètre fossile, contrefactuel et hypothèses à auditer indépendamment |
 
 ### 11.4 Le cadrage politique de la publication
 
