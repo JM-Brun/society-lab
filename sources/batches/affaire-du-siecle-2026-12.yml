@@ -22,13 +22,12 @@ candidates:
     source_id: SOURCE-AFFAIRE-DU-SIECLE-PORTAL
     reviewer_note: "Portail institutionnel ; à utiliser pour documenter l'identité, les objectifs, les arguments et les liens vers les pièces de procédure."
   - candidate_id: CANDIDATE-AFFAIRE-DU-SIECLE-CAA-2026
-    title: "Décision CAA du 18 décembre 2026 — communiqué des associations"
+    title: "Communiqué des associations sur l’arrêt CAA — 18 décembre 2026"
     canonical_url: "https://laffairedusiecle.net/laffaire-du-siecle-la-cour-administrative-dappel-accorde-un-blanc-seing-dans-linaction-a-letat-les-ong-se-pourvoient-en-cassation/"
     discovered_at: "2026-12-21T11:30:00+01:00"
     decision: selected
     source_id: SOURCE-AFFAIRE-DU-SIECLE-EXECUTION-CAA-2026
-    reviewer_note: "Documente l'annonce de la décision et le point de vue des requérantes ; décision intégrale et données citées à vérifier."
-
+    reviewer_note: "Source primaire sur la position des associations et l'annonce du pourvoi ; ne pas la présenter comme le texte de la décision, publiée le 16 décembre 2026 et enregistrée séparément."
   - candidate_id: CANDIDATE-AFFAIRE-DU-SIECLE-CAA-DECISION-2026
     title: "Arrêt CAA Paris, 3e chambre, 16 décembre 2026, n° 24PA05362"
     canonical_url: "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000055290526"
