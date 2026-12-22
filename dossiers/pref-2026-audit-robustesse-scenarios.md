@@ -194,3 +194,43 @@ Pour chaque chantier :
 ## Limites de cette version
 
 Cette lecture s'appuie sur le rapport technique intégral et les documents de présentation du Shift. Elle ne constitue pas une réplication du modèle ni une vérification exhaustive des références et données de chaque chapitre. Les critiques formulées ici sont principalement des questions d'audit et des limites de portée, pas des réfutations empiriques du PREF.
+
+## 10. Actualité : présentation des choix énergétiques pour 2050 (27 janvier 2027)
+
+La page événement officielle du Shift Project annonce un événement en ligne intitulé « La France aura-t-elle l'énergie de sa transition ? », prévu le mercredi 27 janvier 2027, de 18 h à 20 h, en direct sur YouTube. Elle publie le programme, les intervenants et les thèmes annoncés.
+
+### Contenu annoncé
+
+L'événement doit articuler quatre séquences :
+- cadrage politique de la place de l'énergie dans la campagne présidentielle, par Jean-Marc Jancovici ;
+- présentation de l'approche énergétique du Plan robuste pour l'économie française (PREF), notamment l'électrification, l'hydrogène et les bioénergies ;
+- discussion du mix électrique avec des représentants du Syndicat des énergies renouvelables, de la Société française d'énergie nucléaire et d'EDF ;
+- présentation de la campagne du Shift pour 2027 et échange avec le public.
+
+Le Shift annonce également la publication, à cette occasion, d'une nouvelle synthèse de ses travaux énergétiques à horizon 2050, issue notamment du rapport *Réussir la transition dans l'incertitude* (avril 2026) et du livre *Réussir à l'ère des crises* (octobre 2026).
+
+### Intérêt documentaire
+
+Cette annonce confirme que le Shift entend prolonger le PREF par une mise en débat plus directement centrée sur :
+1. l'adéquation entre besoins énergétiques sectoriels et capacités de production bas-carbone ;
+2. le calendrier et les contraintes de déploiement des filières ;
+3. l'articulation entre nucléaire et renouvelables, plutôt que leur traitement comme options nécessairement exclusives ;
+4. les conditions de robustesse du système électrique et les implications des choix énergétiques dans les programmes présidentiels.
+
+La discussion annoncée avec des acteurs de filières différentes constitue un matériau utile pour analyser la confrontation des cadrages institutionnels et industriels. Elle ne constitue pas, à elle seule, une évaluation indépendante ou une validation contradictoire des scénarios.
+
+### Questions à suivre après l'événement
+
+- La synthèse annoncée publie-t-elle des données, hypothèses ou scénarios nouveaux, ou reformule-t-elle principalement les résultats du rapport d'avril 2026 ?
+- Les besoins sont-ils exprimés en énergie finale, énergie primaire et électricité, avec des périmètres et années de référence explicites ?
+- Comment sont traités la puissance disponible, les pointes, les réseaux, le stockage, l'effacement et les autres flexibilités ?
+- Quelles hypothèses de sobriété, d'efficacité et d'évolution des usages sous-tendent les trajectoires de demande ?
+- Les contraintes de matières, de compétences, de capacités industrielles, de financement et de délais sont-elles quantifiées et reliées entre elles ?
+- Les scénarios distinguent-ils clairement les variantes conditionnelles des prévisions probabilistes ?
+- Les arguments des représentants de filières sont-ils confrontés à des données comparables et à des évaluations indépendantes ?
+
+### Précaution de lecture
+
+L'invitation est une source primaire sur le programme, les intentions éditoriales et les positions annoncées par le Shift. Elle n'est pas une source de résultats empiriques sur la faisabilité du mix énergétique. Les affirmations sur la dépendance fossile, les besoins futurs, les capacités des filières et les arbitrages devront être vérifiées dans les rapports et données sous-jacents, puis confrontées notamment aux travaux de RTE, de l'ADEME, de négaWatt et aux données publiques.
+
+Source canonique : SOURCE-SHIFT-EVENT-ENERGY-2050-2027 — page événement officielle du Shift Project, consultée le 21 décembre 2026 : https://theshiftproject.org/evenements/la-france-aura-t-elle-lenergie-de-sa-transition/.
