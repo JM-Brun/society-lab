@@ -108,3 +108,7 @@ dossiers:
     dossier_path: "dossiers/ia-conversationnelles-intermediation-politique-presidentielle-2027.md"
     synthesis_id: "SYNTHESIS-POLITICS-CONVERSATIONAL-AI-ELECTORAL-CHOICE-2027"
     synthesis_path: "syntheses/ia-conversationnelles-choix-electoral-2027.md"
+  - dossier_id: "DOSSIER-INEGALITES-PATRIMOINE-FISCALITE-ULTRA-RICHESSE"
+    dossier_path: "dossiers/inegalites-patrimoine-fiscalite-ultra-richesse.md"
+    synthesis_id: "SYNTHESIS-ECONOMY-WEALTH-INEQUALITY-TAXATION"
+    synthesis_path: "syntheses/inegalites-patrimoine-fiscalite-ultra-richesse.md"
